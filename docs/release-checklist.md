@@ -1,24 +1,35 @@
-# CampusAI 0.3 — release candidate checklist
+# CampusAI — research preview readiness
 
-Scope: local, zero-paid-API, source-cited academic document research prototype for KTU B.Tech 2019/2024. The official current-policy assistant and 200 verified documents / 200 independently reviewed answers are explicit outstanding goals, not part of a claimed completed release.
+Scope: local academic document research prototype for KTU B.Tech 2019/2024, with zero paid inference API requirement. A verified-current-policy university assistant is a separate, unfinished goal.
 
-Observed checks:
-- Cross-platform core CI and actual-model synthetic benchmark passed (31 tests at commit 4251e7b).
-- Real PDF ingestion, retrieval comparison and hybrid evaluation passed as executions; quality remains 14/17 expected substrings, with three failures.
-- Local launcher/API/Streamlit interaction smoke passed on hosted Ubuntu.
-- 196 candidate URLs screened; 14 sampled distinct PDF hashes; 200 drafts mapped to evidence; 200 separate silver cloze cases generated and evaluated.
+## Observed gates
 
-Release candidate gates:
-- Run current code core, model, real PDF and security workflows; investigate failures and dependency findings.
-- Test a clean local launch on target Windows laptop, record model RAM and latency; do not infer hardware performance from hosted runner.
-- Retain clear research/reference/demo labels and verified-mode abstention.
-- Document setup, known limitations, data provenance and measured results.
-- Verify current official regulations/amendments, review source/page-level gold and collect the larger corpus before representing the full academic assistant as complete.
+| Gate | Evidence | Status |
+| --- | --- | --- |
+| Core cross-platform tests | [50120503775](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50120503775), 42 tests in Ubuntu 3.12 | Passed before latest dependency change |
+| Full synthetic hybrid runtime | [50118408675](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50118408675) | Passed |
+| Fixed real-PDF development benchmark | [50118408611](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50118408611), 17/17 positive term checks and 19/19 answer/abstention decisions | Passed for this small tuned dataset |
+| API, UI, launcher integration | [50111639228](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50111639228) | Passed on hosted Ubuntu |
+| Clean Windows setup | [50118408574](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50118408574), 40 tests during setup and local check | Passed on hosted Windows |
+| Core/UI security tests and audit | [50120503859](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50120503859), core/UI job | Passed |
+| Full hybrid Python dependency audit | Same run, setuptools findings | Failed; minimum fixed dependency added, rerun required |
+| Physical target laptop | No direct device access | Not run |
+| Verified current regulation and amendment coverage | Official register unavailable | Not complete |
+| Independent natural-language gold annotations | 200 draft evidence queues, 0 independent approvals | Not complete |
 
-No final stable tag is created by this preparation commit. A scoped research preview can be used once its gates pass, while official verification remains outstanding. No claim of exhaustive security or independent gold accuracy.
+The source-derived 200-question cloze diagnostic is not an independent student-question benchmark. The 196 screened URLs are not 196 authenticated documents. No stable release tag or claim of official academic accuracy is authorized by these results.
 
-## Gate evidence update
-Core 39 tests, security 8 tests, core/UI dependency audit and hosted UI smoke passed. Real PDF benchmark 15/17 answer matches and 19/19 answer/abstention decisions. Remaining: new long-clause patch regression results, full hybrid dependency audit, physical laptop run, exhaustive authoritative amendments and independently reviewed natural-language annotations. No stable release tag created.
+## Next acceptance decisions
 
-## Windows and audit update
-Clean hosted Windows extractive setup and runtime checks passed (40 tests). Strict hybrid audit failed on the unrecognized Torch CPU package identifier; corrected upstream release audit is configured, not yet validated. A structural independent review validator and blank template are now available; actual independent annotations remain zero. The target laptop and official amendment register are external release gates. Do not claim a completed verified-policy release.
+Run all relevant checks against the new dependency constraints. For a local research preview, confirm the security audit and target installation, preserve all trust-mode warnings and record remaining risks. For the full verified university assistant, obtain official versions, a complete amendment register, and independent review; verified mode must remain empty until then. See SECURITY.md and docs/independent-review.md.
+
+## Physical Windows laptop acceptance
+
+From the repository directory, with Python 3.12 and Git installed, run:
+
+    git pull --ff-only
+    py -3.12 scripts/setup_local.py --engine extractive
+    .\.venv\Scripts\python.exe scripts/local_check.py --engine extractive
+    .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
+
+Choose Fictional demonstration mode, 2024, 17 December 2026, and use the example question. Check the answer and cited source, then stop the launcher with Ctrl+C. No credentials are needed. The generated local-check report is not automatically uploaded. For actual AI evaluation use the hybrid/research options in README after installing Ollama; first downloads require internet and sufficient disk/RAM. Hosted runner success does not establish this laptop's speed or compatibility.
