@@ -1,0 +1,185 @@
+{
+  "purpose": "18 prioritized public academic-source candidates; no student/faculty lists, no policy verification implied",
+  "sources": [
+    {
+      "id": "discovered-18beebffcbcd4e5ce623",
+      "title": "KTU_B. Tech_ Curriculum_ 2024",
+      "url": "https://gecskp.ac.in/pdf/cse/KTU_B. Tech_ Curriculum_ 2024.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2024",
+      "category": "cse-curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-c93eb2300d9a32c0ecc2",
+      "title": "BTech2019Curriculum-CSE",
+      "url": "https://gecskp.ac.in/pdf/cse/BTech2019Curriculum-CSE.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "cse-curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-efb2eb5ed03ff3bed400",
+      "title": "S1S2 B.Tech (2019) curriculum",
+      "url": "https://gecskp.ac.in/pdf/KTU_2019_curriculum_S1_S2.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "first-year-curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-7249cb5d7751dd520246",
+      "title": "Click Here",
+      "url": "https://www.marian.ac.in/public/images/uploads/KTU%20_B%20_TECH_CURRICULUM_2024.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2024",
+      "category": "curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-0ac42dcca2cf924b22fb",
+      "title": "Click Here",
+      "url": "https://www.marian.ac.in/public/images/uploads/BTech2019Curriculum.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-c4c2a559ddc0ac1f0a1f",
+      "title": "Click Here",
+      "url": "https://www.marian.ac.in/public/images/uploads/B.TechRegulations_2024.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2024",
+      "category": "regulation-crosscheck",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-05dd35ebced1d96c6e96",
+      "title": "VIEW",
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2024/08/COMPUTERSCIENCEANDENGINEERINGS1-S8-.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": null,
+      "category": "cse-curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-dc4ed4e56422c3dd9c4b",
+      "title": "General Guidelines for Programme Elective Courses.pdf",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/General%20Guidelines%20for%20Programme%20Elective%20Courses.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": null,
+      "category": "elective-guidelines",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-ee74c25ed82cb18b3150",
+      "title": "KTURelaxationofattendancetofemalestudent.pdf",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/KTURelaxationofattendancetofemalestudent.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": null,
+      "category": "attendance-amendment",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-5f4479dc56de7d4a6a10",
+      "title": "Provision for internship.pdf",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Provision%20for%20internship.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": null,
+      "category": "internship-order",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-95fb32f31eb7e857fdc7",
+      "title": "calendar_BtechKTU.pdf",
+      "url": "https://www.ee.cet.ac.in/program/calendar_BtechKTU.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": null,
+      "category": "university-calendar",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-7dbe82099cc5fe4dc437",
+      "title": "Curriculum – 2024 Scheme",
+      "url": "https://www.meaec.edu.in/uploads/CURRICULAM2024.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2024",
+      "category": "curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-419c1301411e65a14b5d",
+      "title": "Curriculum – 2019 Scheme",
+      "url": "https://www.meaec.edu.in/uploads/CURRICULUM-2019.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "curriculum",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-c285cac55f85286f9fd8",
+      "title": "MOOC Course for BTech Honours 2019",
+      "url": "https://www.meaec.edu.in/uploads/List of approved MOOC Course for B Tech Honours 2019 Regulations.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "honours-mooc",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-98a205907863c5edc303",
+      "title": "MOOC Course for BTech Minors 2019",
+      "url": "https://www.meaec.edu.in/uploads/List of approved MOOC Course for B Tech Minors 2019 Regulations.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "minor-mooc",
+      "status": "unverified"
+    },
+    {
+      "id": "discovered-c7556c7c0439e7151de0",
+      "title": "KTU UG Academic Calender Odd and Even Semester(July 2025 - June 2026)",
+      "url": "https://www.marian.ac.in/public/images/uploads/B.TechAcademicCalender_OddandEvenSem_July25Jan-June26.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": null,
+      "category": "university-calendar",
+      "status": "unverified"
+    },
+    {
+      "id": "nss-regulations-2019",
+      "title": "NSS institutional regulation copy 2019",
+      "url": "https://www.nssce.ac.in/pdf/B.Techregulation_2019.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2019",
+      "category": "regulation-crosscheck",
+      "status": "unverified"
+    },
+    {
+      "id": "nss-regulations-2024",
+      "title": "NSS institutional regulation copy 2024",
+      "url": "https://www.nssce.ac.in/pdf/B.TechRegulation_2024.pdf",
+      "kind": "pdf",
+      "origin": "institutional-mirror",
+      "scheme_hint": "2024",
+      "category": "regulation-crosscheck",
+      "status": "unverified"
+    }
+  ]
+}

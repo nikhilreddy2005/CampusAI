@@ -6,10 +6,17 @@ from urllib.parse import urlsplit
 from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 import time
+import re
+from urllib.parse import unquote
 import httpx
 
 ROOT=Path(__file__).resolve().parents[1]
 MAX_BYTES=12*1024*1024
+
+def restricted(record):
+    # Exclude personal and placement lists even when they are publicly linked.
+    label=unquote(record["title"]+" "+record["url"]).lower()
+    return bool(re.search(r"faculty[ _-]*list|student[s]?[ _-]*list|passout|placement|roll[ _-]*list|admission[ _-]*list|rank[ _-]*list|mark[ _-]*list|personal[ _-]*record",label))
 
 def inspect(client,record,download=False):
     url=record["url"]
@@ -38,7 +45,11 @@ def main():
     seeds=json.loads((ROOT/"data/sources/discovery-seeds.json").read_text(encoding="utf-8"))["seeds"]
     allowed={urlsplit(s["url"]).hostname for s in seeds}
     groups=defaultdict(list)
+    excluded=0
     for x in source:
+        if restricted(x):
+            excluded+=1
+            continue
         u=urlsplit(x["url"])
         if u.scheme=="https" and u.hostname in allowed and not u.username and not u.password and u.port in (None,443):
             groups[u.hostname].append(x)
@@ -54,7 +65,7 @@ def main():
     root=ROOT/"data/private"
     root.mkdir(parents=True,exist_ok=True)
     (root/"source-screening.json").write_text(json.dumps(results,indent=2),encoding="utf-8")
-    print(json.dumps({"screened":len(results),"head_success":sum(r.get("technical_status")=="head-success" for r in results),
+    print(json.dumps({"screened":len(results),"excluded_personal_or_placement_lists":excluded,"head_success":sum(r.get("technical_status")=="head-success" for r in results),
         "pdf_header_checked":sum(r.get("technical_status")=="pdf-header-checked" for r in results),
         "distinct_sample_hashes":len({r["sha256"] for r in results if "sha256" in r}),
         "unavailable":sum(r.get("technical_status")=="unavailable" for r in results),
