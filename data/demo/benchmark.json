@@ -1,0 +1,87 @@
+[
+  {
+    "id": "current-registration",
+    "request": {
+      "question": "When does the simulated course registration window close?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "registration-2024"
+    ],
+    "answer_contains": [
+      "15 January 2027"
+    ]
+  },
+  {
+    "id": "historical-registration",
+    "request": {
+      "question": "When does the fictional course registration window close?",
+      "scheme": "2024",
+      "as_of": "2026-01-01"
+    },
+    "expected_documents": [
+      "registration-2024"
+    ],
+    "answer_contains": [
+      "10 January 2026"
+    ]
+  },
+  {
+    "id": "scheme-2019",
+    "request": {
+      "question": "What is the simulated registration deadline?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "registration-2019"
+    ],
+    "answer_contains": [
+      "20 January 2027"
+    ]
+  },
+  {
+    "id": "semester-3",
+    "request": {
+      "question": "When must the laboratory report be submitted?",
+      "scheme": "2024",
+      "semester": 3,
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "lab-2024-s3"
+    ],
+    "answer_contains": [
+      "seven days"
+    ]
+  },
+  {
+    "id": "no-date-coverage",
+    "request": {
+      "question": "What is the registration deadline?",
+      "scheme": "2024",
+      "as_of": "2020-01-01"
+    },
+    "expected_documents": []
+  },
+  {
+    "id": "unknown-topic",
+    "request": {
+      "question": "What is the university scholarship amount for international students?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": []
+  },
+  {
+    "id": "wrong-semester",
+    "request": {
+      "question": "When is the semester 3 laboratory report due?",
+      "scheme": "2024",
+      "semester": 4,
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": []
+  }
+]
