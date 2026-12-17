@@ -1,0 +1,44 @@
+name: Corpus screening and annotation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/annotate_questions.py'
+      - 'scripts/build_silver_benchmark.py'
+      - 'scripts/screen_discovered.py'
+      - '.github/workflows/annotation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  annotate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CAMPUSAI_DB: .local/research.sqlite3
+      CAMPUSAI_ENGINE: extractive
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-core.txt
+      - run: python scripts/prepare_research.py
+      - run: python -m campusai.cli ingest data/private/research/manifest.json
+      - run: python scripts/annotate_questions.py
+      - run: python scripts/build_silver_benchmark.py
+      - name: Evaluate automatically labeled source cloze cases
+        run: |
+          python -m campusai.cli evaluate data/private/silver-benchmark.json --mode research --generate > .local/silver-results.json
+          python -c 'import json; d=json.load(open(".local/silver-results.json")); print(json.dumps({"count":d["count"],"summary":d["summary"]},indent=2))'
+      - name: Candidate source technical screening
+        run: python scripts/screen_discovered.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metadata-review-queue
+          path: |
+            data/private/review-queue.json
+            data/private/source-screening.json
+          retention-days: 1

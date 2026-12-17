@@ -4,6 +4,11 @@ on:
     branches: [main]
     paths:
       - 'data/research/**'
+      - 'campusai/clauses.py'
+      - 'campusai/retrieval.py'
+      - 'campusai/generation.py'
+      - 'campusai/evaluation.py'
+      - 'campusai/baseline.py'
       - 'scripts/prepare_research.py'
       - '.github/workflows/research-eval.yml'
   workflow_dispatch:

@@ -1,0 +1,64 @@
+"""Bounded acquisition screening of discovered URLs, not academic verification."""
+import hashlib
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+from concurrent.futures import ThreadPoolExecutor
+from collections import defaultdict
+import time
+import httpx
+
+ROOT=Path(__file__).resolve().parents[1]
+MAX_BYTES=12*1024*1024
+
+def inspect(client,record,download=False):
+    url=record["url"]
+    out={"id":record["id"],"url":url,"status":"unverified"}
+    try:
+        with client.stream("GET" if download else "HEAD",url) as r:
+            out.update(http_status=r.status_code,content_type=r.headers.get("content-type"),content_length=r.headers.get("content-length"))
+            r.raise_for_status()
+            if download:
+                data=bytearray()
+                for part in r.iter_bytes():
+                    if len(data)+len(part)>MAX_BYTES:
+                        raise ValueError("PDF exceeds screening cap")
+                    data.extend(part)
+                if not data.startswith(b"%PDF-"):
+                    raise ValueError("Not a PDF")
+                out.update(sha256=hashlib.sha256(data).hexdigest(),bytes=len(data),technical_status="pdf-header-checked")
+            else:
+                out["technical_status"]="head-success"
+    except (httpx.HTTPError,ValueError) as exc:
+        out.update(technical_status="unavailable",error=str(exc))
+    return out
+
+def main():
+    source=json.loads((ROOT/"data/sources/discovered-2026-12-17.json").read_text(encoding="utf-8"))["sources"]
+    seeds=json.loads((ROOT/"data/sources/discovery-seeds.json").read_text(encoding="utf-8"))["seeds"]
+    allowed={urlsplit(s["url"]).hostname for s in seeds}
+    groups=defaultdict(list)
+    for x in source:
+        u=urlsplit(x["url"])
+        if u.scheme=="https" and u.hostname in allowed and not u.username and not u.password and u.port in (None,443):
+            groups[u.hostname].append(x)
+    def per_host(rows):
+        out=[]
+        with httpx.Client(timeout=10,follow_redirects=False,trust_env=False) as client:
+            for i,row in enumerate(rows):
+                out.append(inspect(client,row,download=i<2))
+                time.sleep(.35)
+        return out
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results=[r for group in pool.map(per_host,groups.values()) for r in group]
+    root=ROOT/"data/private"
+    root.mkdir(parents=True,exist_ok=True)
+    (root/"source-screening.json").write_text(json.dumps(results,indent=2),encoding="utf-8")
+    print(json.dumps({"screened":len(results),"head_success":sum(r.get("technical_status")=="head-success" for r in results),
+        "pdf_header_checked":sum(r.get("technical_status")=="pdf-header-checked" for r in results),
+        "distinct_sample_hashes":len({r["sha256"] for r in results if "sha256" in r}),
+        "unavailable":sum(r.get("technical_status")=="unavailable" for r in results),
+        "verified_for_current_policy":0},indent=2))
+
+if __name__=="__main__":
+    main()

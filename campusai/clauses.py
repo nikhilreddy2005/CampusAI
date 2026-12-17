@@ -1,7 +1,7 @@
 """Exact numbered-clause lookup for the research snapshot corpus."""
 import re
 
-MARKER = re.compile(r"(?<![A-Za-z0-9])R\s*(\d+)\s*\.\s*(\d+)(?![\d.])",re.I)
+MARKER = re.compile(r"(?<![A-Za-z0-9])R\s*(\d+)\s*\.\s*(\d+)(?!\d|\.\d)",re.I)
 
 def requested_clauses(text):
     return {(int(m.group(1)),int(m.group(2))) for m in MARKER.finditer(text)}
