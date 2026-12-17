@@ -1,0 +1,35 @@
+name: CampusAI tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  core:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    env:
+      CAMPUSAI_ENGINE: extractive
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements-core.txt
+      - run: python -m pip check
+      - run: python -m compileall -q campusai scripts ui.py
+      - run: python -m pytest -q
+      - run: python -m campusai.cli ingest data/demo/manifest.json
+      - run: python -m campusai.cli evaluate data/demo/benchmark.json --mode demo --generate

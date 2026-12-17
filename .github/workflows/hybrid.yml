@@ -1,0 +1,27 @@
+name: CampusAI hybrid model smoke test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hybrid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CAMPUSAI_ENGINE: hybrid
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU Torch
+        run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip check
+      - run: python -m pytest -q
+      - run: python -m campusai.cli ingest data/demo/manifest.json
+      - name: Actual embedding and reranking retrieval
+        run: python -m campusai.cli evaluate data/demo/benchmark.json --mode demo
