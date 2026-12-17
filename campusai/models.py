@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 from pydantic import BaseModel, Field, model_validator
 
 Scheme = Literal["2019", "2024"]
-Mode = Literal["verified", "demo", "reference"]
+Mode = Literal["verified", "demo", "reference", "research"]
 
 class Document(BaseModel):
     id: str = Field(pattern=r"^[a-zA-Z0-9_-]+$")
@@ -12,7 +12,7 @@ class Document(BaseModel):
     title: str = Field(min_length=1)
     path: str
     source_url: str | None = None
-    status: Literal["verified", "unverified", "demo", "reference"]
+    status: Literal["verified", "unverified", "demo", "reference", "research"]
     scheme: Scheme | Literal["all"]
     semester: int | None = Field(default=None, ge=1, le=8)
     effective_from: date
@@ -34,6 +34,12 @@ class Document(BaseModel):
                 raise ValueError("Verified source requires reviewer and checksum")
         if self.status == "reference" and (not self.reviewed_by or self.effective_to is None or (self.effective_to-self.effective_from).days != 1):
             raise ValueError("Reference notes require attribution and one-day snapshot scope")
+        if self.status == "research":
+            url = urlparse(self.source_url or "")
+            if url.scheme != "https" or url.hostname not in {"gecskp.ac.in","me.cet.ac.in","sist.ac.in"} or not self.sha256 or not self.reviewed_by:
+                raise ValueError("Research snapshot requires approved mirror, attribution and checksum")
+            if self.effective_to is None or (self.effective_to-self.effective_from).days != 1:
+                raise ValueError("Research scope is a one-day observation snapshot, not legal applicability")
         return self
 
     @property

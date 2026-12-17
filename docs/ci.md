@@ -16,3 +16,6 @@ Run https://github.com/nikhilreddy2005/CampusAI/actions/runs/50097839816 succeed
 
 ## Revised evidence selector runtime status
 Commit a1d17ef: core run https://github.com/nikhilreddy2005/CampusAI/actions/runs/50099598845 completed successfully. Hybrid run https://github.com/nikhilreddy2005/CampusAI/actions/runs/50099598408 had passed dependency installation, unit tests, ingestion and actual retrieval ablations at last inspection, but Ollama evaluation was still running. Revised end-to-end quality has not yet been established.
+
+## Revised runtime results (verified logs)
+Hybrid run https://github.com/nikhilreddy2005/CampusAI/actions/runs/50099598408 completed successfully. All seven synthetic cases had correct abstention decisions (previously 5/7), four of four positive cases matched answer terms (previously 1/4), citation document precision 1.0 (previously 0.667), and Recall@5/MRR 1.0. Answer p50 1490.594 ms and p95 4228.747 ms on the hosted CPU runner. Negative retrieval empty rate remains 1/3; the evidence gate rejected irrelevant retrieved passages. This is development-set evidence, not independent held-out performance.

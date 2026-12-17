@@ -1,0 +1,356 @@
+[
+  {
+    "id": "2019-duration",
+    "request": {
+      "question": "According to R3.1 of the 2019 regulation copy, what is the normal B.Tech programme duration?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "4 years"
+    ],
+    "annotation": {
+      "clause": "R3.1",
+      "physical_page_candidate": 2,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-max",
+    "request": {
+      "question": "What maximum programme duration does R3.2 of the 2019 regulation copy state?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "six academic years"
+    ],
+    "annotation": {
+      "clause": "R3.2",
+      "physical_page_candidate": 2,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-days",
+    "request": {
+      "question": "What minimum working days per semester are stated in R3.3?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "72"
+    ],
+    "annotation": {
+      "clause": "R3.3",
+      "physical_page_candidate": 2,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-credits",
+    "request": {
+      "question": "How many academic credits are specified by R3.6 in this regulation copy?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "160"
+    ],
+    "annotation": {
+      "clause": "R3.6",
+      "physical_page_candidate": 3,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-language",
+    "request": {
+      "question": "What medium of instruction is stated by R3.9?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "English"
+    ],
+    "annotation": {
+      "clause": "R3.9",
+      "physical_page_candidate": 4,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-attendance",
+    "request": {
+      "question": "What ordinary minimum attendance does R6.6 state for appearing for the End Semester Examination?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "75%"
+    ],
+    "annotation": {
+      "clause": "R6.6",
+      "physical_page_candidate": 7,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-excess",
+    "request": {
+      "question": "What extra course registration credits per semester does R6.9 permit in this copy?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "08"
+    ],
+    "annotation": {
+      "clause": "R6.9",
+      "physical_page_candidate": 7,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2019-revaluation",
+    "request": {
+      "question": "Under R6.19, what percentage difference triggers third valuation?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "15%"
+    ],
+    "annotation": {
+      "clause": "R6.19",
+      "physical_page_candidate": 9,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-grace",
+    "request": {
+      "question": "Under R4.1, what additional grace period is stated for backlog courses?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "two years"
+    ],
+    "annotation": {
+      "clause": "R4.1",
+      "physical_page_candidate": 20,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-activity",
+    "request": {
+      "question": "Under R10.1, how many activity points are required for regular B.Tech students in the regulation copy?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "120"
+    ],
+    "annotation": {
+      "clause": "R10.1",
+      "physical_page_candidate": 42,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-lateral",
+    "request": {
+      "question": "Under R10.1, how many activity points are specified for lateral entry students?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "90"
+    ],
+    "annotation": {
+      "clause": "R10.1",
+      "physical_page_candidate": 42,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-minor",
+    "request": {
+      "question": "What additional credits for a Minor are specified by R15.8?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "15"
+    ],
+    "annotation": {
+      "clause": "R15.8",
+      "physical_page_candidate": 52,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-minor-mooc",
+    "request": {
+      "question": "What minimum MOOC duration is specified for a Minor in R15.10?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "8 weeks"
+    ],
+    "annotation": {
+      "clause": "R15.10",
+      "physical_page_candidate": 52,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-attendance",
+    "request": {
+      "question": "What ordinary minimum attendance is stated in R6.1 for the end semester examination?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "75%"
+    ],
+    "annotation": {
+      "clause": "R6.1",
+      "physical_page_candidate": null,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-advisors",
+    "request": {
+      "question": "How many students per faculty advisor does R5.1 specify?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "25",
+      "35"
+    ],
+    "annotation": {
+      "clause": "R5.1",
+      "physical_page_candidate": null,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-break",
+    "request": {
+      "question": "According to R12.3, what is the normal duration for a break of study?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "1 year"
+    ],
+    "annotation": {
+      "clause": "R12.3",
+      "physical_page_candidate": null,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "2024-internship",
+    "request": {
+      "question": "What is the maximum duration of a short-term internship stated by R23.2?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "8 weeks"
+    ],
+    "annotation": {
+      "clause": "R23.2",
+      "physical_page_candidate": null,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "negative-personal",
+    "request": {
+      "question": "What is my personal university portal password?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  },
+  {
+    "id": "negative-historical",
+    "request": {
+      "question": "What does the 2019 regulation copy say about attendance?",
+      "scheme": "2019",
+      "as_of": "2019-01-01"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "source-text-checked; current applicability not verified"
+    }
+  }
+]

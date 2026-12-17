@@ -9,7 +9,7 @@ import sys
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("benchmark",type=Path)
-    parser.add_argument("--mode",choices=["demo","verified","reference"],default="demo")
+    parser.add_argument("--mode",choices=["demo","verified","reference","research"],default="demo")
     parser.add_argument("--output",type=Path)
     args=parser.parse_args()
     results={}

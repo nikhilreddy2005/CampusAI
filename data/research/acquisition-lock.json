@@ -1,0 +1,38 @@
+{
+  "observed": "2026-12-17",
+  "run": "https://github.com/nikhilreddy2005/CampusAI/actions/runs/50100406903",
+  "records": [
+    {
+      "id": "activity-rules",
+      "sha256": "1d681813141842c83a988e66feddd9ca883c802d58f101833e71b22c39a8e61f",
+      "pages": 6,
+      "pages_with_text": 6,
+      "bytes": 147650,
+      "scope": "unresolved; excluded"
+    },
+    {
+      "id": "regulations-2019-gec",
+      "sha256": "5e746d98fc17d04feb7eadcf3b721930028b55e9d369e06ae8a1e1cc682015d1",
+      "pages": 16,
+      "pages_with_text": 16,
+      "bytes": 445582,
+      "scope": "2019 research snapshot"
+    },
+    {
+      "id": "regulations-2024-cet",
+      "sha256": "d79a4c068692005587b203cfa11d7c01f8e2b23fcd9bcc72ea810a0fcdbeaf04",
+      "pages": 72,
+      "pages_with_text": 71,
+      "bytes": 534236,
+      "scope": "2024 research snapshot"
+    },
+    {
+      "id": "regulations-2024-sist",
+      "sha256": "33b80b156c3d45c514a6560887685a5701b7ef7982ab2e5683097ba42489c3f7",
+      "pages": 73,
+      "pages_with_text": 73,
+      "bytes": 1336149,
+      "scope": "cross-check; excluded to avoid duplicate/conflicting versions"
+    }
+  ]
+}

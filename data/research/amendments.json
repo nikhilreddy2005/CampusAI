@@ -1,0 +1,29 @@
+{
+  "status": "partial discovery; not an exhaustive applicability review",
+  "orders": [
+    {
+      "order": "15/2022/KTU",
+      "date": "2022-01-03",
+      "scheme": "2019",
+      "scope": "Rule 12 Honours amendments",
+      "url": "https://ee.cet.ac.in/downloads/ktuDocs/15-2022-KTU%20revised%20guidelines%20for%20B.Tech%28Honours%29%202019%20scheme.pdf",
+      "status": "indexed order text reviewed; institutional mirror; visual access failed"
+    },
+    {
+      "order": "2146/2024/KTU",
+      "date": "2024-08-02",
+      "scheme": "2019",
+      "scope": "Approval procedure for MOOCs under minor and honours",
+      "url": "https://www.nssce.ac.in/pdf/2146-2024-KTU.pdf",
+      "status": "indexed order text reviewed; institutional mirror; visual access failed"
+    },
+    {
+      "order": null,
+      "date": null,
+      "scheme": "2019",
+      "scope": "Reported 2025–26 credit progression waiver; exact order not located",
+      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/btech-ktu-waives-min-credit-requirement/articleshow/123125881.cms",
+      "status": "secondary reporting only; do not treat as authoritative"
+    }
+  ]
+}
