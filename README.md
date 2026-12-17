@@ -1,2 +1,32 @@
 # CampusAI
-RAG-Based University Academic Intelligence Assistant
+Local-first university academic intelligence assistant using retrieval-augmented generation (RAG). Initial target: KTU B.Tech CSE, 2019/2024 schemes. Not an official university service.
+
+**Zero paid API requirement.** The demo corpus is entirely fictional; never use it for real academic decisions. Real documents must be obtained and reviewed separately.
+
+## Windows quick start
+Install Python 3.11 or 3.12, Git and Ollama from their official sites. From PowerShell:
+```powershell
+git clone https://github.com/nikhilreddy2005/CampusAI.git
+cd CampusAI
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+ollama pull qwen2.5:1.5b
+.\.venv\Scripts\python.exe -m campusai.cli ingest data/demo/manifest.json
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m uvicorn campusai.api:app --host 127.0.0.1 --port 8000
+```
+In another PowerShell terminal, from the project directory:
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run ui.py --server.address 127.0.0.1
+```
+Choose synthetic demo mode, 2024 scheme, as-of date 2026-12-17, and ask "When does the simulated course registration window close?" Start Ollama if it is not running. Initial model downloads require internet and disk space. Linux/macOS: use python3.12 and .venv/bin/python instead.
+
+## Pipeline
+PDF/TXT/Markdown → page-aware chunks → SQLite catalog → BGE embeddings → Qdrant local vector index + BM25 → reciprocal rank fusion → optional cross-encoder reranking → Ollama → exact quote and citation checks → answer or abstention.
+
+## Evaluation
+```powershell
+.\.venv\Scripts\python.exe -m campusai.cli evaluate data/demo/benchmark.json --mode demo
+.\.venv\Scripts\python.exe -m campusai.cli evaluate data/demo/benchmark.json --mode demo --generate
+```
+See docs/architecture.md and docs/data.md for configuration, data governance and limitations. Unit tests and synthetic fixtures are not substitutes for real-domain evaluation. No accuracy claims are made before measuring them.
