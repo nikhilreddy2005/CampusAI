@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'data/research/**'
+      - 'requirements*.txt'
       - 'campusai/clauses.py'
       - 'campusai/catalog.py'
       - 'campusai/service.py'
@@ -52,5 +53,11 @@ jobs:
           docker exec campusai-ollama ollama pull qwen2.5:1.5b
       - name: Actual hybrid LLM evaluation
         run: python -m campusai.cli evaluate data/research/benchmark.json --mode research --generate
+      - name: Natural-question extractive stress test
+        env:
+          CAMPUSAI_ENGINE: extractive
+        run: python -m campusai.cli evaluate data/research/natural-benchmark.json --mode research --generate
+      - name: Natural-question hybrid stress test
+        run: python -m campusai.cli evaluate data/research/natural-benchmark.json --mode research --generate
       - if: always()
         run: docker rm -f campusai-ollama || true

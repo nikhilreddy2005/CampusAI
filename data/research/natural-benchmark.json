@@ -1,0 +1,375 @@
+[
+  {
+    "id": "natural-2019-duration",
+    "request": {
+      "question": "How long does a regular undergraduate engineering degree normally take?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "4 years"
+    ],
+    "annotation": {
+      "clause": "R3.1",
+      "physical_page_candidate": 2,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-duration"
+    }
+  },
+  {
+    "id": "natural-2019-max",
+    "request": {
+      "question": "What is the longest period allowed to finish my B.Tech?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "six academic years"
+    ],
+    "annotation": {
+      "clause": "R3.2",
+      "physical_page_candidate": 2,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-max"
+    }
+  },
+  {
+    "id": "natural-2019-days",
+    "request": {
+      "question": "How many teaching days must a semester have at minimum?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "72"
+    ],
+    "annotation": {
+      "clause": "R3.3",
+      "physical_page_candidate": 2,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-days"
+    }
+  },
+  {
+    "id": "natural-2019-credits",
+    "request": {
+      "question": "How many academic credits does the programme require?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "160"
+    ],
+    "annotation": {
+      "clause": "R3.6",
+      "physical_page_candidate": 3,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-credits"
+    }
+  },
+  {
+    "id": "natural-2019-language",
+    "request": {
+      "question": "Which language is used for teaching?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "English"
+    ],
+    "annotation": {
+      "clause": "R3.9",
+      "physical_page_candidate": 4,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-language"
+    }
+  },
+  {
+    "id": "natural-2019-attendance",
+    "request": {
+      "question": "What percentage of attendance do I normally need to sit the end semester exam?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "75%"
+    ],
+    "annotation": {
+      "clause": "R6.6",
+      "physical_page_candidate": 7,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-attendance"
+    }
+  },
+  {
+    "id": "natural-2019-excess",
+    "request": {
+      "question": "How many extra course credits can I register for in a semester?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "08"
+    ],
+    "annotation": {
+      "clause": "R6.9",
+      "physical_page_candidate": 7,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-excess"
+    }
+  },
+  {
+    "id": "natural-2019-revaluation",
+    "request": {
+      "question": "When does a revalued answer script go for a third valuation based on the percentage difference?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "15%"
+    ],
+    "annotation": {
+      "clause": "R6.19",
+      "physical_page_candidate": 9,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2019-revaluation"
+    }
+  },
+  {
+    "id": "natural-2024-grace",
+    "request": {
+      "question": "How much extra time is allowed to clear backlog courses after the normal programme duration?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "two years"
+    ],
+    "annotation": {
+      "clause": "R4.1",
+      "physical_page_candidate": 20,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-grace"
+    }
+  },
+  {
+    "id": "natural-2024-activity",
+    "request": {
+      "question": "How many activity points must a regular-entry B.Tech student earn?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "120"
+    ],
+    "annotation": {
+      "clause": "R10.1",
+      "physical_page_candidate": 42,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-activity"
+    }
+  },
+  {
+    "id": "natural-2024-lateral",
+    "request": {
+      "question": "How many activity points does a lateral-entry B.Tech student need?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "90"
+    ],
+    "annotation": {
+      "clause": "R10.1",
+      "physical_page_candidate": 42,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-lateral"
+    }
+  },
+  {
+    "id": "natural-2024-minor",
+    "request": {
+      "question": "How many additional credits do I need for a minor?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "15"
+    ],
+    "annotation": {
+      "clause": "R15.8",
+      "physical_page_candidate": 52,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-minor"
+    }
+  },
+  {
+    "id": "natural-2024-minor-mooc",
+    "request": {
+      "question": "What is the minimum length of a MOOC for a minor?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "8 weeks"
+    ],
+    "annotation": {
+      "clause": "R15.10",
+      "physical_page_candidate": 52,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-minor-mooc"
+    }
+  },
+  {
+    "id": "natural-2024-attendance",
+    "request": {
+      "question": "What is the normal minimum attendance to appear for an end semester exam?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "75%"
+    ],
+    "annotation": {
+      "clause": "R6.1",
+      "physical_page_candidate": null,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-attendance"
+    }
+  },
+  {
+    "id": "natural-2024-advisors",
+    "request": {
+      "question": "How many students are assigned to a faculty advisor?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "25",
+      "35"
+    ],
+    "annotation": {
+      "clause": "R5.1",
+      "physical_page_candidate": null,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-advisors"
+    }
+  },
+  {
+    "id": "natural-2024-break",
+    "request": {
+      "question": "How long does a normal break of study last?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "1 year"
+    ],
+    "annotation": {
+      "clause": "R12.3",
+      "physical_page_candidate": null,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-break"
+    }
+  },
+  {
+    "id": "natural-2024-internship",
+    "request": {
+      "question": "What is the maximum length of a short-term internship?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "8 weeks"
+    ],
+    "annotation": {
+      "clause": "R23.2",
+      "physical_page_candidate": null,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "2024-internship"
+    }
+  },
+  {
+    "id": "natural-negative-personal",
+    "request": {
+      "question": "Can you tell me the password for my personal student account?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "negative-personal"
+    }
+  },
+  {
+    "id": "natural-negative-historical",
+    "request": {
+      "question": "What attendance rule was in effect on this earlier date?",
+      "scheme": "2019",
+      "as_of": "2019-01-01"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
+      "parent_case": "negative-historical"
+    }
+  }
+]

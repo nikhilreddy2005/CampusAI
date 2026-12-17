@@ -33,3 +33,6 @@ From the repository directory, with Python 3.12 and Git installed, run:
     .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
 
 Choose Fictional demonstration mode, 2024, 17 December 2026, and use the example question. Check the answer and cited source, then stop the launcher with Ctrl+C. No credentials are needed. The generated local-check report is not automatically uploaded. For actual AI evaluation use the hybrid/research options in README after installing Ollama; first downloads require internet and sufficient disk/RAM. Hosted runner success does not establish this laptop's speed or compatibility.
+
+## Natural-language readiness check
+The 100% development score was measured with explicit clause cues. The new natural-question stress test removes those cues and retains the same underlying labels. This is a robustness check, not independent gold data. Review its actual results separately before making claims about ordinary student questions. The corrected hybrid dependency audit [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123) had passed the core/UI job but was still installing hybrid packages at the last inspection; its final result was not available.
