@@ -54,6 +54,28 @@
       "scope": "Reported approved MOOC alternative for certain missed honours/minor exams",
       "url": "https://it.scribd.com/document/862660563/Circular-5521-Dt-15-05-2025-Minor-Honours",
       "status": "secondary reproduction of clarification; primary order still required"
+    },
+    {
+      "order": "1925/2022/KTU",
+      "date": "2022-08-11",
+      "scheme": "2019",
+      "scope": "Inter-college transfer rules in paragraph 9 modified; applicable to regular B.Tech, subject to Board ratification.",
+      "url": "https://www.cet.ac.in/wp-content/uploads/2022/08/1925-2022-KTU.pdf",
+      "status": "extracted primary-order copy text reviewed; screenshot inaccessible; official original and later amendments outstanding",
+      "references": [
+        "433/2022/KTU"
+      ]
+    },
+    {
+      "order": "1867/2023/KTU",
+      "date": "2023-07-27",
+      "scheme": "2015 (outside target; corroboration only)",
+      "scope": "CGPA conversion order for 2015, also references earlier 2019 conversion amendment 1584/2023/KTU.",
+      "url": "https://blog.civilianz.com/wp-content/uploads/2023/11/KTU-cgpa-to-percentage-1.pdf",
+      "status": "text and rendered page 1 inspected; not an official-domain copy",
+      "references": [
+        "1584/2023/KTU"
+      ]
     }
   ]
 }
