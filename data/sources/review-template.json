@@ -1,0 +1,18 @@
+{
+  "documents": [
+    {
+      "id": "replace-with-stable-id",
+      "version": "replace-with-revision",
+      "title": "Replace after checking the PDF",
+      "path": "replace.pdf",
+      "source_url": "https://ktu.edu.in/",
+      "status": "unverified",
+      "scheme": "2019",
+      "semester": null,
+      "effective_from": null,
+      "effective_to": null,
+      "sha256": null,
+      "reviewed_by": null
+    }
+  ]
+}

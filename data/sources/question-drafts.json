@@ -1,0 +1,389 @@
+{
+  "status": "unannotated; not a runnable benchmark",
+  "questions": [
+    {
+      "id": "reg-2019-1",
+      "question": "What is the normal duration of the B.Tech programme?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-1",
+      "question": "What is the normal duration of the B.Tech programme?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-2",
+      "question": "What is the maximum period allowed to complete the programme?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-2",
+      "question": "What is the maximum period allowed to complete the programme?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-3",
+      "question": "How many credits are needed for graduation?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-3",
+      "question": "How many credits are needed for graduation?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-4",
+      "question": "What are the criteria for semester promotion?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-4",
+      "question": "What are the criteria for semester promotion?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-5",
+      "question": "What is the minimum attendance requirement?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-5",
+      "question": "What is the minimum attendance requirement?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-6",
+      "question": "How is a theory course assessed?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-6",
+      "question": "How is a theory course assessed?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-7",
+      "question": "How is a laboratory course assessed?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-7",
+      "question": "How is a laboratory course assessed?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-8",
+      "question": "When can a student register for honours?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-8",
+      "question": "When can a student register for honours?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-9",
+      "question": "What are the conditions for a minor?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-9",
+      "question": "What are the conditions for a minor?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-10",
+      "question": "What happens when a student fails a course?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-10",
+      "question": "What happens when a student fails a course?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-11",
+      "question": "What is the procedure for revaluation?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-11",
+      "question": "What is the procedure for revaluation?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-12",
+      "question": "What are the student activity requirements?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-12",
+      "question": "What are the student activity requirements?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-13",
+      "question": "What are the rules for inter-college transfer?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-13",
+      "question": "What are the rules for inter-college transfer?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-14",
+      "question": "What is the procedure for course withdrawal?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-14",
+      "question": "What is the procedure for course withdrawal?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2019-15",
+      "question": "What is the rule for improvement examinations?",
+      "scheme": "2019",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "reg-2024-15",
+      "question": "What is the rule for improvement examinations?",
+      "scheme": "2024",
+      "category": "regulations",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-1",
+      "question": "What are the compulsory courses and credits in semester 1 for CSE?",
+      "scheme": "2019",
+      "semester": 1,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-2",
+      "question": "What are the compulsory courses and credits in semester 2 for CSE?",
+      "scheme": "2019",
+      "semester": 2,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-3",
+      "question": "What are the compulsory courses and credits in semester 3 for CSE?",
+      "scheme": "2019",
+      "semester": 3,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-4",
+      "question": "What are the compulsory courses and credits in semester 4 for CSE?",
+      "scheme": "2019",
+      "semester": 4,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-5",
+      "question": "What are the compulsory courses and credits in semester 5 for CSE?",
+      "scheme": "2019",
+      "semester": 5,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-6",
+      "question": "What are the compulsory courses and credits in semester 6 for CSE?",
+      "scheme": "2019",
+      "semester": 6,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-7",
+      "question": "What are the compulsory courses and credits in semester 7 for CSE?",
+      "scheme": "2019",
+      "semester": 7,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2019-8",
+      "question": "What are the compulsory courses and credits in semester 8 for CSE?",
+      "scheme": "2019",
+      "semester": 8,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-1",
+      "question": "What are the compulsory courses and credits in semester 1 for CSE?",
+      "scheme": "2024",
+      "semester": 1,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-2",
+      "question": "What are the compulsory courses and credits in semester 2 for CSE?",
+      "scheme": "2024",
+      "semester": 2,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-3",
+      "question": "What are the compulsory courses and credits in semester 3 for CSE?",
+      "scheme": "2024",
+      "semester": 3,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-4",
+      "question": "What are the compulsory courses and credits in semester 4 for CSE?",
+      "scheme": "2024",
+      "semester": 4,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-5",
+      "question": "What are the compulsory courses and credits in semester 5 for CSE?",
+      "scheme": "2024",
+      "semester": 5,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-6",
+      "question": "What are the compulsory courses and credits in semester 6 for CSE?",
+      "scheme": "2024",
+      "semester": 6,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-7",
+      "question": "What are the compulsory courses and credits in semester 7 for CSE?",
+      "scheme": "2024",
+      "semester": 7,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    },
+    {
+      "id": "curr-2024-8",
+      "question": "What are the compulsory courses and credits in semester 8 for CSE?",
+      "scheme": "2024",
+      "semester": 8,
+      "category": "curriculum",
+      "as_of": null,
+      "expected_evidence": null
+    }
+  ]
+}

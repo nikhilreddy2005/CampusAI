@@ -1,0 +1,154 @@
+{
+  "sources": [
+    {
+      "id": "activity-rules",
+      "title": "Activity point rules",
+      "url": "https://app.ktu.edu.in/downloads/Rules_For_Assigning_Student_Activity_Points.pdf",
+      "origin": "official",
+      "kind": "pdf",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "activity-tutorial",
+      "title": "Activity point tutorial",
+      "url": "https://app.ktu.edu.in/downloads/student_activitypoints_tutorial.pdf",
+      "origin": "official",
+      "kind": "pdf",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "student-faq",
+      "title": "University student portal FAQ",
+      "url": "https://app.ktu.edu.in/eu/anon/studentFAQ.htm",
+      "origin": "official",
+      "kind": "directory",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "scheme-portal",
+      "title": "University scheme portal",
+      "url": "https://ktu.edu.in/academics/scheme",
+      "origin": "official",
+      "kind": "directory",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "regulations-2019-official-portal",
+      "title": "2019 academic regulation portal",
+      "url": "https://ktu.edu.in/eu/acd/academicRegulation2019.htm",
+      "origin": "official",
+      "kind": "directory",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "regulations-2019-gec",
+      "title": "2019 regulation reference copy",
+      "url": "https://gecskp.ac.in/pdf/KTU_b.tech_regulation_2019.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "regulations-2024-cet",
+      "title": "2024 regulation reference copy",
+      "url": "https://me.cet.ac.in/downloads/26-09-2025/B.Tech%20Academic%20Regulations%20KTU%202024%20Scheme.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2024",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "cse-curriculum-2024",
+      "title": "CSE 2024 curriculum reference copy",
+      "url": "https://www.meaec.edu.in/uploads/CURRICULAM2024.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2024",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "cse-curriculum-2019",
+      "title": "CSE 2019 curriculum reference copy",
+      "url": "https://www.meaec.edu.in/uploads/CURRICULUM-2019.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "cse-honours-minor-2021",
+      "title": "2021 CSE honours/minor amendment reference copy",
+      "url": "https://www.marian.ac.in/public/images/uploads/1111-2021-KTUModificationsyllabushonorsminorCSE.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "calendar-2024",
+      "title": "2024 academic calendar reference copy",
+      "url": "https://ece.cet.ac.in/wp-content/uploads/2024/07/1882-2024-KTU-Academic-Calendar-UG_compressed.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "mea-cse-directory",
+      "title": "CSE curriculum, syllabi and calendars directory",
+      "url": "https://www.meaec.edu.in/cs-academics.php",
+      "origin": "institutional-mirror",
+      "kind": "directory",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "gec-regulations-directory",
+      "title": "GEC Palakkad regulation directory",
+      "url": "https://gecskp.ac.in/rules.php",
+      "origin": "institutional-mirror",
+      "kind": "directory",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "cce-cse-directory",
+      "title": "CCE curriculum directory",
+      "url": "https://www.cce.edu.in/department/CSE/curriculum_and_syllabus",
+      "origin": "institutional-mirror",
+      "kind": "directory",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "cce-regulations-directory",
+      "title": "CCE regulation directory",
+      "url": "https://www.cce.edu.in/aboutCCE/ktu_aicte_regulations",
+      "origin": "institutional-mirror",
+      "kind": "directory",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    }
+  ]
+}
