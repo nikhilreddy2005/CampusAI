@@ -4,6 +4,7 @@ import math
 from time import perf_counter
 from .models import Ask
 from .service import Service
+from .clauses import requested_clauses
 
 def evaluate(path,mode,generate=False):
     rows = json.loads(path.read_text(encoding="utf-8"))
@@ -24,6 +25,10 @@ def evaluate(path,mode,generate=False):
             "reciprocal_rank":1/rank if rank else (0 if expected else None),
             "latency_ms":round((perf_counter()-start)*1000,3),
             "negative_retrieval_empty":not ids if not expected else None}
+        clause = (row.get("annotation") or {}).get("clause")
+        requested = requested_clauses(clause or "")
+        result["retrieved_pages"] = [{"document":c.document.id,"version":c.document.version,"page":c.page} for c in chunks]
+        result["clause_marker_hit_at_5"] = any(requested & requested_clauses(c.text) for c in chunks if c.document.id in expected) if requested else None
         if generate:
             answer = service.ask(req)
             actual = " ".join(c.text for c in answer.claims).casefold()
@@ -32,9 +37,11 @@ def evaluate(path,mode,generate=False):
                 abstention_correct=(answer.status=="abstained") == (not expected),
                 answer_contains_correct=all(t.casefold() in actual for t in terms) if terms else None,
                 citation_document_precision=(sum(c.citation.document_id in expected for c in answer.claims)/len(answer.claims)) if answer.claims else None,
-                answer_latency_ms=answer.latency_ms)
+                answer_latency_ms=answer.latency_ms,
+                answer_method=answer.method,
+                evidence_clause_marker_hit=any(requested & requested_clauses(c.citation.quote) for c in answer.claims if c.citation.document_id in expected) if requested else None)
         details.append(result)
-    keys = ["recall_at_5","reciprocal_rank","latency_ms","abstention_correct","answer_contains_correct","citation_document_precision","answer_latency_ms","negative_retrieval_empty"]
+    keys = ["recall_at_5","reciprocal_rank","latency_ms","abstention_correct","answer_contains_correct","citation_document_precision","answer_latency_ms","negative_retrieval_empty","clause_marker_hit_at_5","evidence_clause_marker_hit"]
     summary = {k:mean(vals) for k in keys if (vals := [r[k] for r in details if r.get(k) is not None])}
     for key in ("latency_ms","answer_latency_ms"):
         values=sorted(r[key] for r in details if r.get(key) is not None)

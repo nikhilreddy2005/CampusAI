@@ -1,0 +1,1446 @@
+{
+  "status": "candidate URLs only; exact-file duplicates and applicability require review",
+  "target": 200,
+  "count": 196,
+  "sources": [
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/15-2022-KTU%20revised%20guidelines%20for%20B.Tech(Honours)%202019%20scheme.pdf",
+      "title": "15-2022-KTU revised guidelines for B.Tech(Honours) 2019 scheme.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-9b7e84071a18e1ac231f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/1584-2023-KTU_R.6.21%20CGPA%20to%20Percentage%20Conversion.pdf",
+      "title": "1584-2023-KTU_R.6.21 CGPA to Percentage Conversion.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-fd92297c5f7482a5fd07",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/2033-2021-KTU.pdf",
+      "title": "2033-2021-KTU.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-cddedf4629b060dcc45d",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/2034-2021-KTU.pdf",
+      "title": "2034-2021-KTU.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-400f254add3eb34a3f11",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Amendment%20to%20M.Tech%20Ordinance%20-Revised2015.pdf",
+      "title": "Amendment to M.Tech Ordinance -Revised2015.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-23203a093fe2751db42e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/B.tech_regulation2019.pdf",
+      "title": "B.tech_regulation2019.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-4b36a4c57d329d33e285",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/General%20Guidelines%20for%20Programme%20Elective%20Courses.pdf",
+      "title": "General Guidelines for Programme Elective Courses.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-dc4ed4e56422c3dd9c4b",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Honours%20guidelines%20UO%20Order%2012.03.2018%20.pdf",
+      "title": "Honours guidelines UO Order 12.03.2018 .pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-c54a636bad496a960c53",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/KTU%20-MTech%20ordinance2015.pdf",
+      "title": "KTU -MTech ordinance2015.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-0252511d095275a8089c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/KTURelaxationofattendancetofemalestudent.pdf",
+      "title": "KTURelaxationofattendancetofemalestudent.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-ee74c25ed82cb18b3150",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/M.TECH%20CURRICULUM%20TEMPLATE.pdf",
+      "title": "M.TECH CURRICULUM TEMPLATE.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-4e1c7b92fc16c639ead9",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/MtechRegulation22.pdf",
+      "title": "MtechRegulation22.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-037d77428810a9a6c903",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Provision%20for%20internship.pdf",
+      "title": "Provision for internship.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-5f4479dc56de7d4a6a10",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Research_Regulations-2023-1166-2023-KTU.pdf",
+      "title": "Research_Regulations-2023-1166-2023-KTU.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-56e5bab8a6639b1a4a59",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/SlotwiseTimeTable-UG-Dec2020.pdf",
+      "title": "SlotwiseTimeTable-UG-Dec2020.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "id": "discovered-1a71394f6042e654588c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/BTECHandMTECHCALENDERJANJUN24.pdf",
+      "title": "BTECHandMTECHCALENDERJANJUN24.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-319e0b6fa62ef84cdd88",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/KTU_academic_Calender-2018-19.pdf",
+      "title": "KTU_academic_Calender-2018-19.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-3caf285cf5ed58da8d23",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/KTU_academic_Calender-July2018.pdf",
+      "title": "KTU_academic_Calender-July2018.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-446a7320b4536f4f3af2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/KTU_academic_calendar.pdf",
+      "title": "KTU_academic_calendar.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-62a97415c15203e3098c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/KTU_academic_calender-2019jan.pdf",
+      "title": "KTU_academic_calender-2019jan.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-aa2c2f7bd7e22cb2e8c3",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/KTU_academic_calnder-2019Jan-2.pdf",
+      "title": "KTU_academic_calnder-2019Jan-2.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-608188baf650d104c991",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/calendar_BtechKTU.pdf",
+      "title": "calendar_BtechKTU.pdf",
+      "discovered_on": "https://www.ee.cet.ac.in/program/",
+      "id": "discovered-95fb32f31eb7e857fdc7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/General Guidelines for Programme Elective Courses.pdf",
+      "title": "General Guidelines for Programme Elective Courses Dated 31.01.2023",
+      "discovered_on": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "id": "discovered-74707780a698795f984a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Provision for internship.pdf",
+      "title": "Provision for internship Dated: 27.06.2023",
+      "discovered_on": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "id": "discovered-343579751f5870c61d13",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/1584-2023-KTU_R.6.21 CGPA to Percentage Conversion.pdf",
+      "title": "CGPA to Percentage Conversion Dated 29.06.2023",
+      "discovered_on": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "id": "discovered-4bc159edd960fce4ab6f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/KTU -MTech ordinance2015.pdf",
+      "title": "KTU-MTech ordinance 2015 Scheme",
+      "discovered_on": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "id": "discovered-faf56e5622d9b9dc6664",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Amendment to M.Tech Ordinance -Revised2015.pdf",
+      "title": "Amendment to M.Tech Ordinance -Revised 2015 Scheme",
+      "discovered_on": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "id": "discovered-fc464163ee5d7657cef5",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/M.TECH CURRICULUM TEMPLATE.pdf",
+      "title": "M Tech Curriculum Template 2022 Scheme",
+      "discovered_on": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "id": "discovered-733d9366aaa27478b055",
+      "status": "unverified"
+    },
+    {
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2024/08/COMPUTERSCIENCEANDENGINEERINGS1-S8-.pdf",
+      "title": "VIEW",
+      "discovered_on": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "id": "discovered-05dd35ebced1d96c6e96",
+      "status": "unverified"
+    },
+    {
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2018/09/ktu_-btech_ordinance.pdf",
+      "title": "VIEW",
+      "discovered_on": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "id": "discovered-cb67a6189f03342ebb87",
+      "status": "unverified"
+    },
+    {
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2024/08/CS.pdf",
+      "title": "VIEW",
+      "discovered_on": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "id": "discovered-15e97fc3693f6623921f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2018/09/KTU-MTech-ordinance.pdf",
+      "title": "VIEW",
+      "discovered_on": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "id": "discovered-7dd78f73396cb099b9ea",
+      "status": "unverified"
+    },
+    {
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2024/08/IS.pdf",
+      "title": "VIEW",
+      "discovered_on": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "id": "discovered-0689c82b819e357260bc",
+      "status": "unverified"
+    },
+    {
+      "url": "https://cse.cet.ac.in/wp-content/uploads/2021/01/MTech-AI-Syllabus-2020.pdf",
+      "title": "VIEW",
+      "discovered_on": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "id": "discovered-cc8352e59738c03b194c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/Program_Outcomes_and_PSOs.pdf",
+      "title": "Program_Outcomes_and_PSOs",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-40ea1c813d8aed3d2f15",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/KTU_B. Tech_ Curriculum_ 2024.pdf",
+      "title": "KTU_B. Tech_ Curriculum_ 2024",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-18beebffcbcd4e5ce623",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/BTech2019Curriculum-CSE.pdf",
+      "title": "BTech2019Curriculum-CSE",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-c93eb2300d9a32c0ecc2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/Faculty List 2025_26.pdf",
+      "title": "Faculty list Academic year 2025-26",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-f47b583d87ea73604d3b",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/Faculty List 2024-25.pdf",
+      "title": "Faculty list Academic year 2024-25",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-f1d4250cc649ad3d4217",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/Faculty List 2023_24.pdf",
+      "title": "Faculty list Academic year 2023-24",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-d2ceb04097c4d261db61",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/Faculty List 2022-23.pdf",
+      "title": "Faculty list Academic year 2022-23",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-38b21d153e85f33dce7f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/student/passout2019.pdf",
+      "title": "B.Tech 2019 passout students list (2015 Admission batch)",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-78cb3266e93f2ea6d436",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/S7-CSE.pdf",
+      "title": "B.Tech Final year students list (2016 Admission batch)",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-e6233913583b0158d33c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/S5-CSE.pdf",
+      "title": "B.Tech 3rd year year students list (2017 Admission batch)",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-1239b7545929e9ac5452",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/S3-CSE.pdf",
+      "title": "B.Tech 2nd year students list (2018 Admission batch)",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-1edd4d32a633732119ca",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/S1-CSE.pdf",
+      "title": "B.Tech First year students list (2019 Admission batch)",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-95028ec55eafcd87fd96",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/placement_2018-19.pdf",
+      "title": "Placement list 2018-19",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-a6b54272d3b9df4e1eda",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/placement_2017-18.pdf",
+      "title": "Placement list 2017-18",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-ddb85ac13109dcef94f6",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/placement_2016-17.pdf",
+      "title": "Placement list 2016-17",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-5538fd2f049c07e64f07",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/cse/placement_2015-16.pdf",
+      "title": "Placement list 2015-16",
+      "discovered_on": "https://gecskp.ac.in/cse_downloads.php",
+      "id": "discovered-6e1d4b21214d9b075b4d",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/KTU_b.tech_regulation_2019.pdf",
+      "title": "BTech 2019 Regulation",
+      "discovered_on": "https://gecskp.ac.in/rules.php",
+      "id": "discovered-d769049ce0a3f32e8b26",
+      "status": "unverified"
+    },
+    {
+      "url": "https://gecskp.ac.in/pdf/KTU_2019_curriculum_S1_S2.pdf",
+      "title": "S1S2 B.Tech (2019) curriculum",
+      "discovered_on": "https://gecskp.ac.in/rules.php",
+      "id": "discovered-efb2eb5ed03ff3bed400",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Annexure%20G4-MCA%20Regulations%202026.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-d32bfbbfebe89b43af18",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/INTEGRATED%20MCA%20Curriculum_MEC%202026%20autonomous%20(2).pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-e257351dc57b3a6ac0cd",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/FIRST%20YR%20IMCA%20Syllabus%20MEC%20Autonomous%202026_FINAL.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-ae19b13ec5c779c97754",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Annexure%20G2-MTech%20Regulation%202026.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-494f5b65f7ac50ba52f4",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Mtech%20curriculum.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-d4ee9e5d3fa7344aa6d7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Mtech%20Syllabus%20I%20Year.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-c2d607d06ff1db330520",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Annexure%20G1%20-B%20Tech%20Regulations%202026.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-1b64c5b54bd7a91bb251",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B%20Tech%20Schemes.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-09875c4cccb7016e8c28",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B%20Tech%20First%20Year%20Syllabus.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-46d1a0613518fd6d317a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/KTU%20_B%20_TECH_CURRICULUM_2024.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-7249cb5d7751dd520246",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/BTech2019Curriculum.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-0ac42dcca2cf924b22fb",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.TechRegulations_2024.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-c4c2a559ddc0ac1f0a1f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech_2024_1st%20Year%20Syllabus_Group-A%20(1).pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-2bc94eba881f57b37aa5",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech_2024_1st%20Year%20Syllabus_Group-B%20(1).pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-1839b5d2c3074ca9ecd1",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech_2024_1st%20Year%20Syllabus_Group-C%20(1).pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-02a81493d30840c1369f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech_2024_1st%20Year%20Syllabus_Group-D%20(1).pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-3a86d4c333ca1994f5b7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Computer%20Science%20and%20Engineering%20(1).pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-37943662d19e9c06e00c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Electronics%20and%20Computer%20Engineering.pdf",
+      "title": "Click Here",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-5692bf0f0caacab4a71e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/New%20One%20Page%20S8%20MECacademic_Calender%20Even%2026-27.pdf",
+      "title": "College Academic Calender S8 (December 2026 - April 2027)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-48f1e8f03cebdac98a44",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/New%20One%20Page%20S4%2CS6%20MECacademic_Calender%20Even%2026-27.pdf",
+      "title": "College Academic Calender S4,S6 (December 2026 - April 2027)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-1c11efcde862b68e357a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S1academic_Calender%20Odd%2026-27.pdf",
+      "title": "College Academic Calender S1(Aug 2026 to Dec 2026)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-1b3349364f2868ab5cd2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S3%2CS5%20S7%20MECacademic_Calender%20Odd%2026-27.pdf",
+      "title": "College Academic Calender S3,S5,S7 (July 2026 to Nov 2026)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-ded5ab32bf7fd1a39581",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/academic_calender_25-26_even.pdf",
+      "title": "College Academic Calender S2,S4,S6,S8(Dec 2025 to April 2026)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-51c3932bcfcf0c2648a9",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/One%20Page%20S3%2CS5%20S7%20MECacademic_Calender%20Odd%2025-26.pdf",
+      "title": "College Academic Calender S1,S3,S5,S7 (July 2025 to November 2025)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-027256670372ac12c3f2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/1.%20B.%20Tech%20Academic%20Calender%20_S4_S6_S8_Dec%2024-May%2025%20(1)-1.pdf",
+      "title": "College Academic Calender S2,S4,S6,S8 (December 2024 to May 2025)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-864ffc4486b3cb1527c3",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S3%2CS5%20S7%20MECacademic_Calender%20Odd%2024-25.pdf",
+      "title": "College Academic Calender S3,S5,S7 (July 2024 to November 2024)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-9a60afea28e08e60d5d0",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/1._B._Tech_Academic_Calender__S2_S4_S6_S8_Jan_24-Jun_24_v3_1.pdf",
+      "title": "College Academic Calender S2,S4,S6,S8 (January 2024 to June 2024)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-f533b6000fb8809c85d7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic%20Calendar%20-%20B.Tech%20S8%2CS4%20%26%20S6%20-Jan23%20to%20June23%20(1).pdf",
+      "title": "College Academic Calender S2,S4,S6,S8(January 2023 to June 2023)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-88d6cd12c1756002a8b8",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic%20Calendar%20-%20B.Tech%20S3%2C5%2C7%20(Revised)%20(1).pdf",
+      "title": "College Academic Calender S3,S5,S7(Sep 2022- Jan 2023)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-b9baaf8deda0f887e759",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/One%20Page%20S6%20MECacademic_Calender-March-July%202022.xlsx.pdf",
+      "title": "College Academic Calender S6(April 2022 - August 2022)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-260bca2575ce3b3686ed",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/One%20Page%20S2MECacademic_Calender-March-July%202022.pdf",
+      "title": "College Academic Calender S2(April 2022 - August 2022)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-b2e0d7afff44e710d769",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S2%20Revised%20Calender%20(1).pdf",
+      "title": "Revised College Academic Calender S2(April 2021 - September 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-8eb0a563e73c8cf95195",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S4%20Revised%20calender.pdf",
+      "title": "Revised College Academic Calender S4(April 2021 - September 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-146c42d5cd730ed79fef",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/One%20Page%20S6%20MECacademic_Calender-March-July21New%20(1).pdf",
+      "title": "College Academic Calender S6(March 2021 - July 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-598cef4eed81c9be62c5",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/College%20Calendat%20March%202021%20to%20July%202021.pdf",
+      "title": "College Academic Calender S8(March 2021 - July 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-c3a7d95eca8f5d8ba411",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/MCE%20AC%20CAL%20I%20Year(Nov2020%20-April%202021)1%20(1)%20%20Revised_1.pdf",
+      "title": "College Academic Calender S1(November 2020 - April 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-869ecda5ab81392738d7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/MCE%20ACADEMIC%20CALENDAR(Aug-dec%202020)1%20(1).pdf",
+      "title": "C",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-4c308f7324b45eabae47",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/academic-calender-19-20-even-revised.pdf",
+      "title": "Revised College Academic Calendar (January 2020 - July 2020)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-a7c7658073d1467eb019",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/MCE-AC-CAL(Jan-May2020)final-1-1.pdf",
+      "title": "College Academic Calendar (January 2020 - July 2020)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-4303fdb4d0ae45673d17",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/MCE-ACADEMIC-CALENDAR(jul2019-jan2020).pdf",
+      "title": "College Academic Calendar (July 2019 - January 2020)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-e20f1c832de7952dabb6",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic-Calender-1.pdf",
+      "title": "College Academic Calendar (January 2019 - July 2019)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-c2f3606faab16ef692a9",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/MCE-ACADEMIC-CALENDAR(jul-jan2018)-1.pdf",
+      "title": "College Academic Calendar (July 2018 - January 2019",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-b5a6b6adf4f43b652ace",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/acaademic-calender-17-18-even-1.pdf",
+      "title": "College Academic Calendar (January 2018 - May 2018",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-836201e835c13c87280f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.TechAcademicCalender_OddandEvenSem_July25Jan-June26.pdf",
+      "title": "KTU UG Academic Calender Odd and Even Semester(July 2025 - June 2026)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-c7556c7c0439e7151de0",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/1.B.TechAcademicCalender_S2_S4_S6_S8Jan24-Jun24.pdf",
+      "title": "KTU UG  Academic Calender Even Semester (January 2024 - June 2024)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-4583cade01184754fa25",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/BTech%20Academic%20Calendar%20(1).pdf",
+      "title": "KTU Academic Calender Odd Semester (July 2023 - January2024",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-ca9a78a9acb9f65bc410",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.TechS7S5S3%2CBHMCTS5S3%2CM.PlanS3%2CM.ArchS3.pdf",
+      "title": "KTU UG Academic Calender Odd Semester(September 2022 to January 2023)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-be3d32ca275e4eb53f51",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic%20Calendar-UG%20Programmes.pdf",
+      "title": "KTU UG Academic Calender Even Semester(March 2022 to August 2022)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-12e1b7c3158dbc12797b",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic%20Calendar-PG%20Programmes.pdf",
+      "title": "KTU PG Academic Calender Even Semester(March 2022 to August 2022)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-1479627e08cd12274939",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.TechS7-%20sep2021%20to%20jan%202022.pdf",
+      "title": "KTU Academic Calender S7(September 2021 to January 2022)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-323942c517d85f29cd97",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic%20Calender_S1S33S5.pdf",
+      "title": "KTU Academic Calender S1S3S5 (November 2021 - March 2022)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-cde7fb944be3c4ed1be6",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/academic%20calender%20s4S2.pdf",
+      "title": "Revised KTU Academic Calendar S2 & S4 ( April 2021 - October 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-e6db05d8f10573f11b55",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/March%202021%20to%20July%202021.pdf",
+      "title": "KTU Academic Calendar ( March 2021 - July 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-46061db0100a4fbdd8e7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/2020%2010%2005%20%20Academic%20Calendar%20-%20June%202020%20to%20January%202021.pdf",
+      "title": "KTU Academic Calendar ( June 2020 - January 2021)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-85372e3eb4b0b6c29e8e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/AcademicCalendareven(Jan2020-Aug2020).pdf",
+      "title": "KTU Academic Calendar ( January 2020 - August 2020)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-54200a23792d687cf9e7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/KTUAcademiccalender2019-20odd.pdf",
+      "title": "KTU Academic Calendar ( July 2019 - January 2020)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-02ab9402438fa73dc684",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Updated Academic_Calander_even_19(1).pdf",
+      "title": "Revised KTU Academic Calendar ( January 2019 - August 2019)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-49573fccdfa80069a30c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/KTUAcademicCalenderforevensemester2019.pdf",
+      "title": "KTU Academic Calendar ( January 2019 - August 2019)",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-3f4f12bf63961e8450e6",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/calendar-2018-2019.pdf",
+      "title": "KTU Academic Calendar 2018 - 2019",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-29bcb3eb15a80d739f08",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic Calendar 2017-18 (1)(1).pdf",
+      "title": "KTU Academic Calendar 2017-2018",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-502ea15adab0cd9fe29f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Academic Calendar 16-17 -B_Tech-Even Sem(1).pdf",
+      "title": "KTU Academic Calendar (Even Semester) 2016-2017",
+      "discovered_on": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "id": "discovered-ff53fbbc4829cf550798",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech%20Curriculum-2024.pdf",
+      "title": "2024 Curicullum",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-053ba889e6c359e5fffe",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech%20Syllabus-2024.pdf",
+      "title": "S3,S4,S5,S6,S7,S8  Syllabus",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-b3b80eff61e985f03312",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech%20Syllabus-2019.pdf",
+      "title": "B.Tech Syllabus",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-698c81d5ff7a104045c3",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/s1%202019%20scheme.pdf",
+      "title": "S1 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-988850d8be43f8017b32",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S2%202019%20scheme.pdf",
+      "title": "S2 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-e1404ae8af2ceea6e214",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S3%20COMPUTER%20SCIENCE%20AND%20ENGINEERING%202019.pdf",
+      "title": "S3 S4 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-d86e9446f7bfa93844d0",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Computer%20Science%20and%20Engineering.pdf",
+      "title": "S5 S6 B.Tech Computer Science & Engineering (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-3f19eafc406089869d38",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/COMPUTER%20SCIENCE%20AND%20ENGINEERING%20S7%20%26%20S8_compressed.pdf",
+      "title": "S7 S8 B.TECH Computer Science & Engineering (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-ead098b6ce215d0eac3e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/Syllabus_for_S1_and_S2_KTUmodified15_06_2016 -compressed.pdf",
+      "title": "S1 & S2 COMPUTER SCIENCE(KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-ea6620a48df2ce39ff8e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/complete.pdf",
+      "title": "S3 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-33cfaeebbd6a69f64b15",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S4 COMPLETE.pdf",
+      "title": "S4 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-b4d3ade6a5e8bceb6ba8",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S5combinepdf.pdf",
+      "title": "S5 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-452f5d9b4961b909c537",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S6 combinepdf (1).pdf",
+      "title": "S6 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-5059126f0fd642bd4ab3",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S7 combinepdf (2).pdf",
+      "title": "S7 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-b570893b358879500426",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.marian.ac.in/public/images/uploads/S8 combinepdf (3).pdf",
+      "title": "S8 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "discovered_on": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "id": "discovered-40eb0e0a030cca5e8b53",
+      "status": "unverified"
+    },
+    {
+      "url": "https://ahalia.ac.in/wp-content/uploads/2026/04/NBA-Accreditation-Certificate-2026.pdf",
+      "title": "NBA Accreditation",
+      "discovered_on": "https://ahalia.ac.in/academics/departments/computer-science-and-engineering/cse-academics/",
+      "id": "discovered-42884b6b2cda00b806c2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://ahalia.ac.in/wp-content/uploads/2025/07/Computer-Science-and-Engg.pdf",
+      "title": "2024 KTU Curriculum",
+      "discovered_on": "https://ahalia.ac.in/academics/departments/computer-science-and-engineering/cse-academics/",
+      "id": "discovered-744ff5037a6f9268b803",
+      "status": "unverified"
+    },
+    {
+      "url": "https://ahalia.ac.in/wp-content/uploads/2025/07/Computer-Science-and-Engineering-1.pdf",
+      "title": "Semester III – VIII",
+      "discovered_on": "https://ahalia.ac.in/academics/departments/computer-science-and-engineering/cse-academics/",
+      "id": "discovered-420a425643fc269ff115",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/assets/images/EEE Curriculam.pdf",
+      "title": "Curriculum (EEE)",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-17449163758b3bf4ddb2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/assets/images/KTU S3 & S4 Syllabus.pdf",
+      "title": "Syllabus S3,S4 ( EEE)",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-a023fd1af130b3402040",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/assets/images/KTU S5 & S6 SYLLABUS.pdf",
+      "title": "Syllabus S5, S6 (EEE)",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-3418a4c56105831c630a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/assets/images/ELECTRICAL AND ELECTRONICS ENGINEERING S7 & S8.pdf",
+      "title": "Syllabus S7 & S8 (EEE)",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-952731355fe7ca69d5fd",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/ktu/handbook.pdf",
+      "title": "Students Hand Book",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-80284360fa0a51e3c945",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/ktu/calender-18-19.pdf",
+      "title": "Academic Calender July 2018 to June 2019",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-82dcf24196ba00beaf41",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/syllabus/Curriculum_for_S1_and_S2_KTUmodified.pdf",
+      "title": "Curriculum_for_S1_and_S2_KTU Modified",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-9375d6a556cb953d2f55",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/syllabus/Curriculum_for_S3_to_S8.pdf",
+      "title": "Curriculum for S3 to S8 (CS)",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-b45d482fb4e9be638fb4",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/syllabus/Syllabus_for_S1_and_S2_KTUmodified15_06_2016.pdf",
+      "title": "Syllabus for S1 and S2 KTU Modified on 15.06.2016",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-6c5396b5dcd2a43e3400",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/ktu/ECschemesyllabus2012.pdf",
+      "title": "Electronics and Communication Engineering",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-2d8207f11e45205936cc",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/EEschemesyllabus2012.pdf",
+      "title": "Electrical and Electronics Engineering",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-6bfeb3b7f873c73f9373",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/CSschemesyllabus2012.pdf",
+      "title": "Computer Science and Engineering",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-0f7a11be5daf54825e0a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/img/ktu/ITschemesyllabus.pdf",
+      "title": "Information Technology",
+      "discovered_on": "https://www.ceknpy.ac.in/syllabus",
+      "id": "discovered-f35dd4f739b466073f13",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2999_KTU_Provisionalorder_2026-27.pdf",
+      "title": "Provisionalorder_2026-27",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-e192e1007d1ea519d303",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2998_KTU_Provisionalorder_2025-26.pdf",
+      "title": "Provisionalorder_2025-26",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-de82ac85923c625ce915",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU Provisionalorder_2024-25.pdf",
+      "title": "Provisionalorder_2024-25",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-719731ba9116f5fdb413",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2023-24.pdf",
+      "title": "Provisionalorder_2023-24",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-f671e096b78c6d560225",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2022-23.pdf",
+      "title": "Provisionalorder_2022-23",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-bb023574cca2c2279a65",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2021-22.pdf",
+      "title": "Provisionalorder_2021-22",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-784bd6bc9dc949b10017",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2020-21.pdf",
+      "title": "Provisionalorder_2020-21",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-42a74b8ea8ee0fae684c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2019-20.pdf",
+      "title": "Provisionalorder_2019-20",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-37507edfad179e97a38c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2018-19.pdf",
+      "title": "Provisionalorder_2018-19",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-39da03861d99cd07047c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2017-18.pdf",
+      "title": "Provisionalorder_2017-18",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-f1daa7a70357ec94f9e6",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2016-17.pdf",
+      "title": "Provisionalorder_2016-17",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-17407f0189a480b342f3",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Provisionalorder_2015-16.pdf",
+      "title": "Provisionalorder_2015-16",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-8923ec35752463d2ef2a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/CURRICULAM2024.pdf",
+      "title": "Curriculum – 2024 Scheme",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-7dbe82099cc5fe4dc437",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/CURRICULUM-2019.pdf",
+      "title": "Curriculum – 2019 Scheme",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-419c1301411e65a14b5d",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/CURRICULUM-2015.pdf",
+      "title": "Curriculum – 2015 Scheme",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-767ef4547c5617a41540",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/First_Year_Syllabus_CS.pdf",
+      "title": "First Year Syllabus",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-e3a96522c85b5bd8bdf7",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Computer Science and Engineering.pdf",
+      "title": "S3-S8 Syllabus",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-efc57a280db5c2b35f10",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/S2_c_programming_SYLLABUS-2019.pdf",
+      "title": "S2 Syllabus",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-e3851e6e3e5c9347a4f9",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/S3 S4 Syllabus-2019.pdf",
+      "title": "S3 – S4 Syllabus",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-984df3cdfd01b615dec1",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/S5 S6 SYLLABUS-2019.pdf",
+      "title": "S5 – S6 Syllabus",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-f9d7518ecfd11ecca7c1",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Syllabus-S7 S8.pdf",
+      "title": "S7 – S8 Syllabus",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-2d6c8ddff3397cb7086b",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2026-27-odd-KTU-Academic_calendar.pdf",
+      "title": "2026-27 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-66018540a428ecaa7941",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2025-26-even-Academic_Calandar-KTU.pdf",
+      "title": "2025-26 Even Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-5e9f8ba3a0d396486e09",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/B. Tech Academic Calender_Odd and Even Sem_ July 25Jan -June 26.pdf",
+      "title": "2025-26 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-e809999ddb8736998c21",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU_B.TechAcademicCalendar_S1andS2_2024-25 (1).pdf",
+      "title": "2024-25  (B.Tech S1, S2)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-f104c3fd6c6a82a9ae17",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU CALENDER 2024-25 EVEN (S4,S6,S8).pdf",
+      "title": "2024-25 Even Semester (B.Tech S4, S6, S8)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-3504340d560ceab3392d",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU CALENDER 2024-25 ODD (S4,S6,S8).pdf",
+      "title": "2024-25 Odd Semester (B.Tech S4, S6, S8)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-83a097cf163fee7c1982",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/1.B.TechAcademicCalender_S2_S4_S6_S8Jan24-Jun24.pdf",
+      "title": "2023-24 Even Semester (B.Tech S4, S7, S8)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-d96725fedec57e65fc6a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU 2023-24 Odd Semester (S3,S5,S7) (1).pdf",
+      "title": "2023-24 Odd Semester  (B.Tech S3, S5, S7)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-97f98150b1bfe4d8ae1c",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/AcademicCalendar-January2023toJune2023-MBAS4,M.ArchS4,M.PlanS4,MCAS4,INTMCAS4S6,B.ArchS4S6S8.pdf",
+      "title": "2022-23 Even Semester  (B.Tech S4, S7, S8)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-4790fc04839d852b3a31",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/AcademicCalendarEvenSemester.pdf",
+      "title": "2022-23 Even Semester (M.Tech S4)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-7fa6df04ec988d7eddfc",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU-B.TECH S3 S5 S7.pdf",
+      "title": "2022-23 Odd Semester (B,Tech S3, S5, S7)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-425401eaea53ba60cef0",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/AcademicCalendarEvenSemester (1).pdf",
+      "title": "2022-23 Odd Semester (M.Tech S1, B,Tech S1)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-0356a40fcc3bd4448a6e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2026-27-odd-Department-Academic_calendar.pdf",
+      "title": "2026-27 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-033e46243fe8cc858fc4",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/8351_2025-26-even-Academic_Calendar_-Department.pdf",
+      "title": "2025-26 Even Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-6e3a2b02d52621e58e8d",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Dept_Academic Calndar_24-25 ODD (1).pdf",
+      "title": "2024-25 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-98186b629951ab6a422a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Dept. Academic Calendar_23-24(Even)_compressed.pdf",
+      "title": "2023-24 Even Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-cb6ff7007f9db8a456dd",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Dep. Academic Calendar_23-24(Odd).pdf",
+      "title": "2023-24 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-ac8c7086cb3d37ea165e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Dept. Academic Calendar_22-23(Even).pdf",
+      "title": "2022-23 Even Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-b8ff1d08beb45f16d63f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/Dept. Academic Calendar_22-23(Odd).pdf",
+      "title": "2022-23 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-bfc24e43bca90988120f",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2026-27-odd-_MEA-Academic_calendar.pdf",
+      "title": "2026-27 Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-3b5a57ff7a0432066508",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2025-26-even-Academic_Calendar-_MEA.pdf",
+      "title": "2025-26 Even Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-0518083a00c89d667ac2",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/B.Tech Acad. Calendar 2025-26 Odd Sem.pdf",
+      "title": "2025-26  Odd Semester",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-7eca3eff36b5af6de121",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2024-25 Even semester (B.Tech S4,S6,S8).pdf",
+      "title": "2024-25 Even semester (B.Tech S4,S6,S8)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-bdb1b0cd378cd1bb4f5a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/2024-25 Even semester (B.Tech S2) (1).pdf",
+      "title": "2024-25 Even semester (B.Tech S2)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-f7450bcd4205e3753908",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/MEAEC-Academic Calendar-even-23-24.pdf",
+      "title": "2023-24 Even Semester (B,Tech S1, S3, S5, S7)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-c9fb558e907affe5507a",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/College Calendar_23-24 ODD.pdf",
+      "title": "2023-24 Odd Semester (B,Tech S1, S3, S5, S7)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-09e96a7b5bc45cded847",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/ACADEMIC CAL 22-23 even_college.pdf",
+      "title": "2022-23 Even Semester (B,Tech S1, S3, S5, S7)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-d9c1bf023f5193a9fd9e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/KTU-B.TECH S3 S5 S7 (1).pdf",
+      "title": "2022-23 Odd Semester (B,Tech S1, S3, S5, S7)",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-32235988441f1990826e",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/List of approved MOOC Course for B Tech Honours 2019 Regulations.pdf",
+      "title": "MOOC Course for BTech Honours 2019",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-c285cac55f85286f9fd8",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/List of approved MOOC Course for B Tech Minors 2019 Regulations.pdf",
+      "title": "MOOC Course for BTech Minors 2019",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-98a205907863c5edc303",
+      "status": "unverified"
+    },
+    {
+      "url": "https://www.meaec.edu.in/uploads/B.Tech S3_S5_S7-MEAEC_AcadCalendar 2025-26 Odd Sem.pdf",
+      "title": "Academic Calendar 2025 - 2026",
+      "discovered_on": "https://www.meaec.edu.in/cs-academics.php",
+      "id": "discovered-fc5852f743b6585b03bb",
+      "status": "unverified"
+    }
+  ],
+  "seed_reports": [
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "matches": 15
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/",
+      "matches": 7
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "matches": 11
+    },
+    {
+      "url": "https://me.cet.ac.in/downloads.php",
+      "matches": 0
+    },
+    {
+      "url": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "matches": 8
+    },
+    {
+      "url": "https://www.vjec.ac.in/departments/computer-science/syllabus",
+      "error": "Client error '403 Forbidden' for url 'https://www.vjec.ac.in/departments/computer-science/syllabus'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "url": "https://www.vjec.ac.in/academics/syllabus",
+      "error": "Client error '403 Forbidden' for url 'https://www.vjec.ac.in/academics/syllabus'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "url": "https://gecskp.ac.in/cse_downloads.php",
+      "matches": 16
+    },
+    {
+      "url": "https://gecskp.ac.in/rules.php",
+      "matches": 2
+    },
+    {
+      "url": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "matches": 62
+    },
+    {
+      "url": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "matches": 16
+    },
+    {
+      "url": "https://ahalia.ac.in/academics/departments/computer-science-and-engineering/cse-academics/",
+      "matches": 5
+    },
+    {
+      "url": "https://cce.edu.in/administration/ugc-curriculum/",
+      "matches": 0
+    },
+    {
+      "url": "https://www.cce.edu.in/aboutCCE/ktu_aicte_regulations",
+      "matches": 0
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/syllabus",
+      "matches": 13
+    },
+    {
+      "url": "https://www.meaec.edu.in/cs-academics.php",
+      "matches": 52
+    }
+  ],
+  "run": "https://github.com/nikhilreddy2005/CampusAI/actions/runs/50102273253"
+}

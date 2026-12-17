@@ -66,6 +66,10 @@ class Retriever:
         if not candidates:
             return []
         query = query or request.question
+        from .clauses import clause_candidates
+        candidates = clause_candidates(request, candidates)
+        if not candidates:
+            return []
         dense, lexical = [], []
         if self.strategy != "bm25":
             from qdrant_client import models

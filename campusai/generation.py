@@ -50,6 +50,22 @@ def evidence_options(request,chunks):
     if not query:
         return []
     options=[]
+    from .clauses import requested_clauses, clause_excerpts
+    requested=requested_clauses(request.question) if request.mode=="research" else set()
+    if requested:
+        for rank,c in enumerate(chunks):
+            for excerpt in clause_excerpts(c.text,requested):
+                options.append((len(query & set(terms(excerpt))),rank,excerpt,c))
+        # A direct clause lookup is independent of lexical overlap. Never
+        # silently substitute a different numbered clause.
+        options.sort(key=lambda x:(-x[0],x[1],-len(x[2]),x[2]))
+        seen=set()
+        result=[]
+        for _,_,s,c in options:
+            if s not in seen:
+                seen.add(s)
+                result.append((s,c))
+        return result[:12]
     for rank,c in enumerate(chunks):
         for sentence in sentences(c.text):
             if len(sentence)<12 or len(sentence)>800 or sentence.startswith("SYNTHETIC DEMONSTRATION"):

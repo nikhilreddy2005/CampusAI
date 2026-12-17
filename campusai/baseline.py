@@ -20,7 +20,8 @@ class LexicalRetriever:
 
     def search(self, request, query=None, limit=5):
         candidates = [c for c in self.chunks.values() if applicable(c.document,request)]
-        return self.rank(candidates, query or request.question, limit)
+        from .clauses import clause_candidates
+        return self.rank(clause_candidates(request,candidates), query or request.question, limit)
 
     @staticmethod
     def rank(candidates, query, limit=5):
