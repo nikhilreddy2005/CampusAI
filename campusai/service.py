@@ -1,3 +1,4 @@
+import os
 from time import perf_counter
 from .models import Answer
 from .retrieval import Retriever
@@ -5,9 +6,18 @@ from .generation import LocalGenerator
 from .catalog import applicable
 
 class Service:
-    def __init__(self,retriever=None,generator=None):
-        self.retriever = retriever if retriever is not None else Retriever()
-        self.generator = generator if generator is not None else LocalGenerator()
+    def __init__(self,retriever=None,generator=None,engine=None):
+        engine = engine or os.getenv("CAMPUSAI_ENGINE","hybrid")
+        if engine not in {"hybrid","extractive"}:
+            raise ValueError("CAMPUSAI_ENGINE must be hybrid or extractive")
+        if engine=="extractive":
+            from .baseline import LexicalRetriever, ExtractiveGenerator
+            self.retriever = retriever if retriever is not None else LexicalRetriever()
+            self.generator = generator if generator is not None else ExtractiveGenerator()
+        else:
+            self.retriever = retriever if retriever is not None else Retriever()
+            self.generator = generator if generator is not None else LocalGenerator()
+        self.engine = engine
 
     def ask(self,request):
         start = perf_counter()

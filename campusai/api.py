@@ -13,11 +13,11 @@ async def lifespan(app):
     app.state.lock = Lock()
     yield
 
-app = FastAPI(title="CampusAI",version="0.1.0",lifespan=lifespan)
+app = FastAPI(title="CampusAI",version="0.2.0",lifespan=lifespan)
 
 @app.get("/health")
 def health():
-    return {"status":"ok","chunks":len(app.state.service.retriever.chunks),
+    return {"status":"ok","engine":app.state.service.engine,"chunks":len(app.state.service.retriever.chunks),
             "note":"Model availability is checked on first retrieval/generation."}
 
 @app.post("/ask",response_model=Answer)
