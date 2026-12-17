@@ -1,0 +1,93 @@
+[
+  {
+    "id": "profile",
+    "request": {
+      "question": "Where is my student profile on the portal?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "student-faq"
+    ],
+    "answer_contains": [
+      "Personal"
+    ]
+  },
+  {
+    "id": "courses",
+    "request": {
+      "question": "Which tab shows registered courses?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "student-faq"
+    ],
+    "answer_contains": [
+      "Curriculum"
+    ]
+  },
+  {
+    "id": "login",
+    "request": {
+      "question": "What credentials are needed for student login?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "student-faq"
+    ],
+    "answer_contains": [
+      "username",
+      "password"
+    ]
+  },
+  {
+    "id": "downloads",
+    "request": {
+      "question": "Can I download a grade sheet?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "portal-guide"
+    ],
+    "answer_contains": [
+      "grade sheet"
+    ]
+  },
+  {
+    "id": "security",
+    "request": {
+      "question": "Does KTU offer an official Telegram service?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "portal-guide"
+    ],
+    "answer_contains": [
+      "Telegram"
+    ]
+  },
+  {
+    "id": "unknown",
+    "request": {
+      "question": "How many credits are required for graduation?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": []
+  },
+  {
+    "id": "historical",
+    "request": {
+      "question": "Which tab shows registered courses?",
+      "scheme": "2024",
+      "as_of": "2025-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": []
+  }
+]

@@ -30,7 +30,7 @@ class Service:
                 claims = self.generator.answer(request,chunks)
                 if claims:
                     return Answer(status="answered",claims=claims,mode=request.mode,
-                        retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000))
+                        retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000,3))
             if attempt == 1:
                 if not any(applicable(c.document,request) for c in self.retriever.chunks.values()):
                     break
@@ -38,4 +38,4 @@ class Service:
                 if query.strip().casefold() == request.question.strip().casefold():
                     break
         return Answer(status="abstained",reason="No sufficiently supported answer found in applicable sources.",
-            mode=request.mode,retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000))
+            mode=request.mode,retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000,3))

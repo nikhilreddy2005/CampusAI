@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 from pydantic import BaseModel, Field, model_validator
 
 Scheme = Literal["2019", "2024"]
-Mode = Literal["verified", "demo"]
+Mode = Literal["verified", "demo", "reference"]
 
 class Document(BaseModel):
     id: str = Field(pattern=r"^[a-zA-Z0-9_-]+$")
@@ -12,7 +12,7 @@ class Document(BaseModel):
     title: str = Field(min_length=1)
     path: str
     source_url: str | None = None
-    status: Literal["verified", "unverified", "demo"]
+    status: Literal["verified", "unverified", "demo", "reference"]
     scheme: Scheme | Literal["all"]
     semester: int | None = Field(default=None, ge=1, le=8)
     effective_from: date
@@ -24,14 +24,16 @@ class Document(BaseModel):
     def validate_metadata(self):
         if self.effective_to and self.effective_to <= self.effective_from:
             raise ValueError("effective_to is exclusive and must follow effective_from")
-        if self.status == "verified":
+        if self.status in {"verified", "reference"}:
             url = urlparse(self.source_url or "")
             if url.scheme != "https" or not url.hostname or not (
                 url.hostname == "ktu.edu.in" or url.hostname.endswith(".ktu.edu.in")
             ):
                 raise ValueError("Verified source requires official ktu.edu.in HTTPS URL")
-            if not self.reviewed_by or not self.reviewed_by.strip() or not self.sha256:
+            if self.status == "verified" and (not self.reviewed_by or not self.reviewed_by.strip() or not self.sha256):
                 raise ValueError("Verified source requires reviewer and checksum")
+        if self.status == "reference" and (not self.reviewed_by or self.effective_to is None or (self.effective_to-self.effective_from).days != 1):
+            raise ValueError("Reference notes require attribution and one-day snapshot scope")
         return self
 
     @property
@@ -79,4 +81,5 @@ class Answer(BaseModel):
     mode: Mode
     retrieved: list[str] = Field(default_factory=list)
     attempts: int = 0
-    latency_ms: int = 0
+    latency_ms: float = 0
+    method: str | None = None

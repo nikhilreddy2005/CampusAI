@@ -11,7 +11,7 @@ def main():
     p.add_argument("manifest",type=Path)
     e = subs.add_parser("evaluate")
     e.add_argument("benchmark",type=Path)
-    e.add_argument("--mode",choices=["verified","demo"],default="verified")
+    e.add_argument("--mode",choices=["verified","demo","reference"],default="verified")
     e.add_argument("--generate",action="store_true")
     args = parser.parse_args()
     if args.command == "ingest":

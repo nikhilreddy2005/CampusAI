@@ -1,0 +1,1 @@
+Student login uses a username and password. The student profile is available under Personal after login. Registered courses are listed in the Curriculum tab. Students can update their password through the portal.

@@ -1,0 +1,66 @@
+{
+  "documents": [
+    {
+      "id": "registration-2024",
+      "version": "1",
+      "title": "Demo 2024 registration (old)",
+      "path": "demo/registration-2024-v1.txt",
+      "status": "demo",
+      "scheme": "2024",
+      "effective_from": "2025-07-01",
+      "effective_to": "2026-07-01"
+    },
+    {
+      "id": "registration-2024",
+      "version": "2",
+      "title": "Demo 2024 registration (current)",
+      "path": "demo/registration-2024-v2.txt",
+      "status": "demo",
+      "scheme": "2024",
+      "effective_from": "2026-07-01"
+    },
+    {
+      "id": "registration-2019",
+      "version": "1",
+      "title": "Demo 2019 registration",
+      "path": "demo/registration-2019.txt",
+      "status": "demo",
+      "scheme": "2019",
+      "effective_from": "2026-07-01"
+    },
+    {
+      "id": "lab-2024-s3",
+      "version": "1",
+      "title": "Demo semester 3 lab policy",
+      "path": "demo/lab.txt",
+      "status": "demo",
+      "scheme": "2024",
+      "semester": 3,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "id": "student-faq",
+      "version": "snapshot-2026-12-17",
+      "title": "KTU student FAQ — paraphrased reference notes",
+      "path": "reference/student-faq.txt",
+      "source_url": "https://app.ktu.edu.in/eu/anon/studentFAQ.htm",
+      "status": "reference",
+      "scheme": "all",
+      "effective_from": "2026-12-17",
+      "effective_to": "2026-12-18",
+      "reviewed_by": "Source-text review of public KTU search index, 2026-12-17; paraphrase, not a verified regulation"
+    },
+    {
+      "id": "portal-guide",
+      "version": "snapshot-2026-12-17",
+      "title": "KTU portal overview — paraphrased reference notes",
+      "path": "reference/portal-guide.txt",
+      "source_url": "https://app.ktu.edu.in/login.htm",
+      "status": "reference",
+      "scheme": "all",
+      "effective_from": "2026-12-17",
+      "effective_to": "2026-12-18",
+      "reviewed_by": "Source-text review of public KTU search index, 2026-12-17; paraphrase, not a verified regulation"
+    }
+  ]
+}
