@@ -159,6 +159,76 @@
       "scheme_hint": "2024",
       "status": "unverified",
       "discovered": "2026-12-17"
+    },
+    {
+      "id": "order-2428-2025",
+      "title": "Progression waiver order",
+      "url": "https://www.iiet.org.in/wp-content/uploads/2025/11/2428-2025-KTU.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "order-1584-2023",
+      "title": "CGPA conversion order",
+      "url": "https://ece.cet.ac.in/wp-content/uploads/2023/07/1584-2023-KTU_230701_195752.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "order-2146-2024",
+      "title": "MOOC approval procedure order",
+      "url": "https://www.nssce.ac.in/pdf/2146-2024-KTU.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "order-15-2022",
+      "title": "Honours guideline revision",
+      "url": "https://ee.cet.ac.in/downloads/ktuDocs/15-2022-KTU%20revised%20guidelines%20for%20B.Tech%28Honours%29%202019%20scheme.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2019",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "order-562-2023",
+      "title": "Academic calendar modification",
+      "url": "https://www.sctce.ac.in/uploads/c1/562-2023-KTU.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "curriculum-2024-mangalam",
+      "title": "CSE curriculum reference copy",
+      "url": "https://www.mangalam.ac.in/assets/academics/curriculum/Computer_Science_and_Engg.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2024",
+      "status": "unverified",
+      "discovered": "2026-12-17"
+    },
+    {
+      "id": "exam-march-2026",
+      "title": "Project and laboratory examination rescheduling",
+      "url": "https://www.iiet.org.in/wp-content/uploads/2026/03/KTU-EX-VI-6-750-202622.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": null,
+      "status": "unverified",
+      "discovered": "2026-12-17"
     }
   ]
 }

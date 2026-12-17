@@ -1,0 +1,69 @@
+{
+  "status": "public institutional discovery pages; not verified documents",
+  "seeds": [
+    {
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/",
+      "category": "regulations and orders"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/program/",
+      "category": "academic calendars"
+    },
+    {
+      "url": "https://www.ee.cet.ac.in/KTUregulations.html",
+      "category": "regulations"
+    },
+    {
+      "url": "https://me.cet.ac.in/downloads.php",
+      "category": "curricula and calendars"
+    },
+    {
+      "url": "https://cse.cet.ac.in/programs-and-syllabi/",
+      "category": "CSE syllabi"
+    },
+    {
+      "url": "https://www.vjec.ac.in/departments/computer-science/syllabus",
+      "category": "CSE syllabi"
+    },
+    {
+      "url": "https://www.vjec.ac.in/academics/syllabus",
+      "category": "curricula"
+    },
+    {
+      "url": "https://gecskp.ac.in/cse_downloads.php",
+      "category": "CSE downloads"
+    },
+    {
+      "url": "https://gecskp.ac.in/rules.php",
+      "category": "regulations"
+    },
+    {
+      "url": "https://www.marian.ac.in/pages/AcademicCalendar",
+      "category": "academic calendars"
+    },
+    {
+      "url": "https://www.marian.ac.in/department/cse/syllabuscse",
+      "category": "CSE syllabi"
+    },
+    {
+      "url": "https://ahalia.ac.in/academics/departments/computer-science-and-engineering/cse-academics/",
+      "category": "CSE syllabi"
+    },
+    {
+      "url": "https://cce.edu.in/administration/ugc-curriculum/",
+      "category": "curricula"
+    },
+    {
+      "url": "https://www.cce.edu.in/aboutCCE/ktu_aicte_regulations",
+      "category": "regulations"
+    },
+    {
+      "url": "https://www.ceknpy.ac.in/syllabus",
+      "category": "curricula"
+    },
+    {
+      "url": "https://www.meaec.edu.in/cs-academics.php",
+      "category": "CSE academics"
+    }
+  ]
+}

@@ -1,0 +1,2005 @@
+{
+  "status": "200 draft questions, 100 distinct topics across two schemes; not annotated gold labels or evaluated cases",
+  "questions": [
+    {
+      "id": "admission-1-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minimum admission qualification?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-1-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minimum admission qualification?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-2-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about lateral-entry admission rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-2-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about lateral-entry admission rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-3-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about admission cohort applicability?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-3-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about admission cohort applicability?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-4-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about programme options?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-4-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about programme options?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-5-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about branch change eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-5-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about branch change eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-6-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about branch change procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-6-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about branch change procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-7-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about migration between schemes?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-7-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about migration between schemes?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-8-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about transfer between affiliated colleges?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-8-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about transfer between affiliated colleges?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-9-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about transfer from another university?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-9-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about transfer from another university?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-10-2019",
+      "scheme": "2019",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about documents for admission?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "admission-10-2024",
+      "scheme": "2024",
+      "category": "admission",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about documents for admission?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-1-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about normal programme duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-1-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about normal programme duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-2-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about maximum programme duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-2-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about maximum programme duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-3-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about grace period for backlogs?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-3-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about grace period for backlogs?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-4-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minimum teaching days?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-4-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minimum teaching days?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-5-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about graduation credit total?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-5-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about graduation credit total?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-6-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about mandatory non-credit courses?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-6-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about mandatory non-credit courses?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-7-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about student activity credits?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-7-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about student activity credits?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-8-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about academic credit definition?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-8-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about academic credit definition?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-9-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about course categories?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-9-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about course categories?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-10-2019",
+      "scheme": "2019",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about medium of instruction?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "structure-10-2024",
+      "scheme": "2024",
+      "category": "structure",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about medium of instruction?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-1-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about ordinary semester registration procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-1-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about ordinary semester registration procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-2-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about course registration deadlines?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-2-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about course registration deadlines?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-3-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about late registration conditions?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-3-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about late registration conditions?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-4-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about maximum registered credits?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-4-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about maximum registered credits?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-5-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minimum registered credits?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-5-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minimum registered credits?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-6-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about prerequisite courses?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-6-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about prerequisite courses?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-7-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about course withdrawal process?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-7-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about course withdrawal process?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-8-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about repeat registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-8-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about repeat registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-9-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about additional course registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-9-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about additional course registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-10-2019",
+      "scheme": "2019",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about elective registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "registration-10-2024",
+      "scheme": "2024",
+      "category": "registration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about elective registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-1-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about progression to semester 3?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-1-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about progression to semester 3?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-2-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about progression to semester 5?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-2-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about progression to semester 5?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-3-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about progression to semester 7?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-3-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about progression to semester 7?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-4-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about credit shortage rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-4-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about credit shortage rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-5-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about temporary progression waivers?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-5-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about temporary progression waivers?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-6-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about permanent progression waivers?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-6-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about permanent progression waivers?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-7-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about conditions for readmission?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-7-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about conditions for readmission?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-8-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about break of study duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-8-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about break of study duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-9-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about break of study application?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-9-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about break of study application?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-10-2019",
+      "scheme": "2019",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about return from break of study?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "progression-10-2024",
+      "scheme": "2024",
+      "category": "progression",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about return from break of study?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-1-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about ordinary theory attendance requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-1-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about ordinary theory attendance requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-2-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about laboratory attendance requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-2-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about laboratory attendance requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-3-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about attendance-related internal marks?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-3-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about attendance-related internal marks?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-4-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about medical attendance relaxation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-4-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about medical attendance relaxation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-5-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about attendance concessions for eligible students?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-5-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about attendance concessions for eligible students?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-6-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about attendance for university activities?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-6-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about attendance for university activities?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-7-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about attendance shortage procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-7-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about attendance shortage procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-8-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about attendance appeal process?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-8-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about attendance appeal process?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-9-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about end semester examination attendance eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-9-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about end semester examination attendance eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-10-2019",
+      "scheme": "2019",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about attendance in honours or minor courses?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "attendance-10-2024",
+      "scheme": "2024",
+      "category": "attendance",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about attendance in honours or minor courses?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-1-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about theory continuous assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-1-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about theory continuous assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-2-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about laboratory continuous assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-2-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about laboratory continuous assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-3-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about end semester theory examination?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-3-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about end semester theory examination?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-4-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about end semester laboratory examination?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-4-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about end semester laboratory examination?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-5-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minimum internal marks?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-5-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minimum internal marks?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-6-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minimum external marks?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-6-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minimum external marks?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-7-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about combined pass requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-7-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about combined pass requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-8-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about project evaluation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-8-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about project evaluation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-9-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about seminar evaluation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-9-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about seminar evaluation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-10-2019",
+      "scheme": "2019",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about comprehensive coursework assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "assessment-10-2024",
+      "scheme": "2024",
+      "category": "assessment",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about comprehensive coursework assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-1-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about grade scale?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-1-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about grade scale?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-2-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about grade point calculation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-2-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about grade point calculation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-3-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about semester GPA formula?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-3-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about semester GPA formula?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-4-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about cumulative GPA formula?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-4-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about cumulative GPA formula?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-5-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about failed course treatment in GPA?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-5-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about failed course treatment in GPA?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-6-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about CGPA conversion to percentage?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-6-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about CGPA conversion to percentage?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-7-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about degree classification?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-7-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about degree classification?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-8-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about distinction criteria?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-8-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about distinction criteria?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-9-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about grade improvement procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-9-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about grade improvement procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-10-2019",
+      "scheme": "2019",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about revaluation rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "grading-10-2024",
+      "scheme": "2024",
+      "category": "grading",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about revaluation rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-1-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about honours registration eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-1-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about honours registration eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-2-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about honours credit requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-2-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about honours credit requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-3-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about honours award conditions?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-3-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about honours award conditions?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-4-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about honours course assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-4-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about honours course assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-5-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minor registration eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-5-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minor registration eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-6-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minor credit requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-6-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minor credit requirement?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-7-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minor award conditions?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-7-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minor award conditions?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-8-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about minor course assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-8-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about minor course assessment?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-9-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about approved MOOC registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-9-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about approved MOOC registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-10-2019",
+      "scheme": "2019",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about MOOC credit transfer?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "specialization-10-2024",
+      "scheme": "2024",
+      "category": "specialization",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about MOOC credit transfer?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-1-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about internship eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-1-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about internship eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-2-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about internship duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-2-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about internship duration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-3-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about internship evaluation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-3-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about internship evaluation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-4-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about industrial training credit?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-4-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about industrial training credit?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-5-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about project phase one requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-5-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about project phase one requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-6-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about project phase two requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-6-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about project phase two requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-7-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about project group rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-7-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about project group rules?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-8-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about project viva requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-8-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about project viva requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-9-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about activity point categories?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-9-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about activity point categories?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-10-2019",
+      "scheme": "2019",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about lateral-entry activity requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "practice-10-2024",
+      "scheme": "2024",
+      "category": "practice",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about lateral-entry activity requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-1-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about academic calendar approval?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-1-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about academic calendar approval?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-2-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about supplementary examination registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-2-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about supplementary examination registration?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-3-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about examination cancellation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-3-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about examination cancellation?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-4-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about examination misconduct procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-4-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about examination misconduct procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-5-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about answer script scrutiny?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-5-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about answer script scrutiny?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-6-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about grade certificate application?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-6-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about grade certificate application?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-7-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about provisional certificate requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-7-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about provisional certificate requirements?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-8-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about degree award eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-8-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about degree award eligibility?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-9-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about faculty advisor duties?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-9-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about faculty advisor duties?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-10-2019",
+      "scheme": "2019",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2019 scheme documents specify about student grievance procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    },
+    {
+      "id": "administration-10-2024",
+      "scheme": "2024",
+      "category": "administration",
+      "question": "What do the applicable B.Tech 2024 scheme documents specify about student grievance procedure?",
+      "as_of": null,
+      "expected_evidence": null,
+      "answer": null,
+      "status": "unannotated"
+    }
+  ]
+}

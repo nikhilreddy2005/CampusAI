@@ -14,6 +14,10 @@ fetch=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(fetch)
 
 CHECKS={
+    "order-2428-2025":{"order-number":r"2428\s*/\s*2025","waiver":r"permanent\s+waiver"},
+    "order-1584-2023":{"order-number":r"1584\s*/\s*2023","conversion":r"10\s*\*\s*CGPA"},
+    "order-2146-2024":{"order-number":r"2146\s*/\s*2024","mooc":r"MOOC"},
+    "order-15-2022":{"honours":r"Honours"},
     "activity-rules":{"activity-points":r"activity\s+points","legacy-100":r"\b100\b","lateral-75":r"\b75\b"},
     "regulations-2019-gec":{"cohort":r"2019","attendance-clause":r"R\s*6\s*\.\s*6","structure-clause":r"R\s*3\s*\.\s*1"},
     "regulations-2024-cet":{"cohort":r"2024","activity-clause":r"R\s*10\s*\.\s*1","graduation-clause":r"R\s*11\s*\.\s*1"},

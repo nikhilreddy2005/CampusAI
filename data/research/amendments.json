@@ -18,12 +18,42 @@
       "status": "indexed order text reviewed; institutional mirror; visual access failed"
     },
     {
-      "order": null,
-      "date": null,
+      "order": "2428/2025/KTU",
+      "date": "2025-11-18",
       "scheme": "2019",
-      "scope": "Reported 2025–26 credit progression waiver; exact order not located",
-      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/btech-ktu-waives-min-credit-requirement/articleshow/123125881.cms",
-      "status": "secondary reporting only; do not treat as authoritative"
+      "scope": "Progression credit requirements; permanent waiver authorized subject to reporting to Board of Governors. Not a waiver for B.Tech 2024.",
+      "url": "https://www.iiet.org.in/wp-content/uploads/2025/11/2428-2025-KTU.pdf",
+      "status": "both physical pages visually and textually reviewed, institutional mirror; official-origin and later-order checks outstanding",
+      "references": [
+        "2159/2023/KTU",
+        "2637/2023/KTU",
+        "1591/2024/KTU",
+        "1603/2025/KTU"
+      ]
+    },
+    {
+      "order": "1584/2023/KTU",
+      "date": "2023-06-29",
+      "scheme": "2019",
+      "scope": "R6.21 conversion amended to 10 × CGPA; old subtraction of 2.5 superseded by this order.",
+      "url": "https://ece.cet.ac.in/wp-content/uploads/2023/07/1584-2023-KTU_230701_195752.pdf",
+      "status": "physical page 1 visually and textually reviewed; institutional mirror; later orders and official origin outstanding"
+    },
+    {
+      "order": "3078/2023/KTU",
+      "date": "2023-11-26",
+      "scheme": "all",
+      "scope": "Reported extension of conversion formula to all UG/PG schemes",
+      "url": "https://opencgpa.com/sources/ktu",
+      "status": "secondary summary; obtain primary order before relying on scope"
+    },
+    {
+      "order": "1003/2025/KTU",
+      "date": "2025-04-30",
+      "scheme": "2019",
+      "scope": "Reported approved MOOC alternative for certain missed honours/minor exams",
+      "url": "https://it.scribd.com/document/862660563/Circular-5521-Dt-15-05-2025-Minor-Honours",
+      "status": "secondary reproduction of clarification; primary order still required"
     }
   ]
 }

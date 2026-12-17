@@ -9,7 +9,7 @@ import httpx
 
 ROOT=Path(__file__).resolve().parents[1]
 MAX_BYTES=30*1024*1024
-ALLOWED={"app.ktu.edu.in","gecskp.ac.in","me.cet.ac.in","www.meaec.edu.in","www.marian.ac.in","ece.cet.ac.in","sist.ac.in"}
+ALLOWED={"app.ktu.edu.in","gecskp.ac.in","me.cet.ac.in","www.meaec.edu.in","www.marian.ac.in","ece.cet.ac.in","sist.ac.in","www.iiet.org.in","www.nssce.ac.in","ee.cet.ac.in","www.sctce.ac.in","www.mangalam.ac.in"}
 
 def validate(entry):
     parsed=urlparse(entry["url"])

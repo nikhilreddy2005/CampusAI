@@ -18,3 +18,6 @@ The 46 draft questions in data/sources/question-drafts.json are prompts for anno
 
 ## Current state
 15 candidate links identified, 8 PDF download candidates, 7 directory/portal entries. No claim of 15 downloaded or verified documents. No real benchmark answers asserted.
+
+## Expansion toward 200 documents and questions
+Added seven direct PDF candidate URLs and sixteen public institutional discovery pages. A bounded single-hop discovery job collects at most 200 distinct candidate URLs, not verified or unique document contents. It records failures and excludes external hosts. The 200-question draft bank covers 100 academic topics across both schemes; it requires gold evidence and current-applicability annotation. Do not combine its count with the 19-question research benchmark or report draft questions as evaluated. Source discovery is a manual-review queue, not permission to redistribute PDFs.
