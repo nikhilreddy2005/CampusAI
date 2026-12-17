@@ -36,3 +36,6 @@ Choose Fictional demonstration mode, 2024, 17 December 2026, and use the example
 
 ## Natural-language readiness check
 The 100% development score was measured with explicit clause cues. The new natural-question stress test removes those cues and retains the same underlying labels. This is a robustness check, not independent gold data. Review its actual results separately before making claims about ordinary student questions. The corrected hybrid dependency audit [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123) passed both jobs; strict hybrid audit reported no known vulnerabilities. Native libraries, Ollama and model binaries remain outside its scope.
+
+## Natural-question quality gate
+Actual run 50122103949 measured only 7/17 positive answer term matches and 10/19 answer/abstention decisions on paraphrased natural questions, despite full clause-cued success. The research preview must explicitly document that gap. The next evidence-selection implementation is now in the repository; results are not yet observed. Do not use the 100% clause-cued result as a general product accuracy claim.
