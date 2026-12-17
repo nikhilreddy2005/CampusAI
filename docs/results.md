@@ -45,3 +45,6 @@ Core run [50120503775](https://github.com/nikhilreddy2005/CampusAI/actions/runs/
 
 ## Natural-language stress test
 Added 19 paraphrases of the existing real-document development cases without numbered-clause hints in the questions. Existing labels are preserved, and the parent IDs and expected clause markers remain evaluation-only metadata. These are not new independently reviewed facts or held-out questions. Both extractive and hybrid evaluations are now included in the research workflow, which also triggers on dependency changes. Report these results separately from the clause-cued benchmark; do not tune on them and then call them independent. No results yet at commit time.
+
+## Corrected hybrid audit passed
+[50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123), both jobs completed successfully. The actual installed setuptools version was 84.2.1; the minimum patched-version assertion passed, and the strict audit (including the explicitly mapped upstream Torch release) reported "No known vulnerabilities found". This is a point-in-time audit of the installed Python distributions, not an audit of Ollama, native libraries, model binaries or every possible local installation. The earlier findings remain documented above; no advisory was suppressed.

@@ -12,7 +12,7 @@ Scope: local academic document research prototype for KTU B.Tech 2019/2024, with
 | API, UI, launcher integration | [50111639228](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50111639228) | Passed on hosted Ubuntu |
 | Clean Windows setup | [50118408574](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50118408574), 40 tests during setup and local check | Passed on hosted Windows |
 | Core/UI security tests and audit | [50120503859](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50120503859), core/UI job | Passed |
-| Full hybrid Python dependency audit | Same run, setuptools findings | Failed; minimum fixed dependency added, rerun required |
+| Full hybrid Python dependency audit | [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123), setuptools 84.2.1; strict audit | Passed for installed Python distributions |
 | Physical target laptop | No direct device access | Not run |
 | Verified current regulation and amendment coverage | Official register unavailable | Not complete |
 | Independent natural-language gold annotations | 200 draft evidence queues, 0 independent approvals | Not complete |
@@ -35,4 +35,4 @@ From the repository directory, with Python 3.12 and Git installed, run:
 Choose Fictional demonstration mode, 2024, 17 December 2026, and use the example question. Check the answer and cited source, then stop the launcher with Ctrl+C. No credentials are needed. The generated local-check report is not automatically uploaded. For actual AI evaluation use the hybrid/research options in README after installing Ollama; first downloads require internet and sufficient disk/RAM. Hosted runner success does not establish this laptop's speed or compatibility.
 
 ## Natural-language readiness check
-The 100% development score was measured with explicit clause cues. The new natural-question stress test removes those cues and retains the same underlying labels. This is a robustness check, not independent gold data. Review its actual results separately before making claims about ordinary student questions. The corrected hybrid dependency audit [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123) had passed the core/UI job but was still installing hybrid packages at the last inspection; its final result was not available.
+The 100% development score was measured with explicit clause cues. The new natural-question stress test removes those cues and retains the same underlying labels. This is a robustness check, not independent gold data. Review its actual results separately before making claims about ordinary student questions. The corrected hybrid dependency audit [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123) passed both jobs; strict hybrid audit reported no known vulnerabilities. Native libraries, Ollama and model binaries remain outside its scope.
