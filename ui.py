@@ -6,10 +6,12 @@ import streamlit as st
 st.set_page_config(page_title="CampusAI",page_icon="🎓")
 st.title("CampusAI")
 st.caption("Local academic assistant • KTU B.Tech CSE • Not an official university service")
-mode = st.sidebar.radio("Corpus",["verified","demo"],format_func=lambda x: "Verified university documents" if x=="verified" else "Synthetic demo documents")
+mode = st.sidebar.radio("Corpus",["verified","reference","demo"],format_func=lambda x: {"verified":"Verified university documents","reference":"Dated public-source notes (limited)","demo":"Synthetic demo documents"}[x])
 scheme = st.sidebar.selectbox("Scheme",["2024","2019"])
 semester = st.sidebar.selectbox("Semester",[None,1,2,3,4,5,6,7,8],format_func=lambda x: str(x) if x else "Unspecified")
 as_of = st.sidebar.date_input("As of",value=date.today())
+if mode == "reference":
+    st.warning("Reference notes are paraphrased snapshots, not verified regulations. Select 2026-12-17 as the as-of date; consult the original source before acting.")
 if mode == "demo":
     st.warning("DEMO ONLY — fictional documents; do not use for real academic decisions.")
 question = st.text_area("Ask an academic question",max_chars=1000)
@@ -34,6 +36,7 @@ if st.button("Ask CampusAI",type="primary"):
                         st.write(c["quote"])
                         if c["source_url"]:
                             st.link_button("Open source",c["source_url"])
+            st.caption(f"Method: {answer.get('method') or 'no answer'}")
             st.caption(f"Retrieval attempts: {answer['attempts']} • {answer['latency_ms']} ms")
         except (httpx.HTTPError,ValueError):
             st.error("Local API unavailable or pipeline failed. Check API and Ollama logs.")

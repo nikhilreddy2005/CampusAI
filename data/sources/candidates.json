@@ -149,6 +149,16 @@
       "scheme_hint": null,
       "status": "unverified",
       "discovered": "2026-12-17"
+    },
+    {
+      "id": "regulations-2024-sist",
+      "title": "2024 academic regulations, second institutional copy",
+      "url": "https://sist.ac.in/documents/btech-regulations-2024-scheme.pdf",
+      "origin": "institutional-mirror",
+      "kind": "pdf",
+      "scheme_hint": "2024",
+      "status": "unverified",
+      "discovered": "2026-12-17"
     }
   ]
 }

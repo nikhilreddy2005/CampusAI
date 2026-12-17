@@ -33,3 +33,7 @@ jobs:
       - run: python -m pytest -q
       - run: python -m campusai.cli ingest data/demo/manifest.json
       - run: python -m campusai.cli evaluate data/demo/benchmark.json --mode demo --generate
+      - name: Reference corpus ingestion and baseline evaluation
+        run: |
+          python -m campusai.cli ingest data/starter-manifest.json
+          python -m campusai.cli evaluate data/reference/benchmark.json --mode reference --generate

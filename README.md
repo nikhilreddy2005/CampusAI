@@ -11,7 +11,7 @@ cd CampusAI
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ollama pull qwen2.5:1.5b
-.\.venv\Scripts\python.exe -m campusai.cli ingest data/demo/manifest.json
+.\.venv\Scripts\python.exe -m campusai.cli ingest data/starter-manifest.json
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m uvicorn campusai.api:app --host 127.0.0.1 --port 8000
 ```
@@ -39,3 +39,8 @@ Set CAMPUSAI_RETRIEVAL to bm25, dense, hybrid or hybrid-rerank (default) to sele
     python scripts/compare_retrieval.py data/demo/benchmark.json --mode demo
 
 For a lightweight no-model baseline use CAMPUSAI_ENGINE=extractive with requirements-core.txt. For full generation use hybrid and start Ollama. See docs/testing.md. The demo is fictional and current evaluation is not representative of real university accuracy.
+
+## Public-source reference pilot
+The starter manifest includes dated paraphrases of two university portal pages, isolated in reference mode. Choose the reference corpus and as-of date 2026-12-17. Try asking about the student profile, registered courses or grade-sheet downloads. This is a limited source snapshot, not a verified academic regulation corpus. The app's verified mode intentionally abstains until real, reviewed files are imported. See [reference dataset limitations](data/reference/README.md) and [regulation review](docs/regulation-review.md).
+
+Latest hybrid answering policy is extractive evidence selection: the local LLM selects validated evidence IDs; displayed answers are source excerpts, not generated paraphrases. This conservative policy trades fluency and coverage for reduced unsupported content. See the actual test runs before making performance claims.
