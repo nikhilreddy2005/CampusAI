@@ -24,6 +24,10 @@ class Document(BaseModel):
     def validate_metadata(self):
         if self.effective_to and self.effective_to <= self.effective_from:
             raise ValueError("effective_to is exclusive and must follow effective_from")
+        if self.source_url:
+            url=urlparse(self.source_url)
+            if url.scheme!="https" or not url.hostname or url.username or url.password or url.port not in (None,443):
+                raise ValueError("Source URL must be HTTPS without credentials or nonstandard port")
         if self.status in {"verified", "reference"}:
             url = urlparse(self.source_url or "")
             if url.scheme != "https" or not url.hostname or not (

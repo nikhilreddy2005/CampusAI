@@ -2,6 +2,7 @@ import logging
 from contextlib import asynccontextmanager
 from threading import Lock
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.trustedhost import TrustedHostMiddleware
 from .models import Ask, Answer
 from .service import Service
 
@@ -14,6 +15,7 @@ async def lifespan(app):
     yield
 
 app = FastAPI(title="CampusAI",version="0.3.0",lifespan=lifespan)
+app.add_middleware(TrustedHostMiddleware,allowed_hosts=["127.0.0.1","localhost","[::1]","testserver"])
 
 @app.get("/health")
 def health():

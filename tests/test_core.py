@@ -78,6 +78,6 @@ def test_bounded_correction(chunks):
         def rewrite(self,question):
             return "registration deadline"
         def answer(self,request,chunks):
-            return validate_claims(json.dumps({"claims":[{"text":"15 January 2027","chunk_id":c.id,"quote":"The simulated course registration window closes on 15 January 2027."}]}),chunks)
+            return validate_claims(json.dumps({"claims":[{"text":"The simulated course registration window closes on 15 January 2027.","chunk_id":c.id,"quote":"The simulated course registration window closes on 15 January 2027."}]}),chunks)
     result=Service(FakeRetriever(),FakeGenerator()).ask(Ask(question="When can I register?",scheme="2024",as_of="2026-12-17",mode="demo"))
     assert result.status=="answered" and result.attempts==2

@@ -59,3 +59,6 @@ Latest hybrid answering policy is extractive evidence selection: the local LLM s
 [Measured results](docs/results.md) · [Corpus governance](docs/corpus-review.md) · [Amendment review](docs/regulation-review.md)
 
 CampusAI is an academic document research prototype, not an authoritative eligibility checker. The current verified corpus is not populated; source screening, draft evidence suggestions and automatically labeled diagnostics do not establish an independently verified 200-question benchmark. The local UI exposes those distinctions explicitly.
+
+## Release readiness
+See [measured results](docs/results.md), [release checklist](docs/release-checklist.md), and [security policy](SECURITY.md). Current scope is a local research prototype. The official amendment register, larger verified corpus and independently reviewed 200-question benchmark are outstanding; do not use the prototype as an official academic eligibility checker.

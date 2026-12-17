@@ -2,8 +2,25 @@ import os
 from time import perf_counter
 from .models import Answer
 from .retrieval import Retriever
-from .generation import LocalGenerator
+from .generation import LocalGenerator, normalize, source_claim
 from .catalog import applicable
+
+def grounded_claims(request, chunks, claims):
+    """Enforce provenance at the final response boundary, independently of the model."""
+    by_id={c.id:c for c in chunks if applicable(c.document,request)}
+    checked=[]
+    for claim in claims:
+        c=by_id.get(claim.citation.chunk_id)
+        if c is None:
+            continue
+        quote=normalize(claim.citation.quote)
+        if not 12<=len(quote)<=800 or quote not in normalize(c.text):
+            continue
+        if normalize(claim.text)!=quote:
+            continue
+        # Reconstruct all citation metadata from the catalog, not model output.
+        checked.append(source_claim(quote,c))
+    return checked[:4]
 
 class Service:
     def __init__(self,retriever=None,generator=None,engine=None):
@@ -24,10 +41,10 @@ class Service:
         seen = []
         query = request.question
         for attempt in (1,2):
-            chunks = self.retriever.search(request,query=query)
+            chunks = [c for c in self.retriever.search(request,query=query) if applicable(c.document,request)]
             seen.extend(c.id for c in chunks if c.id not in seen)
             if chunks:
-                claims = self.generator.answer(request,chunks)
+                claims = grounded_claims(request,chunks,self.generator.answer(request,chunks))
                 if claims:
                     return Answer(status="answered",claims=claims,mode=request.mode,
                         retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000,3),

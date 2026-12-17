@@ -21,7 +21,10 @@ def connect(db: Path):
 def pages(path: Path):
     if path.suffix.lower() == ".pdf":
         from pypdf import PdfReader
-        for i, page in enumerate(PdfReader(path).pages, 1):
+        reader=PdfReader(path)
+        if reader.is_encrypted or len(reader.pages)>500:
+            raise ValueError("Encrypted or oversized PDF; maximum 500 pages")
+        for i, page in enumerate(reader.pages, 1):
             yield i, page.extract_text() or ""
     elif path.suffix.lower() in {".txt", ".md"}:
         yield 1, path.read_text(encoding="utf-8")
@@ -59,6 +62,10 @@ def ingest(manifest: Path, db: Path):
         path = (root/d.path).resolve()
         if not path.is_relative_to(root):
             raise ValueError(f"Path escapes manifest directory: {d.path}")
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        if path.stat().st_size>30*1024*1024:
+            raise ValueError(f"Document exceeds 30 MiB: {d.key}")
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         if d.sha256 and digest != d.sha256.lower():
             raise ValueError(f"Checksum mismatch: {d.key}")
