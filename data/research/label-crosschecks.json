@@ -1,0 +1,26 @@
+{
+  "status": "assistant cross-check of public source text; not independent human approval or current-policy certification",
+  "reviewed_on": "2026-12-17",
+  "checks": [
+    {
+      "case": "2024-activity",
+      "clause": "R10.1(ii)",
+      "expected_value": 120,
+      "unit": "activity points",
+      "scope": "regular students",
+      "primary_copy": "https://me.cet.ac.in/downloads/26-09-2025/B.Tech%20Academic%20Regulations%20KTU%202024%20Scheme.pdf#page=42",
+      "crosscheck_copy": "https://stthomaskannur.ac.in/stm2/B.TechRegulations_2024.pdf#page=42",
+      "result": "both indexed texts agree; render unavailable"
+    },
+    {
+      "case": "2024-lateral",
+      "clause": "R10.1(iii)",
+      "expected_value": 90,
+      "unit": "activity points",
+      "scope": "lateral entry students",
+      "primary_copy": "https://me.cet.ac.in/downloads/26-09-2025/B.Tech%20Academic%20Regulations%20KTU%202024%20Scheme.pdf#page=42",
+      "crosscheck_copy": "https://stthomaskannur.ac.in/stm2/B.TechRegulations_2024.pdf#page=42",
+      "result": "both indexed texts agree; render unavailable"
+    }
+  ]
+}

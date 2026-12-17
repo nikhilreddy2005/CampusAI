@@ -5,6 +5,8 @@ on:
     paths:
       - 'data/research/**'
       - 'campusai/clauses.py'
+      - 'campusai/catalog.py'
+      - 'campusai/service.py'
       - 'campusai/retrieval.py'
       - 'campusai/generation.py'
       - 'campusai/evaluation.py'

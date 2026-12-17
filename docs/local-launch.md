@@ -9,3 +9,6 @@ The launcher checks local ports and starts only its own API and Streamlit proces
 The UI includes trust-mode/date/scheme filters, index health, a source catalog, sample questions, session-local answer history and JSON export. Questions remain independent. No model receives previous user questions. Source excerpts are rendered as plain text. Users may export their own session; do not include personal or private questions in shared exports.
 
 The UI workflow runs actual local HTTP smoke checks and a Streamlit interaction test. A passing workflow is evidence of that fixture, not a guarantee of compatibility with all systems. The new workflow has not yet run at the time of this commit.
+
+## Target laptop check
+After setup, run the same virtual environment with scripts/local_check.py --engine extractive (or --engine hybrid --corpus research after setting up that configuration). This runs pytest and the relevant benchmark and writes only OS family, Python version, engine, corpus, and metrics to .local/local-check.json. It does not transmit the report or collect identifiers. Start run_local.py separately for interactive UI validation. A new Windows-hosted clean setup workflow exercises the installer and local check, but hosted Windows is not the user's physical laptop.

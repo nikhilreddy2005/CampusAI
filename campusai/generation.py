@@ -58,14 +58,16 @@ def evidence_options(request,chunks):
                 options.append((len(query & set(terms(excerpt))),rank,excerpt,c))
         # A direct clause lookup is independent of lexical overlap. Never
         # silently substitute a different numbered clause.
-        options.sort(key=lambda x:(-x[0],x[1],-len(x[2]),x[2]))
+        # Drop truncated spans when a longer contiguous section contains them.
+        options=[x for x in options if not any(x[3].document.key==y[3].document.key and x[3].page==y[3].page and len(y[2])>len(x[2]) and x[2] in y[2] for y in options)]
+        options.sort(key=lambda x:(-x[0],-len(x[2]),x[1],x[2]))
         seen=set()
         result=[]
         for _,_,s,c in options:
             if s not in seen:
                 seen.add(s)
                 result.append((s,c))
-        return result[:12]
+        return result[:4]
     for rank,c in enumerate(chunks):
         for sentence in sentences(c.text):
             if len(sentence)<12 or len(sentence)>800 or sentence.startswith("SYNTHETIC DEMONSTRATION"):

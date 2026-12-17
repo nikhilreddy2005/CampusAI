@@ -14,7 +14,8 @@ def grounded_claims(request, chunks, claims):
         if c is None:
             continue
         quote=normalize(claim.citation.quote)
-        if not 12<=len(quote)<=800 or quote not in normalize(c.text):
+        max_quote=1600 if request.mode=="research" else 800
+        if not 12<=len(quote)<=max_quote or quote not in normalize(c.text):
             continue
         if normalize(claim.text)!=quote:
             continue

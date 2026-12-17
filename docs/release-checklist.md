@@ -16,3 +16,6 @@ Release candidate gates:
 - Verify current official regulations/amendments, review source/page-level gold and collect the larger corpus before representing the full academic assistant as complete.
 
 No final stable tag is created by this preparation commit. A scoped research preview can be used once its gates pass, while official verification remains outstanding. No claim of exhaustive security or independent gold accuracy.
+
+## Gate evidence update
+Core 39 tests, security 8 tests, core/UI dependency audit and hosted UI smoke passed. Real PDF benchmark 15/17 answer matches and 19/19 answer/abstention decisions. Remaining: new long-clause patch regression results, full hybrid dependency audit, physical laptop run, exhaustive authoritative amendments and independently reviewed natural-language annotations. No stable release tag created.

@@ -71,8 +71,12 @@ def ingest(manifest: Path, db: Path):
             raise ValueError(f"Checksum mismatch: {d.key}")
         count=0
         for page,text in pages(path):
-            for ordinal,part in enumerate(split_text(text)):
-                cid=str(uuid.uuid5(uuid.NAMESPACE_URL,f"campusai:{d.key}:{digest}:{page}:{ordinal}"))
+            parts=list(split_text(text))
+            if d.status=="research":
+                from .clauses import research_page_parts
+                parts=list(dict.fromkeys([*parts,*research_page_parts(text)]))
+            for ordinal,part in enumerate(parts):
+                cid=str(uuid.uuid5(uuid.NAMESPACE_URL,f"campusai:{d.key}:{digest}:{page}:{ordinal}:{hashlib.sha256(part.encode()).hexdigest()}"))
                 chunks.append(Chunk(id=cid,document=d,page=page,ordinal=ordinal,text=part))
                 count+=1
         if not count:
