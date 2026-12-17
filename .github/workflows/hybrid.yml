@@ -1,12 +1,23 @@
 name: CampusAI hybrid model smoke test
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'campusai/retrieval.py'
+      - 'campusai/generation.py'
+      - 'campusai/evaluation.py'
+      - 'requirements*.txt'
+      - '.github/workflows/hybrid.yml'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: hybrid-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   hybrid:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
     env:
       CAMPUSAI_ENGINE: hybrid
       HF_HUB_DISABLE_TELEMETRY: '1'
@@ -23,5 +34,19 @@ jobs:
       - run: python -m pip check
       - run: python -m pytest -q
       - run: python -m campusai.cli ingest data/demo/manifest.json
-      - name: Actual embedding and reranking retrieval
-        run: python -m campusai.cli evaluate data/demo/benchmark.json --mode demo
+      - name: Compare actual retrieval architectures
+        run: python scripts/compare_retrieval.py data/demo/benchmark.json --mode demo --output .local/ablations.json
+      - name: Start local CPU Ollama
+        run: |
+          docker run -d --name campusai-ollama -p 127.0.0.1:11434:11434 ollama/ollama:latest
+          for i in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          curl --fail http://127.0.0.1:11434/api/tags
+          docker exec campusai-ollama ollama pull qwen2.5:1.5b
+      - name: End-to-end generated answers (report metrics, not quality gate)
+        run: python -m campusai.cli evaluate data/demo/benchmark.json --mode demo --generate
+      - name: Stop Ollama
+        if: always()
+        run: docker rm -f campusai-ollama || true

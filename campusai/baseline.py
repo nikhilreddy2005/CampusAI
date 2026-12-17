@@ -19,8 +19,12 @@ class LexicalRetriever:
         self.chunks = {c.id:c for c in load_chunks(db)}
 
     def search(self, request, query=None, limit=5):
-        q = set(terms(query or request.question))
         candidates = [c for c in self.chunks.values() if applicable(c.document,request)]
+        return self.rank(candidates, query or request.question, limit)
+
+    @staticmethod
+    def rank(candidates, query, limit=5):
+        q = set(terms(query))
         tokens = [Counter(terms(c.text)) for c in candidates]
         if not q or not tokens:
             return []

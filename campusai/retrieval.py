@@ -1,6 +1,7 @@
 import hashlib
 import json
 import re
+import os
 from contextlib import closing
 from .catalog import applicable, connect, load_chunks
 from . import config
@@ -15,12 +16,26 @@ def rrf(rankings, k=60):
             scores[key] = scores.get(key, 0) + 1/(k+rank)
     return sorted(scores, key=lambda key: (-scores[key], key))
 
+STRATEGIES = {"dense", "bm25", "hybrid", "hybrid-rerank"}
+
+def select_rankings(dense, lexical, strategy):
+    if strategy == "dense":
+        return list(dense)
+    if strategy == "bm25":
+        return list(lexical)
+    if strategy in {"hybrid", "hybrid-rerank"}:
+        return rrf([dense, lexical])
+    raise ValueError(f"Unknown retrieval strategy: {strategy}")
+
 class Retriever:
     def __init__(self, db=config.DB, embed_model=config.EMBED_MODEL, rerank_model=config.RERANK_MODEL):
         self.db = db
         self.chunks = {c.id:c for c in load_chunks(db)}
         self.embed_model = embed_model
         self.rerank_model = rerank_model
+        self.strategy = os.getenv("CAMPUSAI_RETRIEVAL", "hybrid-rerank")
+        if self.strategy not in STRATEGIES:
+            raise ValueError("Invalid CAMPUSAI_RETRIEVAL")
         self.encoder = self.reranker = self.index = None
 
     def _ensure_index(self):
@@ -47,34 +62,26 @@ class Retriever:
         self.index = index
 
     def search(self, request, query=None, limit=5):
-        import numpy as np
-        from qdrant_client import models
-        from rank_bm25 import BM25Okapi
         candidates = [c for c in self.chunks.values() if applicable(c.document, request)]
         if not candidates:
             return []
         query = query or request.question
-        terms = tokenize(query)
-        self._ensure_index()
-        prefix = "Represent this sentence for searching relevant passages: " if "bge-small-en" in self.embed_model else ""
-        vector = self.encoder.encode(prefix + query, normalize_embeddings=True).tolist()
-        hits = self.index.query_points("chunks", query=vector,
-            query_filter=models.Filter(must=[models.HasIdCondition(has_id=[c.id for c in candidates])]),
-            limit=min(20,len(candidates)), score_threshold=config.MIN_DENSE).points
-        dense = [str(hit.id) for hit in hits]
-        tokenized = [tokenize(c.text) for c in candidates]
-        lexical = []
-        if terms and any(tokenized):
-            scores = BM25Okapi(tokenized).get_scores(terms)
-            stop = {"a","an","the","is","are","of","in","on","to","for","what","when","does","do","how","can","i","my","and"}
-            meaningful = set(terms)-stop
-            overlap = [len(meaningful & set(t)) for t in tokenized]
-            positive = [i for i in np.argsort(-scores) if scores[i] > 0 and overlap[i] >= 1]
-            if not positive:
-                positive = sorted((i for i,v in enumerate(overlap) if v >= 2), key=lambda i:-overlap[i])
-            lexical = [candidates[i].id for i in positive[:20]]
-        fused = rrf([dense,lexical])[:12]
-        if fused and self.rerank_model:
+        dense, lexical = [], []
+        if self.strategy != "bm25":
+            from qdrant_client import models
+            self._ensure_index()
+            prefix = "Represent this sentence for searching relevant passages: " if "bge-small-en" in self.embed_model else ""
+            vector = self.encoder.encode(prefix + query, normalize_embeddings=True).tolist()
+            hits = self.index.query_points("chunks", query=vector,
+                query_filter=models.Filter(must=[models.HasIdCondition(has_id=[c.id for c in candidates])]),
+                limit=min(20,len(candidates)), score_threshold=config.MIN_DENSE).points
+            dense = [str(hit.id) for hit in hits]
+        if self.strategy != "dense":
+            from .baseline import LexicalRetriever
+            # Share exactly the same BM25 ranking across baseline and hybrid ablations.
+            lexical = [c.id for c in LexicalRetriever.rank(candidates, query, limit=20)]
+        fused = select_rankings(dense, lexical, self.strategy)[:12]
+        if fused and self.strategy == "hybrid-rerank" and self.rerank_model:
             from sentence_transformers import CrossEncoder
             if self.reranker is None:
                 self.reranker = CrossEncoder(self.rerank_model, device="cpu", trust_remote_code=False)

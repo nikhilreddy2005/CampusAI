@@ -30,3 +30,12 @@ PDF/TXT/Markdown → page-aware chunks → SQLite catalog → BGE embeddings →
 .\.venv\Scripts\python.exe -m campusai.cli evaluate data/demo/benchmark.json --mode demo --generate
 ```
 See docs/architecture.md and docs/data.md for configuration, data governance and limitations. Unit tests and synthetic fixtures are not substitutes for real-domain evaluation. No accuracy claims are made before measuring them.
+
+## Automated tests and research experiments
+[CI runs](https://github.com/nikhilreddy2005/CampusAI/actions) • [Testing guide](docs/testing.md) • [CI results and limits](docs/ci.md) • [Candidate academic sources](docs/source-catalog.md)
+
+Set CAMPUSAI_RETRIEVAL to bm25, dense, hybrid or hybrid-rerank (default) to select a retrieval ablation. To compare all four on the same benchmark after ingestion:
+
+    python scripts/compare_retrieval.py data/demo/benchmark.json --mode demo
+
+For a lightweight no-model baseline use CAMPUSAI_ENGINE=extractive with requirements-core.txt. For full generation use hybrid and start Ollama. See docs/testing.md. The demo is fictional and current evaluation is not representative of real university accuracy.

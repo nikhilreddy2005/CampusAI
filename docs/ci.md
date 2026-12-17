@@ -3,3 +3,8 @@
 The core GitHub Actions workflow runs on main pushes, pull requests and manual dispatch. It tests Python 3.11 and 3.12 on standard Windows and Ubuntu runners using lightweight dependencies, runs syntax checks, tests, demo ingestion and extractive evaluation. It does not install an LLM or measure laptop performance. The separate manually triggered hybrid workflow downloads the actual embedding and reranking models and reports retrieval metrics. It does not invoke Ollama. No paid runners or cloud inference services are required.
 
 Inspect the Actions tab for actual run conclusions. A workflow file is not evidence of a passing test. If the repository's integration cannot write workflows or trigger them, use the local test commands in docs/testing.md.
+
+## First observed run (2026-12-17)
+Commit acec70d, run https://github.com/nikhilreddy2005/CampusAI/actions/runs/50097012129: all four core matrix jobs succeeded. Ubuntu/Python 3.12 log: 10 tests passed, 1 warning. Demo extractive Recall@5=1.0, MRR=1.0, abstention correctness=1.0 (7 questions), answer substring match=1.0 (4 positive cases), citation document precision=1.0. These are tiny synthetic smoke-test results only; no real-domain or hybrid score is implied.
+
+The hybrid workflow now also runs on relevant main pushes and performs four retrieval ablations followed by local CPU Ollama generation on synthetic inputs. The Docker image uses a mutable latest tag; record the digest and dependency versions for reproducible published experiments. Generation metrics are reported, not enforced as an accuracy gate. Workflow success alone is not evidence of correct answers.
