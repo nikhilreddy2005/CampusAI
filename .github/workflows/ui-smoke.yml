@@ -1,0 +1,51 @@
+name: UI and local launcher smoke test
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ui.py'
+      - 'campusai/api.py'
+      - 'scripts/run_local.py'
+      - 'scripts/setup_local.py'
+      - 'requirements-ui.txt'
+      - '.github/workflows/ui-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-ui.txt
+      - run: python -m campusai.cli ingest data/starter-manifest.json
+        env:
+          CAMPUSAI_DB: .local/starter.sqlite3
+      - name: Launch real API and UI
+        run: |
+          python scripts/run_local.py --engine extractive --no-browser > /tmp/campusai.log 2>&1 &
+          runner=$!
+          trap 'kill -INT "$runner" 2>/dev/null || true; cat /tmp/campusai.log' EXIT
+          for i in $(seq 1 45); do
+            if curl --fail --silent http://127.0.0.1:8501/_stcore/health; then break; fi
+            sleep 1
+          done
+          curl --fail http://127.0.0.1:8501/_stcore/health
+          curl --fail http://127.0.0.1:8000/catalog
+          python - <<'PY'
+          from streamlit.testing.v1 import AppTest
+          app=AppTest.from_file("ui.py",default_timeout=30).run()
+          assert not app.exception
+          assert app.title[0].value=="CampusAI"
+          app.sidebar.selectbox[0].select("demo").run()
+          app.button[0].click().run()
+          app.button[1].click().run()
+          assert not app.exception
+          assert any("15 January 2027" in x.value for x in app.text)
+          PY

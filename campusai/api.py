@@ -13,12 +13,27 @@ async def lifespan(app):
     app.state.lock = Lock()
     yield
 
-app = FastAPI(title="CampusAI",version="0.2.0",lifespan=lifespan)
+app = FastAPI(title="CampusAI",version="0.3.0",lifespan=lifespan)
 
 @app.get("/health")
 def health():
     return {"status":"ok","engine":app.state.service.engine,"chunks":len(app.state.service.retriever.chunks),
             "note":"Model availability is checked on first retrieval/generation."}
+
+@app.get("/catalog")
+def catalog():
+    # Public metadata only. Never expose local paths, reviewers, raw chunks or private files.
+    docs={}
+    for c in app.state.service.retriever.chunks.values():
+        d=c.document
+        if d.status=="unverified":
+            continue
+        if d.key not in docs:
+            docs[d.key]={"id":d.id,"version":d.version,"title":d.title,"status":d.status,
+                "scheme":d.scheme,"semester":d.semester,"effective_from":str(d.effective_from),
+                "effective_to":str(d.effective_to) if d.effective_to else None,"chunks":0}
+        docs[d.key]["chunks"]+=1
+    return {"documents":sorted(docs.values(),key=lambda d:(d["status"],d["id"],d["version"]))}
 
 @app.post("/ask",response_model=Answer)
 def ask(request: Ask):

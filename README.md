@@ -3,7 +3,17 @@ Local-first university academic intelligence assistant using retrieval-augmented
 
 **Zero paid API requirement.** The demo corpus is entirely fictional; never use it for real academic decisions. Real documents must be obtained and reviewed separately.
 
-## Windows quick start
+## Quick launch (Windows)
+With Git and Python 3.11/3.12 installed:
+```powershell
+git clone https://github.com/nikhilreddy2005/CampusAI.git
+cd CampusAI
+py -3.12 scripts/setup_local.py --engine extractive
+.\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
+```
+This lightweight option installs the UI and core dependencies, runs tests, prepares a separate starter catalog, and starts both local services. It returns exact excerpts without an LLM. For the full hybrid RAG stack, install Ollama and use `--engine hybrid` for both commands. For the audited real regulation copies add `--corpus research` to both setup and launch. Ctrl+C stops only the services started by the launcher. No existing private catalog is overwritten. See [local setup](docs/local-launch.md).
+
+## Windows manual quick start
 Install Python 3.11 or 3.12, Git and Ollama from their official sites. From PowerShell:
 ```powershell
 git clone https://github.com/nikhilreddy2005/CampusAI.git
@@ -44,3 +54,8 @@ For a lightweight no-model baseline use CAMPUSAI_ENGINE=extractive with requirem
 The starter manifest includes dated paraphrases of two university portal pages, isolated in reference mode. Choose the reference corpus and as-of date 2026-12-17. Try asking about the student profile, registered courses or grade-sheet downloads. This is a limited source snapshot, not a verified academic regulation corpus. The app's verified mode intentionally abstains until real, reviewed files are imported. See [reference dataset limitations](data/reference/README.md) and [regulation review](docs/regulation-review.md).
 
 Latest hybrid answering policy is extractive evidence selection: the local LLM selects validated evidence IDs; displayed answers are source excerpts, not generated paraphrases. This conservative policy trades fluency and coverage for reduced unsupported content. See the actual test runs before making performance claims.
+
+## Project evaluation and scope
+[Measured results](docs/results.md) · [Corpus governance](docs/corpus-review.md) · [Amendment review](docs/regulation-review.md)
+
+CampusAI is an academic document research prototype, not an authoritative eligibility checker. The current verified corpus is not populated; source screening, draft evidence suggestions and automatically labeled diagnostics do not establish an independently verified 200-question benchmark. The local UI exposes those distinctions explicitly.

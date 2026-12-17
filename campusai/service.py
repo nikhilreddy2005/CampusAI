@@ -30,7 +30,8 @@ class Service:
                 claims = self.generator.answer(request,chunks)
                 if claims:
                     return Answer(status="answered",claims=claims,mode=request.mode,
-                        retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000,3))
+                        retrieved=seen,attempts=attempt,latency_ms=round((perf_counter()-start)*1000,3),
+                        method=getattr(self.generator,"last_method",self.engine))
             if attempt == 1:
                 if not any(applicable(c.document,request) for c in self.retriever.chunks.values()):
                     break
