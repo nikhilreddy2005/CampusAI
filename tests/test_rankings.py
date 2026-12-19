@@ -1,9 +1,16 @@
-from campusai.retrieval import select_rankings
+from campusai.retrieval import retrieval_text, select_rankings
 from campusai.baseline import LexicalRetriever
 from campusai.catalog import ingest
 from campusai.models import Ask
 from pathlib import Path
 import pytest
+
+def test_pdf_dot_leaders():
+    assert retrieval_text("R 9.4 GPA" + "." * 250 + "42") == "R 9.4 GPA 42"
+
+def test_preserve_academic_punctuation():
+    text = "R 9.4 ... B.Tech. GPA 8.50. See R14.6."
+    assert retrieval_text(text) == text
 
 def test_strategy_selection():
     assert select_rankings(["x","y"],["y","z"],"dense")==["x","y"]

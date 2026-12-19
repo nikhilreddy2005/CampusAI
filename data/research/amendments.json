@@ -76,6 +76,31 @@
       "references": [
         "1584/2023/KTU"
       ]
+    },
+    {
+      "order": "2390/2023/KTU",
+      "date": "2023-09-18",
+      "scheme": "unresolved",
+      "scope": "Board noted attendance relaxation for female students. Check applicability by intake before using attendance thresholds.",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/KTURelaxationofattendancetofemalestudent.pdf",
+      "sha256": "34aeed116d4aa9187b5e1dd4f1203b26127f688bd6a11f5bb21d3bd0a0e3c780",
+      "status": "Institutional PDF inspected. Original and supersession checks pending.",
+      "references": [
+        "1480/2023/KTU"
+      ]
+    },
+    {
+      "order": "1568/2023/KTU",
+      "date": "2023-06-27",
+      "scheme": "unresolved",
+      "scope": "Revised B.Tech internship conditions including exceptions for unpaid placements. Do not extrapolate to 2024.",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Provision%20for%20internship.pdf",
+      "sha256": "75e2e8238a39ceaec0412467146732b0f396088392c53bc67e48a7fdaf6b2637",
+      "status": "Institutional PDF inspected. Original and supersession checks pending.",
+      "references": [
+        "2671/2022/KTU",
+        "1165/2023/KTU"
+      ]
     }
   ]
 }

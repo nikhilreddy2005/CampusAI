@@ -25,14 +25,14 @@ def validate(drafts,reviews,chunks):
             raise ValueError(f"Unknown or repeated review: {key}")
         seen.add(key)
         d=by_id[key]
-        if not str(r.get("reviewer","")).strip() or not r.get("independent_review_attested"):
+        if not isinstance(r.get("reviewer"), str) or not r["reviewer"].strip() or r.get("independent_review_attested") is not True:
             raise ValueError(f"Independent reviewer attestation required: {key}")
         if r.get("decision") not in {"answerable","unanswerable"}:
             raise ValueError(f"Invalid decision: {key}")
         request=Ask(question=d["question"],scheme=d["scheme"],mode="research",as_of="2026-12-17")
         evidence=r.get("evidence",[])
         if r["decision"]=="answerable":
-            if not evidence or not str(r.get("gold_answer","")).strip():
+            if not evidence or not isinstance(r.get("gold_answer"), str) or not r["gold_answer"].strip():
                 raise ValueError(f"Missing answer or evidence: {key}")
             for e in evidence:
                 c=by_chunk.get(e["chunk_id"])
@@ -41,7 +41,7 @@ def validate(drafts,reviews,chunks):
                 quote=normalize(e["quote"])
                 if len(quote)<12 or quote not in normalize(c.text):
                     raise ValueError(f"Evidence quote mismatch: {key}")
-        elif evidence or r.get("gold_answer") or not str(r.get("reason","")).strip():
+        elif evidence or r.get("gold_answer") or not isinstance(r.get("reason"), str) or not r["reason"].strip():
             raise ValueError(f"Unanswerable review requires reason and no answer/evidence: {key}")
         accepted.append(key)
     return {"drafts":len(drafts),"structurally_valid_attested_reviews":len(accepted),

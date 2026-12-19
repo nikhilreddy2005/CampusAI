@@ -44,17 +44,44 @@ class LexicalRetriever:
             scored.append((score,c))
         return [c for _,c in sorted(scored,key=lambda x:(-x[0],x[1].id))[:limit]]
 
+def supports_question(question, query, sentence, words, context):
+    # A topic match alone cannot establish an amount or formatting requirement.
+    if query & {"fee", "fees", "penalty", "cost", "marks", "font"}:
+        if not (query & words & {"fee", "fees", "penalty", "cost", "marks", "font"}):
+            return False
+        value_text = re.sub(r"\b(?:19|20)\d{2}\s+scheme\b", "", sentence, flags=re.I)
+        if not re.search(r"\d|\b(?:free|waived|none|no charge)\b", value_text, re.I):
+            return False
+    if re.match(r"(?:whose\s+approval|who\s+reviews?)\b", question.strip(), re.I):
+        topics = query & {"registration", "laboratory", "scholarship", "hostel", "exam"}
+        if not topics.issubset(context):
+            return False
+    if re.match(r"whose\s+approval\b", question.strip(), re.I):
+        return bool(re.search(
+            r"\b(?:advis[eo]r|instructor|principal|dean|supervisor)(?:'s)?\s+approval\b",
+            sentence, re.I))
+    if re.match(r"who\s+reviews?\b", question.strip(), re.I):
+        # Account for passive wording such as "requests are reviewed by ...".
+        if "late" in query and "late" not in words:
+            return False
+        return bool(query & words & {"requests", "applications", "appeals"}) and bool(
+            re.search(r"\breviewed by \w+|\w+ reviews\b", sentence, re.I))
+    overlap = len(query & words)
+    return overlap >= 2 and overlap >= math.ceil(len(query)*.45)
+
+
 class ExtractiveGenerator:
     def answer(self,request,chunks):
         query = set(terms(request.question))
         options = []
         for rank,c in enumerate(chunks):
+            context = set(terms(c.text))
             for s in sentences(c.text):
                 words = set(terms(s))
                 if len(s)<12 or len(s)>800 or s.startswith("SYNTHETIC DEMONSTRATION"):
                     continue
                 overlap = len(query & words)
-                if overlap >= 2 and overlap >= math.ceil(len(query)*.45):
+                if supports_question(request.question, query, s, words, context):
                     options.append((overlap, -rank, -len(s), s,c))
         if not options:
             return []

@@ -1,0 +1,229 @@
+[
+  {
+    "id": "audit-1",
+    "request": {
+      "question": "When does a transfer between colleges actually take effect?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "first working day",
+      "third semester"
+    ],
+    "annotation": {
+      "clause": "R9.3",
+      "physical_page_candidate": 12,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-2",
+    "request": {
+      "question": "If there are more transfer applicants than seats, what ranking may be used?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "Kerala Engineering Entrance Rank"
+    ],
+    "annotation": {
+      "clause": "R9.9",
+      "physical_page_candidate": 12,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-3",
+    "request": {
+      "question": "Can I list two colleges on my inter college transfer request?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "only one college"
+    ],
+    "annotation": {
+      "clause": "R9.10",
+      "physical_page_candidate": 12,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-4",
+    "request": {
+      "question": "If I have more than one achievement this semester, which counts for grace marks?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "single highest achievement"
+    ],
+    "annotation": {
+      "clause": "R13.15",
+      "physical_page_candidate": 16,
+      "status": "Provisional diagnostic only",
+      "kind": "paraphrase"
+    }
+  },
+  {
+    "id": "audit-5",
+    "request": {
+      "question": "How many months can a long-term internship last at minimum and maximum?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "4 months",
+      "6 months"
+    ],
+    "annotation": {
+      "clause": "R23.3",
+      "physical_page_candidate": 70,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-6",
+    "request": {
+      "question": "Can students with a pending disciplinary action take a short-term internship?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "must not have any pending disciplinary action"
+    ],
+    "annotation": {
+      "clause": "R23.6",
+      "physical_page_candidate": 71,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-7",
+    "request": {
+      "question": "How long may an industrial visit last, and how many of those days can be working days?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "12 days",
+      "6 working days"
+    ],
+    "annotation": {
+      "clause": "R24.1",
+      "physical_page_candidate": 71,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-8",
+    "request": {
+      "question": "Who appoints the ombudsperson for student grievances?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "University shall appoint"
+    ],
+    "annotation": {
+      "clause": "R25.1",
+      "physical_page_candidate": 72,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-9",
+    "request": {
+      "question": "What colour should I use to fill in the Minor in Engineering registration form?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic only",
+      "kind": "paraphrase"
+    }
+  },
+  {
+    "id": "audit-10",
+    "request": {
+      "question": "How large should the text in the internship report be?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic only",
+      "kind": "paraphrase"
+    }
+  },
+  {
+    "id": "audit-11",
+    "request": {
+      "question": "Which courier must I use to send an inter college transfer application?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  },
+  {
+    "id": "audit-12",
+    "request": {
+      "question": "How much does the university reimburse per kilometre for industrial visits?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic only",
+      "kind": "new"
+    }
+  }
+]

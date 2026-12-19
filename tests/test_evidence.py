@@ -18,7 +18,7 @@ def test_llm_cannot_add_unsupported_text(tmp_path,monkeypatch):
     scoped=[c for c in chunks if applicable(c.document,req)]
     opts=evidence_options(req,scoped)
     assert opts and "15 January 2027" in opts[0][0]
-    monkeypatch.setattr(generation,"ollama",lambda messages:'{"evidence_ids":[1],"text":"invented date"}')
+    monkeypatch.setattr(generation,"ollama",lambda messages, **kwargs:'{"evidence_ids":[1],"text":"invented date"}')
     claims=LocalGenerator().answer(req,scoped)
     assert claims[0].text==claims[0].citation.quote and "15 January 2027" in claims[0].text
     for bad in ('{"evidence_ids":[0]}','{"evidence_ids":[true]}','{"evidence_ids":[999]}','{"evidence_ids":"1"}'):

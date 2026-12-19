@@ -9,6 +9,10 @@ from . import config
 def tokenize(text):
     return re.findall(r"[a-z0-9]+", text.lower())
 
+def retrieval_text(text):
+    """Compact long PDF dot leaders for models only. Keep original chunks for citations."""
+    return re.sub(r"\.{8,}", " ", text)
+
 def rrf(rankings, k=60):
     scores = {}
     for ranking in rankings:
@@ -45,12 +49,13 @@ class Retriever:
         from qdrant_client import QdrantClient, models
         self.encoder = SentenceTransformer(self.embed_model, device="cpu", trust_remote_code=False)
         chunks = list(self.chunks.values())
-        digests = [hashlib.sha256(c.text.encode()).hexdigest() for c in chunks]
+        texts = [retrieval_text(c.text) for c in chunks]
+        digests = [hashlib.sha256(text.encode()).hexdigest() for text in texts]
         cached = {}
         with closing(connect(self.db)) as conn, conn:
             for digest, vec in conn.execute("SELECT digest,vector FROM embeddings WHERE model=?", (self.embed_model,)):
                 cached[digest] = json.loads(vec)
-            missing = {d:c.text for d,c in zip(digests,chunks) if d not in cached}
+            missing = {d:text for d,text in zip(digests,texts) if d not in cached}
             if missing:
                 vectors = self.encoder.encode(list(missing.values()), normalize_embeddings=True, show_progress_bar=False).tolist()
                 for digest, vector in zip(missing,vectors):
@@ -89,6 +94,6 @@ class Retriever:
             from sentence_transformers import CrossEncoder
             if self.reranker is None:
                 self.reranker = CrossEncoder(self.rerank_model, device="cpu", trust_remote_code=False)
-            scores = self.reranker.predict([(query,self.chunks[cid].text) for cid in fused])
+            scores = self.reranker.predict([(query,retrieval_text(self.chunks[cid].text)) for cid in fused])
             fused = [cid for _,cid in sorted(zip(scores,fused), key=lambda x:-float(x[0]))]
         return [self.chunks[cid] for cid in fused[:limit]]
