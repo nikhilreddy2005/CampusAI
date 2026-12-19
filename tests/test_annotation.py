@@ -25,3 +25,14 @@ def test_silver_from_actual_span():
     assert len(rows)==1 and rows[0]["answer_contains"]==["4 academic years"]
     assert "[BLANK]" in rows[0]["request"]["question"]
     assert "4 academic years" not in rows[0]["request"]["question"]
+
+def test_review_needs_explicit_attestation_and_reason():
+    import pytest
+    m = load("validate_reviews")
+    drafts = [{"id":"q","scheme":"2019","question":"Which student is the class representative?"}]
+    record = dict(id="q", decision="unanswerable", reviewer="reader",
+                  independent_review_attested=True, reason="No class list in snapshot.")
+    for change in ({"independent_review_attested":"false"}, {"reviewer":None}, {"reason":None}):
+        with pytest.raises(ValueError):
+            m.validate(drafts, [record | change], [])
+    assert m.validate(drafts, [record], [])["remaining"] == 0

@@ -33,3 +33,20 @@ The index-listing guard subsequently removed one unsupported quote in saved-resp
 ## Applicability
 
 The [2022 transfer order](https://www.cet.ac.in/wp-content/uploads/2022/08/1925-2022-KTU.pdf) supersedes prior transfer provisions under II.2. Compare IV.3, IV.9 and IV.10 before using 2019 R9 excerpts. Timing and the one-college rule appear in both. IV.9 uses mandatory KEAM ranking language where the original wording is discretionary. The audit suite checks historical text only. Later amendments and official applicability remain unresolved. See the [partial register](../data/research/amendments.json).
+
+## Separate evidence review
+
+Run these commands after preparing the research snapshots and curated PDFs with matching hashes.
+
+```powershell
+python -m scripts.review_corpus
+python -m scripts.review_bank
+```
+
+The offline full-text database at .local/review-pages.sqlite3 contains 12 distinct PDF hashes and 326 nonempty physical pages in the December 19 run. Two are the existing regulation snapshots. Ten are additional review sources including overlapping curricula, calendars, orders and MOOC lists. File count does not establish distinct policies. None of the ten feed answers. The [scheme](https://ktu.edu.in/academics/scheme), [notifications](https://ktu.edu.in/academics/notification) and [rules](https://ktu.edu.in/academics/norms-and-rules) pages yielded no usable records in this session. That does not establish the absence of amendments.
+
+The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 60 have preliminary notes, 81 more have candidate passages and 59 are unresolved. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
+
+An independent reader should use only data/private/blind-review-200.json and the two original snapshots for historical evaluation. Use answerable with an answer and evidence entries containing chunk_id, document_id, version, page and exact quote, or unanswerable with a reason. Record reviewer and independent_review_attested only after review. The generator preserves an existing blind file. Validate the completed copy with CAMPUSAI_DB set to .local/research.sqlite3 and python -m scripts.validate_reviews followed by its path. No independent labels have been received.
+
+The attribute checks reject several unsupported colour, delivery, format and monetary claims. Filtering saved responses yielded 19/19 natural, 12/12 challenge and 12/12 audit. This uses known examples and cannot measure new generations, retries or generalization. Collect new questions before further tuning.

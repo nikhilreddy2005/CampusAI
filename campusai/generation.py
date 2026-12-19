@@ -94,9 +94,13 @@ def evidence_options(request,chunks):
             result.append((s,c))
     return result[:12]
 
+from .attributes import attribute_supported
+
+
 def _research_focus(question, options):
     """Require explicit formatting evidence; prioritize the thing being counted."""
     q = question.casefold()
+    options = [o for o in options if attribute_supported(question, o[2])]
     if re.search(r"\b(?:font|type)\s+size\b", q):
         options = [o for o in options if re.search(r"\b(?:font|type|pt|typeface)\b", o[2], re.I) and re.search(
             r"\b\d+(?:\.\d+)?\s*[- ]?(?:pt|points?)\b|\b(?:font|type)\s+size\D{0,12}\d+", o[2], re.I)]

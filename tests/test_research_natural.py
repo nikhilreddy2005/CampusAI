@@ -80,3 +80,12 @@ def test_single_candidate_schema_and_validation(monkeypatch):
     for ids in ([3], [], [1]):
         claims = LocalGenerator().answer(req, [fixture()])
         assert bool(claims) == (ids == [1])
+
+def test_attribute_guard_at_final_boundary():
+    from campusai.generation import source_claim
+    c = fixture()
+    req = Ask(question="Which courier handles registration?", scheme="2024",
+              mode="research", as_of="2026-12-17")
+    assert not grounded_claims(req, [c], [source_claim(c.text, c)])
+    supported = c.model_copy(update={"text":"R7.2 Send registration by registered post."})
+    assert grounded_claims(req, [supported], [source_claim(supported.text, supported)])
