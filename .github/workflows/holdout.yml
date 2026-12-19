@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'data/research/holdout-benchmark.json'
+      - 'data/research/blind-benchmark.json'
+      - 'campusai/attributes.py'
       - 'data/sources/second-batch.json'
       - '.github/workflows/holdout.yml'
 permissions:
@@ -45,3 +47,4 @@ jobs:
           done
           docker exec campusai ollama pull qwen2.5:3b
           python -u -m scripts.benchmark_research_rag --suite holdout
+          python -u -m scripts.benchmark_research_rag --suite blind

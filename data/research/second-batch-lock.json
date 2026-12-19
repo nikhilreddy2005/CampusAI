@@ -1,0 +1,179 @@
+{
+  "run": "https://github.com/nikhilreddy2005/CampusAI/actions/runs/50523584123",
+  "scope": "PDF metadata and sample of first four pages only. No academic verification.",
+  "records": [
+    {
+      "id": "discovered-9b7e84071a18e1ac231f",
+      "status": "unverified",
+      "sha256": "447290b7b3ebb95f05b3fff7a5c163be258d15de0257055750be1e087b40779b",
+      "pages": 2,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-fd92297c5f7482a5fd07",
+      "status": "unverified",
+      "sha256": "545fdf8484450073e536aa7b18b8704d1dbd0912631c0bebc437c4f7c4b1e165",
+      "pages": 2,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-cddedf4629b060dcc45d",
+      "status": "unverified",
+      "sha256": "714e90c2ddcfa1016dc74069ce7f061e63f3913c9c5388ef9c244add2691bfe1",
+      "pages": 8,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-400f254add3eb34a3f11",
+      "status": "unverified",
+      "sha256": "d1fceb56781b67093639da72a248e40f1acd4dac00aa867821c2e76300a9e37e",
+      "pages": 6,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-b3b80eff61e985f03312",
+      "status": "unverified",
+      "sha256": "47f51a84d324567163c0018551554bdc0ae1374eb7e858c3856b3064b26624ba",
+      "pages": 444,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-698c81d5ff7a104045c3",
+      "status": "unverified",
+      "sha256": "bbfa6820daaf9ece9107609b14ff0db81c891270efffd2f46dc42310f188e6f5",
+      "pages": 1324,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-988850d8be43f8017b32",
+      "status": "unverified",
+      "sha256": "763bb3b1aef10890c6a2fc28d7e20cd542152a5184556bb8a64b745cd4542aab",
+      "pages": 55,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-e1404ae8af2ceea6e214",
+      "status": "unverified",
+      "sha256": "232af061f9aa175cd285d03924f03f6d2acd706c7a1537125b7b17de9890ddcf",
+      "pages": 58,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-d86e9446f7bfa93844d0",
+      "status": "unverified",
+      "sha256": "9365d07423acdbc1974e66a472823c220b9db4a4c2347256dcc3612646b1ccd3",
+      "pages": 247,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-3f19eafc406089869d38",
+      "status": "unverified",
+      "sha256": "bfea48acd74fa62e912190988f09b1af19dbe370bd7e07656c879113b6c08b08",
+      "pages": 358,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-ead098b6ce215d0eac3e",
+      "status": "unverified",
+      "sha256": "eaab43d64984a9557e04ddae3f09f9a11a4ac6895e003739cdc0426de1771d94",
+      "pages": 440,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-e3a96522c85b5bd8bdf7",
+      "status": "unverified",
+      "sha256": "fc3b71f20185d17d6efc203f3ce7c82845c0bf44b11787fb57276d13c3c87fcc",
+      "pages": 120,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-efc57a280db5c2b35f10",
+      "status": "unverified",
+      "sha256": "47f51a84d324567163c0018551554bdc0ae1374eb7e858c3856b3064b26624ba",
+      "pages": 444,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-e3851e6e3e5c9347a4f9",
+      "status": "unverified",
+      "sha256": "50dbfb95111402f5eef2aaa92e9c3e1f0b31693e526b1b5457c9e21052a855ed",
+      "pages": 9,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-984df3cdfd01b615dec1",
+      "status": "unverified",
+      "sha256": "01f5d051f8bb63f953ffaa7d5d8800741a8c3fea37c61fbe254cff377c823126",
+      "pages": 235,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-f9d7518ecfd11ecca7c1",
+      "status": "unverified",
+      "sha256": "bfea48acd74fa62e912190988f09b1af19dbe370bd7e07656c879113b6c08b08",
+      "pages": 358,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-2d6c8ddff3397cb7086b",
+      "status": "unverified",
+      "error": "unavailable"
+    },
+    {
+      "id": "discovered-66018540a428ecaa7941",
+      "status": "unverified",
+      "sha256": "8b4203d93da4eb259fcd109e878823dc1f3a7f70ef3f648fe224a37eb04e6541",
+      "pages": 16,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-5e9f8ba3a0d396486e09",
+      "status": "unverified",
+      "sha256": "6ed1d693a837fad0c2b450b8ea7fe21daa69c04983f5b67d45d897c38f243dac",
+      "pages": 5,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-e809999ddb8736998c21",
+      "status": "unverified",
+      "sha256": "b84d788a72378cc7408b427512cb8b4e786c17de1292af7da0bbcb5bccc6f101",
+      "pages": 5,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-f104c3fd6c6a82a9ae17",
+      "status": "unverified",
+      "sha256": "c170e1c7a76bc94d39ba4392008bcea9fe36555e8d723d22c97f3fbda141bdc9",
+      "pages": 5,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-3504340d560ceab3392d",
+      "status": "unverified",
+      "sha256": "f9124bce6bae4884f6a6af5f07c3cbc3b2aca93eb5c77e90a8f0992e42ee6edd",
+      "pages": 4,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-83a097cf163fee7c1982",
+      "status": "unverified",
+      "sha256": "5451257fb31a35cb3ea8c44d619f5ef13f4757f98b4fd5eb78f842afab0d31d0",
+      "pages": 21,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-d96725fedec57e65fc6a",
+      "status": "unverified",
+      "sha256": "2048ac59909d948ef0bfc0918752dd86b663eb1b4ade7f45fdd05e46a29b9720",
+      "pages": 4,
+      "text_sample": true
+    },
+    {
+      "id": "discovered-97f98150b1bfe4d8ae1c",
+      "status": "unverified",
+      "sha256": "8b59ca41c6e239ec7af7d21f4a4646b37a23e9cc73a2ac3a29aa423a00914798",
+      "pages": 3,
+      "text_sample": true
+    }
+  ]
+}

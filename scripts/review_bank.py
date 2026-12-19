@@ -33,6 +33,30 @@ REFERENCES = """
 """
 
 
+PAGE_NOTES = {
+    ("2024", 70): (37, "R 7.33 All matters", None, "Revaluation is governed by the Examination Manual. The procedure continues on page 38."),
+    ("2024", 95): (37, "R 7.33 All matters", None, "Scrutiny is governed by the Examination Manual. See the continuation on page 38."),
+    ("2024", 4): (7, "B. Tech. with Minor", "R 3.3", "Major alone, major with minor, major with honours, or major with both. The latter three list 185, 185 and 200 credits respectively."),
+    ("2019", 19): (3, "R3.7 Every course", None, "The table defines nine categories including professional core, electives, mandatory courses and activities."),
+    ("2024", 15): (7, "R 3.3 #Credit", "v. Impact", "The standard curriculum has 170 credits. After eight semesters the relaxation floor is 157 academic plus three activity credits. Minor credits do not count. Seminar, mini project and project/internship remain mandatory. Also check award conditions in R11.1."),
+    ("2019", 78): (14, "R11.7 The assessment", "R11.8", "Regular assessment follows the examination provisions. MOOC credit requires certification by the provider."),
+    ("2024", 74): (56, "R 16.5 Assessment", "R 16.6", "The clause cites assessment rules for ordinary courses and requires the MOOC certificate within normal programme duration. Review its reference to the minor syllabus."),
+    ("2024", 77): (54, "R 15.13 Completion", "ii. If a student", "Earn the prescribed 15 credits within the normal four years or the minor is not awarded."),
+    ("2024", 84): (72, "ii. Industrial Training", "25. Ombudsperson", "Nonparticipants in the industrial visit must attend training. Attendance recognition is distinct from credit. No credit amount is established here."),
+    ("2019", 38): (11, "The break of study for the start", "Students who require a break", "The startup option allows up to two semesters after semester four, subject to first-year completion. Other grounds differ."),
+    ("2019", 39): (11, "Students who require a break", "Students who require break", "Personal grounds require authentic evidence supplied to the principal."),
+    ("2019", 16): (3, "Mandatory Courses [", "9 Mandatory Student", "The non-credit block lists environmental sciences, induction training, the Indian Constitution and traditional knowledge."),
+    ("2019", 17): (3, "Mandatory Student Activities", None, "The activity block carries two pass/fail credits."),
+    ("2024", 71): (55, "i. All B. Tech.", "R 16.2", "All B.Tech students may register for Honours with semester four. Award requirements are separate."),
+}
+for year, page, stop in [("2019", 8, "Equivalent percentage"), ("2024", 33, "Equivalent Percentage")]:
+    for topic in (67, 68):
+        PAGE_NOTES[year, topic] = (page, "Classification of B.", stop, "The table lists first class from CGPA 6.5 and first class with distinction from 8.0.")
+for topic in range(31, 35):
+    PAGE_NOTES["2024", topic] = (37, "Semester Total Credits", "R 7.31",
+        "Regular entry has no S3 threshold, 18 S1-S2 credits for S5 and 37 S1-S4 credits for S7. Lateral entry requires 15 S3-S4 credits for S7.")
+
+
 def annotate():
     source = (DATA / "sources/question-bank-200.json").read_text(encoding="utf8")
     if hashlib.sha256(source.encode()).hexdigest() != "aebbd0ffec75eacc62da422713083981ec068c1e43a6bcc8359d5a633bc01169":
@@ -59,7 +83,7 @@ def annotate():
             for doc, digest, page, body in pages[scheme]:
                 for match in pattern.finditer(body):
                     rest = body[match.end():]
-                    if not re.match(r"[A-Za-z0-9]", rest.lstrip()):
+                    if not re.match(r"[A-Za-z0-9]", rest.lstrip()) or re.match(r"to +[0-9]", rest.lstrip()):
                         continue
                     end = re.search(r"(?<!\w)R\s*\.?\s*\d+\s*\.\s*\d+", rest)
                     stop = match.end() + end.start() if end else len(body)
@@ -67,6 +91,18 @@ def annotate():
                     if len(quote) >= 36 and not quote.endswith(":"):
                         evidence.append(dict(doc=doc, sha256=digest, page=page, clause="R"+ref, quote=quote))
         note = notes[scheme].get(ref) if len(evidence) == 1 else None
+        # Physical page continuations and tables often lack numbered headers.
+        supplement = PAGE_NOTES.get((scheme, i // 2 + 1))
+        if supplement:
+            page_number, start, stop, note = supplement
+            doc, digest, page, body = next(v for v in pages[scheme] if v[2] == page_number)
+            begin = body.index(start)
+            finish = body.index(stop, begin) if stop else len(body)
+            evidence.append(dict(doc=doc, sha256=digest, page=page, clause=None, quote=body[begin:finish].strip()))
+        if scheme == "2024" and i // 2 + 1 in (70, 95):
+            doc, digest, page, body = next(v for v in pages[scheme] if v[2] == 38)
+            quote = body[body.index("related procedures"):body.index("R 7.34")].strip()
+            evidence.append(dict(doc=doc, sha256=digest, page=page, clause=None, quote=quote))
         yield dict(id=row["id"], scheme=scheme, question=row["question"],
                    status="draft-note" if note else "review-passage" if evidence else "unresolved",
                    snapshot_note=note, passages=evidence, gold_answer=None, reviewer=None)
