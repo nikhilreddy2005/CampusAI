@@ -1,0 +1,204 @@
+{
+  "sources": [
+    {
+      "id": "discovered-9b7e84071a18e1ac231f",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/15-2022-KTU%20revised%20guidelines%20for%20B.Tech(Honours)%202019%20scheme.pdf",
+      "title": "15-2022-KTU revised guidelines for B.Tech(Honours) 2019 scheme.pdf",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "order"
+    },
+    {
+      "id": "discovered-fd92297c5f7482a5fd07",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/1584-2023-KTU_R.6.21%20CGPA%20to%20Percentage%20Conversion.pdf",
+      "title": "1584-2023-KTU_R.6.21 CGPA to Percentage Conversion.pdf",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "order"
+    },
+    {
+      "id": "discovered-cddedf4629b060dcc45d",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/2033-2021-KTU.pdf",
+      "title": "2033-2021-KTU.pdf",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "order"
+    },
+    {
+      "id": "discovered-400f254add3eb34a3f11",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/2034-2021-KTU.pdf",
+      "title": "2034-2021-KTU.pdf",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "order"
+    },
+    {
+      "id": "discovered-b3b80eff61e985f03312",
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech%20Syllabus-2024.pdf",
+      "title": "S3,S4,S5,S6,S7,S8\u00c2\u00a0 Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-698c81d5ff7a104045c3",
+      "url": "https://www.marian.ac.in/public/images/uploads/B.%20Tech%20Syllabus-2019.pdf",
+      "title": "B.Tech Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-988850d8be43f8017b32",
+      "url": "https://www.marian.ac.in/public/images/uploads/s1%202019%20scheme.pdf",
+      "title": "S1 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-e1404ae8af2ceea6e214",
+      "url": "https://www.marian.ac.in/public/images/uploads/S2%202019%20scheme.pdf",
+      "title": "S2 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-d86e9446f7bfa93844d0",
+      "url": "https://www.marian.ac.in/public/images/uploads/S3%20COMPUTER%20SCIENCE%20AND%20ENGINEERING%202019.pdf",
+      "title": "S3 S4 B.TECH COMPUTER SCIENCE & ENGINEERING (KTU)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-3f19eafc406089869d38",
+      "url": "https://www.marian.ac.in/public/images/uploads/Computer%20Science%20and%20Engineering.pdf",
+      "title": "S5\u00c2\u00a0S6 B.Tech Computer Science & Engineering (KTU)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-ead098b6ce215d0eac3e",
+      "url": "https://www.marian.ac.in/public/images/uploads/COMPUTER%20SCIENCE%20AND%20ENGINEERING%20S7%20%26%20S8_compressed.pdf",
+      "title": "S7 S8 B.TECH Computer Science & Engineering (KTU)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-e3a96522c85b5bd8bdf7",
+      "url": "https://www.meaec.edu.in/uploads/First_Year_Syllabus_CS.pdf",
+      "title": "First Year Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-efc57a280db5c2b35f10",
+      "url": "https://www.meaec.edu.in/uploads/Computer Science and Engineering.pdf",
+      "title": "S3-S8 Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-e3851e6e3e5c9347a4f9",
+      "url": "https://www.meaec.edu.in/uploads/S2_c_programming_SYLLABUS-2019.pdf",
+      "title": "S2 Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-984df3cdfd01b615dec1",
+      "url": "https://www.meaec.edu.in/uploads/S3 S4 Syllabus-2019.pdf",
+      "title": "S3 \u00e2\u20ac\u201c S4 Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-f9d7518ecfd11ecca7c1",
+      "url": "https://www.meaec.edu.in/uploads/S5 S6 SYLLABUS-2019.pdf",
+      "title": "S5 \u00e2\u20ac\u201c S6 Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-2d6c8ddff3397cb7086b",
+      "url": "https://www.meaec.edu.in/uploads/Syllabus-S7 S8.pdf",
+      "title": "S7 \u00e2\u20ac\u201c S8 Syllabus",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "syllabus"
+    },
+    {
+      "id": "discovered-66018540a428ecaa7941",
+      "url": "https://www.meaec.edu.in/uploads/2026-27-odd-KTU-Academic_calendar.pdf",
+      "title": "2026-27 Odd Semester",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-5e9f8ba3a0d396486e09",
+      "url": "https://www.meaec.edu.in/uploads/2025-26-even-Academic_Calandar-KTU.pdf",
+      "title": "2025-26 Even Semester",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-e809999ddb8736998c21",
+      "url": "https://www.meaec.edu.in/uploads/B. Tech Academic Calender_Odd and Even Sem_ July 25Jan -June 26.pdf",
+      "title": "2025-26 Odd Semester",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-f104c3fd6c6a82a9ae17",
+      "url": "https://www.meaec.edu.in/uploads/KTU_B.TechAcademicCalendar_S1andS2_2024-25 (1).pdf",
+      "title": "2024-25  (B.Tech S1, S2)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-3504340d560ceab3392d",
+      "url": "https://www.meaec.edu.in/uploads/KTU CALENDER 2024-25 EVEN (S4,S6,S8).pdf",
+      "title": "2024-25 Even Semester (B.Tech S4, S6, S8)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-83a097cf163fee7c1982",
+      "url": "https://www.meaec.edu.in/uploads/KTU CALENDER 2024-25 ODD (S4,S6,S8).pdf",
+      "title": "2024-25 Odd Semester (B.Tech S4, S6, S8)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-d96725fedec57e65fc6a",
+      "url": "https://www.meaec.edu.in/uploads/1.B.TechAcademicCalender_S2_S4_S6_S8Jan24-Jun24.pdf",
+      "title": "2023-24 Even Semester (B.Tech S4, S7, S8)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    },
+    {
+      "id": "discovered-97f98150b1bfe4d8ae1c",
+      "url": "https://www.meaec.edu.in/uploads/KTU 2023-24 Odd Semester (S3,S5,S7) (1).pdf",
+      "title": "2023-24 Odd Semester  (B.Tech S3, S5, S7)",
+      "kind": "pdf",
+      "status": "unverified",
+      "category": "calendar"
+    }
+  ]
+}

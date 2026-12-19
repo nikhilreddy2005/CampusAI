@@ -36,13 +36,13 @@ def matches(case, answer):
             and any(supports(case, c) for c in answer.claims))
 
 
-def run(model, suite="natural"):
+def run(model, suite="natural", strategy="hybrid-rerank"):
     cases = json.loads((ROOT / f"data/research/{suite}-benchmark.json").read_text(encoding="utf-8"))
     db = ROOT / ".local/research.sqlite3"
     if not db.is_file():
         raise FileNotFoundError(db)
     retriever = Retriever(db)
-    retriever.strategy = "hybrid-rerank"
+    retriever.strategy = strategy
     service = Service(retriever=retriever, engine="hybrid")
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     path = db.parent / f"research-{suite}-{model.replace(':','-')}-{stamp}.jsonl"
@@ -72,12 +72,12 @@ def run(model, suite="natural"):
                 else:
                     negatives += ok
                 review = ok and any(not supports(case, c) for c in answer.claims)
-                record = dict(model=model, case=case, passed=ok, review_extra=review, calls=calls,
+                record = dict(strategy=strategy, model=model, case=case, passed=ok, review_extra=review, calls=calls,
                               response=answer.model_dump(mode="json"))
                 print(json.dumps(record, ensure_ascii=False), file=report, flush=True)
                 print(case["id"], "REVIEW" if review else "PASS" if ok else "MISS", answer.status,
                       f"{answer.latency_ms/1000:.2f}s (Ollama {sum(c['seconds'] for c in calls):.2f}s)", flush=True)
-                if not ok or review or suite == "challenge" or case["id"] == "natural-2024-lateral":
+                if suite != "holdout" and (not ok or review or suite == "challenge" or case["id"] == "natural-2024-lateral"):
                     for c in answer.claims:
                         print(f"Page {c.citation.page}: {c.text}")
                     if not answer.claims:
@@ -93,8 +93,9 @@ def run(model, suite="natural"):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--suite", choices=["natural", "challenge", "audit"], default="natural")
+    parser.add_argument("--suite", choices=["natural", "challenge", "audit", "holdout"], default="natural")
     parser.add_argument("--model", default="qwen2.5:3b", choices=["qwen2.5:3b", "qwen2.5:1.5b"])
+    parser.add_argument("--strategy", choices=["hybrid-rerank", "bm25"], default="hybrid-rerank")
     args = parser.parse_args()
     with patch.object(config, "LLM", args.model), patch.object(config, "MIN_DENSE", 0.45):
-        run(args.model, args.suite)
+        run(args.model, args.suite, args.strategy)
