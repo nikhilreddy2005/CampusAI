@@ -45,8 +45,26 @@ python -m scripts.review_bank
 
 The offline full-text database at .local/review-pages.sqlite3 contains 12 distinct PDF hashes and 326 nonempty physical pages in the December 19 run. Two are the existing regulation snapshots. Ten are additional review sources including overlapping curricula, calendars, orders and MOOC lists. File count does not establish distinct policies. None of the ten feed answers. The [scheme](https://ktu.edu.in/academics/scheme), [notifications](https://ktu.edu.in/academics/notification) and [rules](https://ktu.edu.in/academics/norms-and-rules) pages yielded no usable records in this session. That does not establish the absence of amendments.
 
-The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 60 have preliminary notes, 81 more have candidate passages and 59 are unresolved. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
+The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 148 have preliminary notes, two more have candidate passages and 50 are unresolved. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
 
-An independent reader should use only data/private/blind-review-200.json and the two original snapshots for historical evaluation. Use answerable with an answer and evidence entries containing chunk_id, document_id, version, page and exact quote, or unanswerable with a reason. Record reviewer and independent_review_attested only after review. The generator preserves an existing blind file. Validate the completed copy with CAMPUSAI_DB set to .local/research.sqlite3 and python -m scripts.validate_reviews followed by its path. No independent labels have been received.
+For an offline review, run `python -m scripts.review_form` after preparing the private snapshots and research catalog. Open `data/private/independent-review.html` locally. For the PDF links to work keep the research folder beside the HTML file. The page contains private source text, so keep the entire package out of version control. No suggested answers appear in it. Export recorded decisions before closing or refreshing the page. Resume in an empty form from a previous export. Check each original page in context. The form cannot confirm that someone actually read the evidence.
+
+For manual JSON entry an independent reader should use only data/private/blind-review-200.json and the two original snapshots for historical evaluation. Use answerable with an answer and evidence entries containing chunk_id, document_id, version, page and exact quote, or unanswerable with a reason. Record reviewer and independent_review_attested only after review. The generator preserves an existing blind file. Validate the completed copy with CAMPUSAI_DB set to .local/research.sqlite3 and python -m scripts.validate_reviews followed by its path. No independent labels have been received.
 
 The attribute checks reject several unsupported colour, delivery, format and monetary claims. Filtering saved responses yielded 19/19 natural, 12/12 challenge and 12/12 audit. This uses known examples and cannot measure new generations, retries or generalization. Collect new questions before further tuning.
+
+## Additional source inventory
+
+The [second screening run](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50523584123) sampled 24 of 25 PDF candidates successfully. Two were byte duplicates within the batch. The 22 additional hashes bring the inventory to 34 including the 12 local review documents. Different hashes can still be different editions of the same text. This screening does not establish the contents of every page. Use `python -m scripts.inspect_batch` to acquire the additional files locally, followed by `python -m scripts.review_corpus --include-batch`. The latter requires every pinned sample and can be slow for large syllabi. The app still uses only two research snapshots.
+
+## New questions
+
+Use `python -m scripts.benchmark_research_rag --suite holdout` and `python -m scripts.benchmark_research_rag --suite blind`. Add `--strategy bm25` for lexical retrieval with the same Qwen selector. Both suites use provisional labels and the same historical documents. No external reviewers participated.
+
+| Local BM25 and Qwen 3B | Supported | Correct abstentions | Total |
+| --- | --- | --- | --- |
+| First 14 before focus changes | 8/8 | 2/6 | 10/14 |
+| Same 14 after changes | 8/8 | 6/6 | 14/14 |
+| Eight new questions after changes | 4/4 | 3/4 | 7/8 |
+
+The 14-question set is now a regression suite. One response included a second, irrelevant citation on both runs. The eight-question set exposed a fee excerpt offered as evidence for UPI acceptance. No acceptance method was established. Do not infer overall accuracy from these samples. The benchmark counts a correct passage even if extra quotations require review. GitHub workflow success indicates execution and does not imply that every question passed.
