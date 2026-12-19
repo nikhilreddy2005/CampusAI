@@ -44,7 +44,7 @@ jobs:
             sleep 2
           done
           curl --fail http://127.0.0.1:11434/api/tags
-          docker exec campusai-ollama ollama pull qwen2.5:1.5b
+          docker exec campusai-ollama ollama pull qwen2.5:3b
       - name: End-to-end generated answers (report metrics, not quality gate)
         run: python -m campusai.cli evaluate data/demo/benchmark.json --mode demo --generate
       - name: Stop Ollama

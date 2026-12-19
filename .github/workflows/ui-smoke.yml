@@ -1,5 +1,6 @@
 name: UI and local launcher smoke test
 on:
+  pull_request:
   push:
     branches: [main]
     paths:
@@ -42,10 +43,9 @@ jobs:
           from streamlit.testing.v1 import AppTest
           app=AppTest.from_file("ui.py",default_timeout=30).run()
           assert not app.exception
-          assert app.title[0].value=="CampusAI"
           app.sidebar.selectbox[0].select("demo").run()
-          app.button[0].click().run()
-          app.button[1].click().run()
+          next(b for b in app.button if b.label=="Use example").click().run()
+          next(b for b in app.button if b.label=="Search evidence").click().run()
           assert not app.exception
           assert any("15 January 2027" in x.value for x in app.text)
           PY

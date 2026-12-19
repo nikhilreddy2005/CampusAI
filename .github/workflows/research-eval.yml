@@ -50,7 +50,7 @@ jobs:
             sleep 2
           done
           curl --fail http://127.0.0.1:11434/api/tags
-          docker exec campusai-ollama ollama pull qwen2.5:1.5b
+          docker exec campusai-ollama ollama pull qwen2.5:3b
       - name: Actual hybrid LLM evaluation
         run: python -m campusai.cli evaluate data/research/benchmark.json --mode research --generate
       - name: Natural-question extractive stress test

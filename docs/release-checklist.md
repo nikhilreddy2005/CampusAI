@@ -13,7 +13,7 @@ Scope: local academic document research prototype for KTU B.Tech 2019/2024, with
 | Clean Windows setup | [50118408574](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50118408574), 40 tests during setup and local check | Passed on hosted Windows |
 | Core/UI security tests and audit | [50120503859](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50120503859), core/UI job | Passed |
 | Full hybrid Python dependency audit | [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123), setuptools 84.2.1; strict audit | Passed for installed Python distributions |
-| Physical target laptop | No direct device access | Not run |
+| Windows laptop | Python 3.11.9, local Ollama, hybrid research and Streamlit exercised | See [research preview](research-preview.md) for limitations |
 | Verified current regulation and amendment coverage | Official register unavailable | Not complete |
 | Independent natural-language gold annotations | 200 draft evidence queues, 0 independent approvals | Not complete |
 

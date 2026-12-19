@@ -20,7 +20,7 @@ git clone https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-ollama pull qwen2.5:1.5b
+ollama pull qwen2.5:3b
 .\.venv\Scripts\python.exe -m campusai.cli ingest data/starter-manifest.json
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m uvicorn campusai.api:app --host 127.0.0.1 --port 8000
@@ -62,3 +62,5 @@ CampusAI is an academic document research prototype, not an authoritative eligib
 
 ## Release readiness
 See [measured results](docs/results.md), [release checklist](docs/release-checklist.md), and [security policy](SECURITY.md). Current scope is a local research prototype. The official amendment register, larger verified corpus and independently reviewed 200-question benchmark are outstanding; do not use the prototype as an official academic eligibility checker.
+
+See [research preview](docs/research-preview.md) for the optional curriculum view, benchmark commands and amendment limitations.

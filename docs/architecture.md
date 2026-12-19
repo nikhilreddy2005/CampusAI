@@ -9,7 +9,7 @@ Configuration environment variables:
 - CAMPUSAI_EMBED_MODEL: BAAI/bge-small-en-v1.5
 - CAMPUSAI_RERANK_MODEL: cross-encoder/ms-marco-MiniLM-L-6-v2 (empty disables reranker)
 - CAMPUSAI_OLLAMA_URL: http://127.0.0.1:11434
-- CAMPUSAI_LLM: qwen2.5:1.5b
+- CAMPUSAI_LLM: qwen2.5:3b
 - CAMPUSAI_MIN_DENSE: 0.45 (untuned baseline)
 - CAMPUSAI_API: http://127.0.0.1:8000
 
