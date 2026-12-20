@@ -8,6 +8,7 @@ _REQUIREMENTS = [
     (r"\bresolution\b.*\b(?:camera|video|image|surveillance)\b|\b(?:camera|video|image)\s+resolution\b",
      r"\b(?:\d+\s*(?:pixels?|mp|megapixels?|[xp]\d*)|hd|uhd|full hd|4k)\b"),
     (r"\bgrace\s+marks?\b", r"\bgrace\s+marks?\b"),
+    (r"\bchallenge\s+(?:courses?|exam(?:ination)?s?)\b", r"\bchallenge\b"),
     (r"\bactivity\s+points?\b", r"\bactivity\s+points?\b"),
     (r"\bcolou?rs?\b", r"\b(?:black|blue|red|green|white|purple|yellow|orange|grey|gray|any colou?r|no colou?r restriction)\b"),
     (r"\b(?:courier|postal service|shipping method|delivery service)\b",

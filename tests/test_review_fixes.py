@@ -17,6 +17,9 @@ def test_cross_references_are_not_rules():
 
 
 def test_unrelated_clause_and_topic():
+    question = "Can grace marks apply to a challenge examination?"
+    assert not attribute_supported(question, "Grace marks apply to theory papers.")
+    assert attribute_supported(question, "Challenge courses are excluded from grace marks.")
     assert not attribute_supported("What does R10.1 say about activity points?",
                                    "R10.1 Migration to the University is permitted.")
     assert not attribute_supported("Can I receive grace marks for a challenge course?",
