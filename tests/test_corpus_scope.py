@@ -16,3 +16,30 @@ def test_curated_scope():
     rows=json.loads((ROOT/"data/sources/curated-expansion.json").read_text(encoding="utf-8"))["sources"]
     assert len(rows)==len({r["id"] for r in rows})==18
     assert all(r["status"]=="unverified" and not m.restricted(r) for r in rows)
+
+def test_review_inventory_is_distinct_and_unverified():
+    from scripts.academic_inventory import inventory
+    rows = inventory()
+    assert len(rows) == len({r["sha256"] for r in rows})
+    assert all(r["status"] == "unverified" and r["urls"] for r in rows)
+    assert sum(r["check"] == "review corpus" for r in rows) == 12
+
+
+def test_changed_pdf_is_rejected_before_parsing():
+    import httpx
+    from scripts.sample_inventory import examine
+    transport = httpx.MockTransport(lambda request: httpx.Response(200, content=b"%PDF-changed"))
+    with httpx.Client(transport=transport) as client:
+        assert examine(client, "https://example.org/file.pdf", "0"*64) == {"result": "changed"}
+
+
+def test_prospective_cases_are_separate():
+    rows = json.loads((ROOT/"data/research/prospective-benchmark.json").read_text())
+    known = {r["request"]["question"].strip().casefold()
+             for path in (ROOT/"data/research").glob("*benchmark.json")
+             if path.name != "prospective-benchmark.json"
+             for r in json.loads(path.read_text(encoding="utf8"))}
+    questions = {r["request"]["question"].strip().casefold() for r in rows}
+    assert len(questions) == len(rows) == 12
+    assert not questions.intersection(known)
+    assert sum(bool(r["expected_documents"]) for r in rows) == 6

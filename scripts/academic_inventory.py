@@ -1,6 +1,5 @@
 """Build a deduplicated manifest of candidate PDFs. This never changes the app catalog."""
 import json
-from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
@@ -34,6 +33,13 @@ def inventory():
     for name in ("academic-screening", "additional-screening"):
         for item in json.loads((DATA / f"research/{name}.json").read_text(encoding="utf8"))["records"]:
             add(item, "PDF header only")
+    for sample in json.loads((DATA / "research/text-samples.json").read_text()):
+        row = rows.get(sample["sha256"])
+        if row and row["check"] == "PDF header only":
+            row["sample_result"] = sample["result"]
+            if sample["result"] == "sampled" and sample.get("pages", 0) > 0:
+                row["check"] = "sampled text"
+                row["pages"] = sample["pages"]
     return list(rows.values())
 
 

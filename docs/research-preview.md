@@ -43,9 +43,9 @@ python -m scripts.review_corpus
 python -m scripts.review_bank
 ```
 
-The offline full-text database at .local/review-pages.sqlite3 contains 12 distinct PDF hashes and 326 nonempty physical pages in the December 19 run. Two are the existing regulation snapshots. Ten are additional review sources including overlapping curricula, calendars, orders and MOOC lists. File count does not establish distinct policies. None of the ten feed answers. The [scheme](https://ktu.edu.in/academics/scheme), [notifications](https://ktu.edu.in/academics/notification) and [rules](https://ktu.edu.in/academics/norms-and-rules) pages yielded no usable records in this session. That does not establish the absence of amendments.
+The offline full-text database at .local/review-pages.sqlite3 contains 12 distinct PDF hashes and 326 nonempty physical pages in the December 19 run. Two are the existing regulation snapshots. Ten are additional review sources including overlapping curricula, calendars, orders and MOOC lists. File count does not establish distinct policies. None of the ten feed answers. On 20 December 2026 the university [scheme page](https://ktu.edu.in/academics/scheme) listed both full-time schemes. The Amendments view for each showed “No Data Available”. This is inconclusive. The [notification page](https://ktu.edu.in/academics/notification) showed 14 notices including MOOC attachments 94-2024-KTU and 96-2024-KTU. The [rules page](https://ktu.edu.in/academics/norms-and-rules) showed no records. The regulation download could not be completed. Neither snapshot has been reconciled against a complete university order history.
 
-The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 149 have preliminary notes, two more have candidate passages and 49 are unresolved. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
+The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 154 have preliminary notes, one more has a candidate passage and 45 are unresolved. The 46 without notes have follow-up instructions. All 174 draft passage segments matched the catalog by document, digest, page, chunk and verbatim text. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
 
 For an offline review, run `python -m scripts.review_form` after preparing the private snapshots and research catalog. Open `data/private/independent-review.html` locally. For the PDF links to work keep the research folder beside the HTML file. The page contains private source text, so keep the entire package out of version control. No suggested answers appear in it. Export recorded decisions before closing or refreshing the page. Resume in an empty form from a previous export. Check each original page in context. The form cannot confirm that someone actually read the evidence.
 
@@ -76,3 +76,18 @@ Every returned claim must match its quotation and the expected document. Where s
 During review, local BM25 with Qwen 3B scored 12/14 on holdout, 8/8 on blind and 3/8 on the first run of the provisional eight-question check suite. These measurements precede further attribute checks. Run `python -m scripts.benchmark_research_rag --suite check --strategy bm25` for comparison. All three suites have now informed development. Measure generalization on new questions with independent labels.
 
 The hybrid launcher persists local vectors by corpus, API port and content fingerprint. Standalone benchmarks default to in-memory vectors. Refresh an older research catalog with `python -m scripts.setup_local --engine hybrid --corpus research --refresh-catalog` to apply new chunk boundaries.
+
+## First prospective run
+
+The [first prospective run](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50594454487) used the unchanged hybrid engine with Qwen 3B. The twelve questions and provisional labels were fixed before inference. They have different wording from the previous benchmarks and use the same two sources. This is a small internal evaluation without independent human labels.
+
+| Measure | Result |
+| --- | --- |
+| Strict evidence matches | 5 of 6 |
+| Correct abstentions | 3 of 6 |
+| Overall | 8 of 12 |
+| Median positive latency after first query | 6.75 seconds |
+
+The auditing question returned a matching passage but failed the whole-response check. Unsupported questions about a named insurance provider, SMS tracking and exam hall opening time received answers. Preserve the first result when making future changes. These failures show why a green regression run cannot establish general accuracy.
+
+Run `python -m scripts.benchmark_research_rag --suite prospective` to reproduce the evaluation. Its first run reported failures as a warning in GitHub. The standalone command exits with a failure status on any miss.
