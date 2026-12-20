@@ -26,6 +26,26 @@ def matches(case, answer):
     expected = case["expected_documents"]
     if not expected:
         return answer.status == "abstained" and not answer.claims
-    return (answer.status == "answered" and bool(answer.claims)
-            and all(c.citation.document_id in expected and c.text == c.citation.quote
-                    and supports(case, c) for c in answer.claims))
+    if answer.status != "answered" or not answer.claims:
+        return False
+    label = case.get("annotation") or {}
+    primary = False
+    for claim in answer.claims:
+        cite = claim.citation
+        if cite.document_id not in expected or claim.text != cite.quote:
+            return False
+        if label.get("version") and cite.version != label["version"]:
+            return False
+        if supports(case, claim):
+            primary = True
+            continue
+        # Secondary evidence can never replace the primary answer. A page
+        # continuation may omit its heading, so require the complete sentence.
+        if not any(cite.page == item["physical_page"] and item["sentence"]
+                   and item["sentence"] in cite.quote
+                   and (not requested_clauses(cite.quote) or any(
+                       item["sentence"] in span for span in clause_excerpts(
+                           cite.quote, requested_clauses(item["clause"]))))
+                   for item in label.get("corroboration", [])):
+            return False
+    return primary

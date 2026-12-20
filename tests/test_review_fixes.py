@@ -50,6 +50,13 @@ def test_strict_all_claims_and_boundaries():
     assert not check(claim(valid.text, page=2))
     assert not check(claim("R1.2 The minimum is 15."), claim("R1.2 Academic credits are mandatory."))
     assert not contains_terms("There are 115 credits.", ["15"])
+    other = claim("R2.1 The minimum is also 15 credits.", page=4)
+    case["annotation"]["corroboration"] = [
+        dict(physical_page=4, clause="R2.1", sentence="The minimum is also 15 credits.")]
+    assert matches(case, Obj(status="answered", claims=[valid, other]))
+    assert not check(other)
+    assert not check(valid, claim(other.text, page=5))
+    assert not check(valid, claim("R2.2 The minimum is also 15 credits.", page=4))
 
 
 def test_vector_identity_includes_content_model_and_ids():

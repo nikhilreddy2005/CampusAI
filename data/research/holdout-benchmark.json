@@ -73,7 +73,19 @@
     "annotation": {
       "clause": "R8.10",
       "physical_page_candidate": 39,
-      "status": "Provisional, authored before first run. No independent review."
+      "status": "Provisional. Primary unchanged. Corroboration added after review of the snapshot. No independent review.",
+      "corroboration": [
+        {
+          "physical_page": 60,
+          "clause": "R18.5",
+          "sentence": "Grace Marks shall not be awarded for supplementary examinations, Honours, Minor courses, Challenge Courses or MOOC Courses."
+        },
+        {
+          "physical_page": 61,
+          "clause": "R19.2",
+          "sentence": "Grace marks shall not be awarded for MOOCs and Challenge courses."
+        }
+      ]
     }
   },
   {
