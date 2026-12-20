@@ -57,7 +57,7 @@ def run(model, suite="natural", strategy="hybrid-rerank"):
                 print(json.dumps(record, ensure_ascii=False), file=report, flush=True)
                 print(case["id"], "REVIEW" if review else "PASS" if ok else "MISS", answer.status,
                       f"{answer.latency_ms/1000:.2f}s (Ollama {sum(c['seconds'] for c in calls):.2f}s)", flush=True)
-                if suite not in {"holdout", "blind", "check"} and (not ok or review or suite == "challenge" or case["id"] == "natural-2024-lateral"):
+                if suite not in {"holdout", "blind", "check", "prospective"} and (not ok or review or suite == "challenge" or case["id"] == "natural-2024-lateral"):
                     for c in answer.claims:
                         print(f"Page {c.citation.page}: {c.text}")
                     if not answer.claims:
@@ -75,7 +75,7 @@ def run(model, suite="natural", strategy="hybrid-rerank"):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--suite", choices=["natural", "challenge", "audit", "holdout", "blind", "check"], default="natural")
+    parser.add_argument("--suite", choices=["natural", "challenge", "audit", "holdout", "blind", "check", "prospective"], default="natural")
     parser.add_argument("--model", default="qwen2.5:3b", choices=["qwen2.5:3b", "qwen2.5:1.5b"])
     parser.add_argument("--strategy", choices=["hybrid-rerank", "bm25"], default="hybrid-rerank")
     args = parser.parse_args()
