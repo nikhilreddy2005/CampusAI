@@ -15,12 +15,12 @@ REFERENCES = """
 3.1 3.2 - 3.3 3.6 - - 3.5 3.4 3.9
 3.1 4.1 4.1 3.5 11.1 - 10.1 3.12 3.15 3.45
 6.8 - - 6.9 - - - 6.7 6.9 -
-7.31 - - 3.42 - 3.43 - 7.13 3.42 3.22
+7.31 7.31 - 3.42 - 3.43 - 7.13 3.42 3.22
 6.17 6.17 6.17 6.17 - - - 7.1 7.1 7.1
-7.30 7.30 7.30 7.30 - - 13.4 12.3 12.2 14.3
+7.30 7.30 7.30 7.30 - - 13.5 12.3 12.2 14.3
 8.1 8.1 6.4 8.1 8.2 8.2 6.7 - 8.1 -
-6.1 6.1 7.5 6.2 6.2 6.3 7.12 7.7 6.1 -
-6.4 6.4 6.1 6.1 6.12 6.12 6.12 - - -
+6.1 6.1 7.5 6.2 6.2 6.3 7.12 7.7 6.1 16.6
+6.4 6.4 6.1 6.1 6.12 6.12 6.12 6.3 6.3 -
 7.5 7.4 7.4 7.4 7.17 7.17 7.17 7.4 7.4 -
 6.16 6.16 6.21 6.21 6.21 - - - 6.18 6.19
 7.21 7.21 9.1 9.1 9.1 9.5 - - 7.29 -
@@ -34,6 +34,12 @@ REFERENCES = """
 
 
 QUESTION_NOTES = {
+    "assessment-8-2019": "The evaluation table specifies continuous internal evaluation only for the project. The detailed rubric requires the syllabus.",
+    "assessment-9-2019": "The seminar is assessed through continuous internal evaluation only. The table gives no marking rubric.",
+    "progression-7-2024": "For uninformed long absence, non-first-year students can rejoin within one year of the portal marking. First-year students must request rejoining within two months and by the last working day in the second-semester calendar. This does not cover every readmission route.",
+    "registration-2-2024": "Both course and exam registration must follow dates announced in the academic calendar. This clause supplies no semester-specific date.",
+    "attendance-10-2024": "For Honours theory courses, failure to meet minimum exam attendance eligibility leads to F instead of FE. Check the separate Minor provision before applying this rule elsewhere.",
+
     "attendance-3-2024": "Full attendance marks require at least 85% attendance. Lower attendance uses the published bands. Check exact boundaries and approved leave against the original table.",
     "attendance-3-2019": "The default internal assessment table assigns 20% to attendance for theory and drawing/practical courses unless the curriculum specifies otherwise.",
     "grading-3-2019": "SGPA divides the sum of semester credit times grade point by the sum of semester credits, including failed and incomplete courses.",

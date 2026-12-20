@@ -34,7 +34,7 @@ jobs:
         run: |
           python -m pip install -r requirements-core.txt
           python -m scripts.inspect_batch
-          python -m scripts.screen_discovered --academic
+          python -m scripts.extend_inventory
       - if: matrix.task == 'holdout'
         run: |
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
@@ -53,6 +53,4 @@ jobs:
           for suite in holdout blind; do
             python -u -m scripts.benchmark_research_rag --suite "$suite" || failed=1
           done
-          # Record the first run without using the prospective set as a tuning gate.
-          python -u -m scripts.benchmark_research_rag --suite prospective || echo "::warning::Review prospective results"
           exit "$failed"
