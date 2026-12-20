@@ -1,0 +1,825 @@
+{
+  "status": "Unverified PDF headers only",
+  "records": [
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Cal_2_Even_2021.pdf",
+      "title": "Academic Calendar Even Semester 2021",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-015cda1ca252e788a548",
+      "status": "unverified",
+      "sha256": "8016bfe1178a1fb59ee536196bf59d316520643ee360c3d9f563911ee87d7cbc",
+      "bytes": 3322329,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/engg_graphics.pdf",
+      "title": "Engineering Graphics",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-07a928a1ed5ade849683",
+      "status": "unverified",
+      "sha256": "3bfa099469ad166216da0346c22a39bfe05ca956d01e8534aaad3724d103a787",
+      "bytes": 871002,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/LINEAR ALGEBRA AND CALCULUS.pdf",
+      "title": "Linear Algebra and Calculus",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-07f0b5ddb935e2d3874b",
+      "status": "unverified",
+      "sha256": "e93f88c5e0bf43983287e1c2b026c4fc6f169b1c0eac94ac2595965ebb79d20d",
+      "bytes": 1003860,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET206-Digital Electronics.pdf",
+      "title": "Digital Electronics",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-08f65c8e12f1a8dfe41c",
+      "status": "unverified",
+      "sha256": "33ae4aa0cbee82aa6f1a53b7d47a6332b62ed0269c5290a0bde62dbe26e8a4e7",
+      "bytes": 703192,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2021/08/B.Tech-ME-2015-curriculum.pdf",
+      "title": "Click  h ere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-0ac1752706ed54f9e652",
+      "status": "unverified",
+      "sha256": "2005dd9e9c6f8196f76a4b60ff17cc3e56f4f28583297a739ffa426777c92e16",
+      "bytes": 239785,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET204-Electromagnetic Theory.pdf",
+      "title": "Electromagnetic Theory",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-0ae8a7c11b22df2adf93",
+      "status": "unverified",
+      "sha256": "f34e5d9e9d745f19df3cb625d86b208d3d4166f1e89a2a6383d550dea4efe996",
+      "bytes": 1095533,
+      "run": 50597000281
+    },
+    {
+      "url": "https://fisat.ac.in/wp-content/uploads/2022/07/B.-Tech.-2024-Scheme-Syllabus-S3-to-S8.pdf",
+      "title": "B. Tech. 2024 Scheme \u2013 Syllabus (S3 to S8)",
+      "discovered_on": "https://fisat.ac.in/dept_page/syllabus-9/",
+      "id": "discovered-0c550f46fa7bd933e5fd",
+      "status": "unverified",
+      "sha256": "7198e3c412497407c7fb7bc1504a4f98c7e243f48c6054f54b2a9948bf3f2691",
+      "bytes": 7278739,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2026/07/2020-Academic-calender-EVEN.pdf",
+      "title": "Academic Calendar Even Semester 2020",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-0f147a21c6ad5c824656",
+      "status": "unverified",
+      "sha256": "6cc2cdc45a8075f4fa5370a1ea2e71f888926abeb5a5532be4c9d3ce3c3fa52c",
+      "bytes": 304875,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2024/09/B-Tech-Minors-2023-and-S3-syllabus-2.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-10e4e26e2136b6aa0e7a",
+      "status": "unverified",
+      "sha256": "4822385cafe16ed59a7fec0dcddd48b136018473e24a0b095912f7d79fefc5f3",
+      "bytes": 2866879,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ACADEMIC-CALENDAR-2019-1.pdf",
+      "title": "Academic Calendar Odd Semester 2019",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-111f0a1ea1ed327e0fc8",
+      "status": "unverified",
+      "sha256": "7f6b64bedc67f32f59a60c8c8a40a8a4fae4ed098e67878a43b223e823f3477a",
+      "bytes": 6801570,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/MAT201-Partial Differential Equations.pdf",
+      "title": "Partial Differential Equation and Complex Analysis",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-149ebb3f323a7610156a",
+      "status": "unverified",
+      "sha256": "6337bc4dd1c85079c8ed319621776df6102dea6a5fb02439289d58721605cec6",
+      "bytes": 1124305,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/engineering_chemistry_Lab.pdf",
+      "title": "Engineering Chemistry Lab",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-1ba7c6215137025d7e80",
+      "status": "unverified",
+      "sha256": "58a34b6b9d43e99c9a470c16a906a8a18c2533b9801d62bf6067b409f1318a75",
+      "bytes": 535829,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_ENGINEERINGGRAPHICSANDCOMPUTERAIDEDDRAWING.pdf",
+      "title": "Engineering Graphics and Computer Aided Drawing",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-1c466ffea82b0cd492b2",
+      "status": "unverified",
+      "sha256": "02a3ba40e03c7dae037aff5b7089397f1523df417eb70ef9bcec67bda74ebe6c",
+      "bytes": 411011,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/MCN201-Sustainable Enginering.pdf",
+      "title": "Sustainable Engineering",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-215dd808a1707e830f88",
+      "status": "unverified",
+      "sha256": "ddc0ce49762ee658d83b6d49071b3bb92e751b3d62c50e220dada33b22e4ef55",
+      "bytes": 789545,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEO_2024/curriculum2024.pdf",
+      "title": "Curriculum and Syllabus (2024 Scheme)",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-24b67b8a700e4b4d5da7",
+      "status": "unverified",
+      "sha256": "eda640a40069fb140fb63f51b1fc7c4213618cce8bf47f19eb2179df70f7824e",
+      "bytes": 5789205,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/MCN202-Contitution of India.pdf",
+      "title": "Constitution of India",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-25364aa4cb7ffcd773a8",
+      "status": "unverified",
+      "sha256": "f81fdb69916483ad14f5573957e26946864054480ef53cd3daf302934edf7809",
+      "bytes": 707212,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/cal_odd_2023.pdf",
+      "title": "Academic Calendar Odd Semester 2023",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-256afbae221eb86071b4",
+      "status": "unverified",
+      "sha256": "efad148d01864a521d7b81a19ab0fdb504019ad3f1d936596becb8369dd383f4",
+      "bytes": 118336,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender7.pdf",
+      "title": "KTU Academic Calendar 2022-2023",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-2bc008d2e2dcbc50374a",
+      "status": "unverified",
+      "sha256": "6c9b06bfa6d4bbb15051fcd0d01fc3e39e623568da8d5a82067b73c2fde34687",
+      "bytes": 312345,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/engineering_physics_lab.pdf",
+      "title": "Engineering Physics Lab",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-2f64c0a5845e42cc6cf9",
+      "status": "unverified",
+      "sha256": "c1d7e6360b76531e25fc5abb43646739406848637c6ea35dbae9491eec1ae3de",
+      "bytes": 601826,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/life_skills.pdf",
+      "title": "Life Skills",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-31fc4bca038b9869ea84",
+      "status": "unverified",
+      "sha256": "397f83b174d91f83d852b34059dbb1f0aa225752bb63b851bbace6daafa391f9",
+      "bytes": 780070,
+      "run": 50597000281
+    },
+    {
+      "url": "https://fisat.ac.in/wp-content/uploads/2022/07/B.-Tech.-2024-Scheme-Curriculum.pdf",
+      "title": "B. Tech. 2024 Scheme \u2013 Curriculum",
+      "discovered_on": "https://fisat.ac.in/dept_page/syllabus-9/",
+      "id": "discovered-3baad26b2c7ecf2393a0",
+      "status": "unverified",
+      "sha256": "4c1358db74462914c1e4c3e090459cbe938cb4fc9abd3326756907a967858516",
+      "bytes": 5941524,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EEL204-Digital Electronics Lab.pdf",
+      "title": "Digital Electronics Lab",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-418e32ea831e781e551f",
+      "status": "unverified",
+      "sha256": "0067b92b503af04a5075c8c97bb064f4cbd52a7021057361722ec149983d38c3",
+      "bytes": 671375,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/engineering_physics_A.pdf",
+      "title": "Engineering Physics A",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-41efb8a9e129ecc19d5c",
+      "status": "unverified",
+      "sha256": "a2bba64d131e9c1ca0b87aaaa9661b76eb8179b3022f7eec0d213604cb439050",
+      "bytes": 764881,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2025/06/S5-S6-MINORS-SYLLABUS-2023-Scheme.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-44270b9618745842c03d",
+      "status": "unverified",
+      "sha256": "7f1ff608dc4df62682817c07ddb9bd4461e523d20b9d96dec02d6242091301ee",
+      "bytes": 5460310,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Acad-Cal-Even-2022-4-1.pdf",
+      "title": "Academic Calendar Even Semester 2022",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-46e3d77b4ee458ae482c",
+      "status": "unverified",
+      "sha256": "81e61b6a91f8cba128e1c81a719e42abe42eeea8fc022473103cd6c99792c25e",
+      "bytes": 55326,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2026/07/Acad-Calendar-_-UG_-Even-Sem-2026-1.pdf",
+      "title": "Academic Calender Even Semester 2026\nB.Tech & BHMCT S2/S4/S6/S8",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-4a4920a6a401c4df6bb6",
+      "status": "unverified",
+      "sha256": "5759b5e4e3bc1bdb65b80e643166ec9dec475ab78a9c4a26feda1d469a4f63f1",
+      "bytes": 64529,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/MAT 204-Probability Randum Process.pdf",
+      "title": "Probability Random Process and Numerical Methods",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-4c7a895519729feb79ed",
+      "status": "unverified",
+      "sha256": "de70373b270cbe148734f7faa7eabab552459e96a20d0e2330337e8b7568ea10",
+      "bytes": 882125,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_INTRODUCTIONTOELECTRICALANDELECTRONICSENG.pdf",
+      "title": "Introduction to Electrical & Electronics Engineering (Part 2: Electronics Engineering)",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-4d87f6778f9b92d1d4d2",
+      "status": "unverified",
+      "sha256": "5264841c56501813ea663cc3b7f97ade21363d5229037f298fba8270241a3f04",
+      "bytes": 499683,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/differential_equation.pdf",
+      "title": "Vector Calculus, Differential Equations and Transforms",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-4fc41ea90fb6dbceb989",
+      "status": "unverified",
+      "sha256": "1315e3ebf42f724f4a42257530ec2ca2693ab2777b55bcf176c35ba57f214b58",
+      "bytes": 938351,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_PHYSICSFORELECTRICALSCIENCE.pdf",
+      "title": "Physics for Electrical Science",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-50d84a41856876b42e75",
+      "status": "unverified",
+      "sha256": "df922d08e95bd068600d18748e6a1fbb364255a9254c3f32656f86a06d081a70",
+      "bytes": 773549,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET201-Circuits and Networks.pdf",
+      "title": "Circuits and Networks",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-571d38c973c5131d2f3a",
+      "status": "unverified",
+      "sha256": "a7666d1b08485d9af940275a53b4b999b7355d5263891a57a5cb324259e6d896",
+      "bytes": 1339737,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender1.pdf",
+      "title": "KTU Academic Calendar 2016-2017",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-58a145b2b7d799d29c97",
+      "status": "unverified",
+      "sha256": "b0cff02e968f8a3df1efc427a3ef73551e35cc90b306d8a4438782f54464f5b4",
+      "bytes": 191389,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2025/09/2023-ME-Curriculum-Final.pdf",
+      "title": "Click h ere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-5a5491ff8f20957e3422",
+      "status": "unverified",
+      "sha256": "a826e3c70fd5120aa8ff02040bb479bdd38f66e812add3a2174e5e414f1a6187",
+      "bytes": 2452948,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_BASICELECTRICALANDELECTRONICS WORKSHOP.pdf",
+      "title": "Basic Electrical and Electronics Engineering Workshop",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-6048f0ed57dd0724eab9",
+      "status": "unverified",
+      "sha256": "9d59f4707e8a14d42196b763515744c109486352f5f3408b9163db7dbcad817e",
+      "bytes": 504227,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender6.pdf",
+      "title": "KTU Academic Calendar 2021-2022",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-67850eaa066ff1a04543",
+      "status": "unverified",
+      "sha256": "4404b20f2795926fe7885329562cb8b557607609cd31e4eb5bccbff4dea71302",
+      "bytes": 1914502,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/engineering_chemistry.pdf",
+      "title": "Engineering Chemistry",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-68f4230c7b3152c3cebd",
+      "status": "unverified",
+      "sha256": "684c22d4f9be8c81c1bd12a765afd750c79861e00a821e22a9d55d0996957ffc",
+      "bytes": 965590,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/basics_of_electrical_and_electronics.pdf",
+      "title": "Basics of Electrical and Electronics Engineering",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-6966c4c32b68c87d6883",
+      "status": "unverified",
+      "sha256": "a669564a05590131ae3ff172a65bb7d371bdf4d6ddb4a4350f86e9d4480c7dad",
+      "bytes": 1000121,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender2.pdf",
+      "title": "KTU Academic Calendar 2017-2018",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-6becb8d7c24cff4ec1b5",
+      "status": "unverified",
+      "sha256": "770b734ea084f3cab717c5bd3b83d5828a1f0da641426786f06bd80236800f23",
+      "bytes": 144117,
+      "run": 50597000281
+    },
+    {
+      "url": "https://fisat.ac.in/wp-content/uploads/2022/07/B.-Tech.-2019-Scheme-Curriculum.pdf",
+      "title": "B. Tech. 2019 Scheme \u2013 Curriculum",
+      "discovered_on": "https://fisat.ac.in/dept_page/syllabus-9/",
+      "id": "discovered-6d16b1f114edca994129",
+      "status": "unverified",
+      "sha256": "c9de1c2f52a2ec352f247b1b4b6da4cc583483193db9b38bc00716464f26aa8b",
+      "bytes": 1801968,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET305_SIGNALS_AND_SYSTEMS.pdf",
+      "title": "Signals and Systems",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-717537065d49e6861795",
+      "status": "unverified",
+      "sha256": "663ae0111c2fa3de245bdc136888c99aefe3f1ec4075ead5f001b51ce8c399aa",
+      "bytes": 6444684,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/c_programming.pdf",
+      "title": "Programming in C",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-752d732d4d402fb7ff9b",
+      "status": "unverified",
+      "sha256": "50dbfb95111402f5eef2aaa92e9c3e1f0b31693e526b1b5457c9e21052a855ed",
+      "bytes": 1112722,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_LIFESKILLSPROFESSIONALCOMMUNICATION.pdf",
+      "title": "Life Skills and Professional Communication",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-79654db37ad75a17ca2e",
+      "status": "unverified",
+      "sha256": "6b980d8473dda01b255fd7b4a183300a4aadc5917ad9b7211f1fb4bfd308e166",
+      "bytes": 521611,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/HUT 200-Professional Ethis.pdf",
+      "title": "Professional Ethics",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-79c1f9a649dbff475110",
+      "status": "unverified",
+      "sha256": "d863334ed7e5d36532d612ac67f5d7f23ee9117e9f0e1193caee5d6bdc7400f3",
+      "bytes": 841661,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET303_MICROPROCESSORS_AND_MICROCONTROLLERS.pdf",
+      "title": "Microprocessors and Microcontrollers",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-7c3c3ed6a4abc6b76654",
+      "status": "unverified",
+      "sha256": "a28bf55d3f980aa0db47fab17adfefe562d6bb6287b05460f15922903c1c4177",
+      "bytes": 5894615,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Acad-Even-2019-cal-1.pdf",
+      "title": "Academic Calendar Even Semester 2019",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-7f8c8186b991b114b7c7",
+      "status": "unverified",
+      "sha256": "4a40cfe23430d723fce964fee3f2ff380487c914e936e02c6f6bfca57c7e96ce",
+      "bytes": 3524841,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_CHEMISTRYFORINFORMATIONSCIENCEELECTRICALSCIENCE.pdf",
+      "title": "Chemistry for Electrical Science",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-80b94c5203e1eea4ae5c",
+      "status": "unverified",
+      "sha256": "a3fc005b680565d1d8fbc15e6233ba3505bf3bc82e8d6e4af24913d3d1ed09cd",
+      "bytes": 597549,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EEL202-Electrical Machines Lab I.pdf",
+      "title": "Electrical Machines Lab I",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-80c595c9802dfe388fa3",
+      "status": "unverified",
+      "sha256": "470265d44da1d1db9b35bfcc348b7822c695801790756fe9eeed0565e2c8fd64",
+      "bytes": 826377,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_MATHEMATICSFORELECTRICALSCIENCEANDPHYSICAL.pdf",
+      "title": "Mathematics for Electrical Science-1",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-8332ee9d7a6e7d0d28ea",
+      "status": "unverified",
+      "sha256": "bdb287429826655eafd352e6e8bd4dc24f682c890a2ab174b02f23bba49d6192",
+      "bytes": 612619,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender5.pdf",
+      "title": "KTU Academic Calendar 2020-2021",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-88ea90adf8b82d85e350",
+      "status": "unverified",
+      "sha256": "2390af4d47347359ad115fbfdf7d7c343e2154311bd3fea6a71f3b92f60ee7e0",
+      "bytes": 1442701,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2025/05/s3s4-core-syllabus-2023-curriculum.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-8914e23cad85cb192037",
+      "status": "unverified",
+      "sha256": "633d0c96ee49bde65bfa89be6c63909ca4cbb8bb9653fd260d3703b9a5c46bb4",
+      "bytes": 3447745,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Cal_5_Odd_2022.pdf",
+      "title": "Academic Calendar Odd Semester 2022",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-8f0848d034bb88716408",
+      "status": "unverified",
+      "sha256": "d628970ebeb92655e2d6583e8880a78a3da6f5adc1d87fb95dd14a0533a368af",
+      "bytes": 3126295,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/professional_communication.pdf",
+      "title": "Professional Communcation",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-948a6ede331497573a02",
+      "status": "unverified",
+      "sha256": "0b5a345b52914f7db9929c7cd10be37ce7907c82bc7f341d38340b100b5bd68e",
+      "bytes": 820322,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/civil_&_ mech_workshop.pdf",
+      "title": "Civil and Mechanical Workshop",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-97236dd3b452b5b8ae03",
+      "status": "unverified",
+      "sha256": "73f0d2047f8a1815ce55b4bb06765b765c559fabc9a67decfaa5e36b0a277743",
+      "bytes": 663604,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET202-DC Machines and Transformers.pdf",
+      "title": "DC Machines and Transformers",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-a44ba2682010e4ff93b7",
+      "status": "unverified",
+      "sha256": "a49769188eef72927ad722a488fb78323492857749f0f4f0725a97d9d20531e0",
+      "bytes": 832288,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EEL203-Analog Electronics Lab.pdf",
+      "title": "Analog Electronics Lab",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-a6c31ed4674a6ad90913",
+      "status": "unverified",
+      "sha256": "c6d1494ddd63aac7513b3de254c004a1e076cd27f6a96cb045f7a46caa8b23a6",
+      "bytes": 665590,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Cal_6_Even_2023.pdf",
+      "title": "Academic Calendar Even Semester 2023",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-a82e070daa5d172a3142",
+      "status": "unverified",
+      "sha256": "272c572ffe4e6a5dfcd712a4e4f5c17725b93895904cb587a9b5434b5f32359a",
+      "bytes": 3723300,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2025/09/B.TechAcademicCalender_OddandEvenSem_July25Jan-June26.pdf",
+      "title": "KTU UG Academic Calender Odd and Even Semester(July 2025 - June 2026)",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-b56324fb2b13ad70cf40",
+      "status": "unverified",
+      "sha256": "6ed1d693a837fad0c2b450b8ea7fe21daa69c04983f5b67d45d897c38f243dac",
+      "bytes": 577044,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EST 200-Design and Engineering.pdf",
+      "title": "Design and Engineering",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-b75e0669c481b7603683",
+      "status": "unverified",
+      "sha256": "eb5a8be9e3e4ec555b46c661273a6af9e12f1c8479fff0e729ae209c3895080b",
+      "bytes": 850159,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Cal_Odd_2020.pdf",
+      "title": "Academic Calendar Odd Semester 2020",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-b971107b7ac1887e2eec",
+      "status": "unverified",
+      "sha256": "0df0edb0ca19f5ee899ed0520e8a09fd74729edf22850cbaf95c626405961137",
+      "bytes": 2778388,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2025/06/S1-S2-SYLLABUS-2023.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-baaf28257dc20e1145af",
+      "status": "unverified",
+      "sha256": "4cf20138fbd5f305d9ba16d2a3f586cc1dc93b665edd33ea9dc8baa4020b0274",
+      "bytes": 2801837,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2025/06/S5-S6-SYLLABUS-2023-Scheme-1.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-babf804380f56c1d01a8",
+      "status": "unverified",
+      "sha256": "13ef274bf4dac9f0c04d05d62e4f243031b2b92652dfb5eec6832f78c7ec97a4",
+      "bytes": 9251380,
+      "run": 50597000281
+    },
+    {
+      "url": "https://fisat.ac.in/wp-content/uploads/2022/07/B.-Tech.-2024-Scheme-Syllabus-First-Year.pdf",
+      "title": "B. Tech. 2024 Scheme \u2013 Syllabus First Year",
+      "discovered_on": "https://fisat.ac.in/dept_page/syllabus-9/",
+      "id": "discovered-bf9544a8e3caa2d9041e",
+      "status": "unverified",
+      "sha256": "469850f6934719980240c6181bb3404e3db7fcf036bce24ca5e085cda3011477",
+      "bytes": 6562941,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2025/12/S4-Honours.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-c343b6a0025f7443fe92",
+      "status": "unverified",
+      "sha256": "ef834c016a4ebe80c052d13a6447ba96b850fc7d6f4d0b23d635dfc6dabd58b9",
+      "bytes": 1385429,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET301-POWER_SYSTEMS_I.pdf",
+      "title": "Power Systems I",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-ccd980717eeecb11a2d4",
+      "status": "unverified",
+      "sha256": "87ff603fafc463d310793b78bc7150a34bfe2985becf8ee924cd7c6da776deaa",
+      "bytes": 8457510,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2026/07/Acad-Cal-odd-Semester-2024_-S1-B.Tech-BHMCT.pdf",
+      "title": "Odd Semester 2024- For B.Tech 1st & BHMCT 1st Semesters",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-d70d6fffe5c52583819c",
+      "status": "unverified",
+      "sha256": "78f6be06284cbe2b728f4b05458ade2dbc25f65621884ae3bcf8b5ef5de2459d",
+      "bytes": 206347,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EEL201-C and M lab.pdf",
+      "title": "Circuits and Measurements Lab",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-db91dd75603d52afba9b",
+      "status": "unverified",
+      "sha256": "451b5070566a4496830f65761ba8778cdaf71c2687cc48d9473c00a0568bc776",
+      "bytes": 953991,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/KTU_academic_calendar.pdf",
+      "title": "Academic Calendar",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-deb2a93e644501bde8b8",
+      "status": "unverified",
+      "sha256": "8680d88ffbbc5b7f6f01130913789a78e95fc07f900c5771ea07b3ad1f751867",
+      "bytes": 151634,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/Cal_3_Odd_2021.pdf",
+      "title": "Academic Calendar Odd Semester 2021",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-deedd6fdf2603d9a8218",
+      "status": "unverified",
+      "sha256": "c99a0a4ac5e56cbee76ccbf554279ff91453c524220661749f09fba3ce99f2e5",
+      "bytes": 2949372,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_ALGORITHMICTHINKINGWITHPYTHON.pdf",
+      "title": "Algorithmic Thinking with Python",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-df6115ec995b66441d0e",
+      "status": "unverified",
+      "sha256": "399038cb1f7f25ab068476fefc5e498c84ab06badb5b11b6cbc26c132daf4fac",
+      "bytes": 877287,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender3.pdf",
+      "title": "KTU Academic Calendar 2018-2019",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-e1aef4933cf152649d58",
+      "status": "unverified",
+      "sha256": "0d68635462ad4922503e1117ce759a5aaa70e6fd95d0c2a4372f4398d8de50ba",
+      "bytes": 568723,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender0.pdf",
+      "title": "KTU Academic Calendar 2015-2016",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-e29e3d7e3de2a241bf59",
+      "status": "unverified",
+      "sha256": "ac00c17ebce5b4103f08fadd31b85420c7f499e12372a9f9dc09ff557a61f703",
+      "bytes": 150277,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2024/04/ktuacademiccalender4.pdf",
+      "title": "KTU Academic Calendar 2019-2020",
+      "discovered_on": "https://mcet.ac.in/ktu-academic-calendar/",
+      "id": "discovered-e33b3e78e0c44512d5d2",
+      "status": "unverified",
+      "sha256": "58ea223109ea076f64c79133ce98451698a2166ea1ef1095af1f3ce1b7ed978f",
+      "bytes": 2109132,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2023/07/S8-ME-SYLLABUS-AUTONOMY.pdf",
+      "title": "C lickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-e4b3e41a2e07dcee753f",
+      "status": "unverified",
+      "sha256": "2954716fd5aa86a7b06c1e63b50c8c869f3224324372740cbccb6987b09d01fe",
+      "bytes": 1656596,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mcet.ac.in/wp-content/uploads/2025/09/BTech-Academic-Calendar-1.pdf",
+      "title": "KTU Academic Calendar - July 2023 to January 2024\nB. Tech S3/S5/S7",
+      "discovered_on": "https://mcet.ac.in/academic-calendar/",
+      "id": "discovered-eaa3631563aeaf1e04fd",
+      "status": "unverified",
+      "sha256": "19541ec0e7d8e7fe12123af7b457f59bc1a5de52a43fd01bae0bcfe8f33e2345",
+      "bytes": 262698,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2021/08/B.Tech-ME-2019-curriculum-1.pdf",
+      "title": "Click here",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-eb948002f39ebebd1ee1",
+      "status": "unverified",
+      "sha256": "42faa7cc36b45c81ea446e7b008e0346f0f56679b1398b4aed8a3e857df7251c",
+      "bytes": 231904,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/electrical_and_electronics_workshop.pdf",
+      "title": "Electrical and Electronics Workshop",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-f16f2929dc9ef8af51ba",
+      "status": "unverified",
+      "sha256": "c00a956e4ac65f7e725536fa0389531b12627141b28ad5930151e4fbca06b640",
+      "bytes": 535977,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET205-Analog Electronics.pdf",
+      "title": "Analog Electronics",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-f57f0c638873ecd2223c",
+      "status": "unverified",
+      "sha256": "9f8c59adeb09c686cc16194b123d574180419f99ec6943b21496b3baa12449b1",
+      "bytes": 909676,
+      "run": 50597000281
+    },
+    {
+      "url": "https://mbcet.ac.in/wp-content/uploads/2023/07/S7-ME-SYLLABUS-AUTONOMY-2.pdf",
+      "title": "Clickhere",
+      "discovered_on": "https://mbcet.ac.in/departments/mechanical-engineering/syllabus/",
+      "id": "discovered-f71d2627c5ec933caeee",
+      "status": "unverified",
+      "sha256": "9b7d8629d57e686b4bad15f4de5d58f58d602a8461895ef5b892c9a32e40b047",
+      "bytes": 1627875,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/basic_civil_&_mechanical.pdf",
+      "title": "Basics of Civil and  \n              Mechanical Engineering",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-f7573337d522c8100f75",
+      "status": "unverified",
+      "sha256": "2a7fb1c0f6b30f2003f091bea015bf52b7ef206b768f365b7a04dba1e2466d95",
+      "bytes": 940005,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/engg_mechanics.pdf",
+      "title": "Engineering Mechanics",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-f84b51eeec39ebc442ff",
+      "status": "unverified",
+      "sha256": "0d39bf0145b06c4c9a4ec698015a62e1a6924d446f296c419f120987c1eca24e",
+      "bytes": 1032557,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTU_2019/EET203-Measurements and Instrumentation.pdf",
+      "title": "Measurements and Instrumentation",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-f87bc39a59f305c9b4cb",
+      "status": "unverified",
+      "sha256": "41524d7d3b95467c9caaa6b853ae683f2d7df462e8bc4983e7750125eab20c4e",
+      "bytes": 1147228,
+      "run": 50597000281
+    },
+    {
+      "url": "https://ee.cet.ac.in/program/btech/KTUEE_2024/S1_HEALTHWELLNESS.pdf",
+      "title": "Health and Wellness",
+      "discovered_on": "https://ee.cet.ac.in/program/btech.html",
+      "id": "discovered-ffecb6a0f7751965f543",
+      "status": "unverified",
+      "sha256": "e0fd7855f0540f6fbf74ea2ff2e40c2d0398647d6dabe2a5ef9c79a3532932e2",
+      "bytes": 524182,
+      "run": 50597000281
+    }
+  ]
+}

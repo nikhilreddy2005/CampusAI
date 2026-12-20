@@ -103,6 +103,44 @@ def cite_segments(passage, chunks):
         start = stop
 
 
+def review_gap(key):
+    """State the missing evidence without inferring a negative answer."""
+    area, number, year = key.split("-")
+    topic = int(number)
+    if area == "admission":
+        if topic == 7:
+            return "Find the scheme migration order for the intake and both schemes."
+        return "Check the admission prospectus and eligibility orders for this intake and entry route."
+    if area == "structure":
+        if topic == 3:
+            return "Check extension orders for backlog cohorts separately from the standard programme duration."
+        return "Check the branch curriculum and the rules on non-credit requirements."
+    if area == "registration":
+        if topic in (2, 3):
+            return "Check a dated registration circular and any extension or late-fee order for the semester."
+        return "Check branch course prerequisites, semester registration instructions and withdrawal rules."
+    if area == "progression":
+        return "Check readmission orders." if topic == 7 else "Look for a waiver order with explicit scope and duration."
+    if area == "attendance":
+        if topic == 8:
+            return "Verify an attendance appeal channel separately from complaints about internal marks."
+        return "Check the dedicated Minor and Honours attendance provisions."
+    if area == "practice":
+        if topic <= 4:
+            return "Obtain the scheme-specific internship or industrial training guidelines."
+        if topic == 9:
+            return "Obtain activity point guidelines with the categories and caps."
+        return "Check the programme project syllabus and assessment rubric for both phases."
+    if area == "assessment":
+        return "Check the course-specific assessment scheme and syllabus."
+    if area == "administration":
+        return {1: "Check the university order approving the academic calendar.",
+                3: "Distinguish cancellation of an exam from cancellation of student registration.",
+                7: "Obtain the provisional certificate issue instructions.",
+                10: "Check the grievance regulations applicable to this intake."}[topic]
+    raise ValueError("Missing research follow-up for " + key)
+
+
 def annotate():
     source = (DATA / "sources/question-bank-200.json").read_text(encoding="utf8")
     if hashlib.sha256(source.encode()).hexdigest() != "aebbd0ffec75eacc62da422713083981ec068c1e43a6bcc8359d5a633bc01169":
@@ -164,7 +202,7 @@ def annotate():
             evidence = [piece for e in evidence for piece in cite_segments(e, chunks[e["doc"], e["page"]])]
         yield dict(id=row["id"], scheme=scheme, question=row["question"],
                    status="draft-note" if note else "review-passage" if evidence else "unresolved",
-                   snapshot_note=note, passages=evidence, gold_answer=None, reviewer=None)
+                   snapshot_note=note, follow_up=None if note else review_gap(row["id"]), passages=evidence, gold_answer=None, reviewer=None)
 
 
 if __name__ == "__main__":

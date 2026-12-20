@@ -15,6 +15,8 @@ def main():
     seeds = json.loads((directory / "academic-pages.json").read_text())
     known = {r["id"] for r in json.loads(
         (directory / "discovered-2026-12-17.json").read_text(encoding="utf8"))["sources"]}
+    previous = json.loads((ROOT / "data/research/additional-screening.json").read_text(encoding="utf8"))["records"]
+    known.update(r["id"] for r in previous)
     hosts = {urlsplit(url).hostname for url in seeds}
     groups = {host: {} for host in hosts}
     with httpx.Client(timeout=12, follow_redirects=False, trust_env=False) as client:

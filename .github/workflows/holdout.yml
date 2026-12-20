@@ -35,6 +35,8 @@ jobs:
           python -m pip install -r requirements-core.txt
           python -m scripts.inspect_batch
           python -m scripts.extend_inventory
+          python -m scripts.academic_inventory
+          python -m scripts.sample_inventory
       - if: matrix.task == 'holdout'
         run: |
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
