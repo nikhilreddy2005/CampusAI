@@ -1,5 +1,6 @@
 """Start two loopback services and clean up only their child processes."""
 import argparse
+import json
 import os
 from pathlib import Path
 import socket
@@ -52,9 +53,13 @@ def main():
     if args.engine=="hybrid":
         env["CAMPUSAI_INDEX_DIR"] = str(ROOT / ".local" / "vectors" / args.corpus / str(args.api_port))
         try:
-            with urllib.request.urlopen(env.get("CAMPUSAI_OLLAMA_URL","http://127.0.0.1:11434").rstrip("/")+"/api/tags",timeout=3):
-                pass
-        except OSError:
+            with urllib.request.urlopen(env.get("CAMPUSAI_OLLAMA_URL","http://127.0.0.1:11434").rstrip("/")+"/api/tags",timeout=3) as response:
+                tags = json.load(response)
+                model = env.get("CAMPUSAI_LLM","qwen2.5:3b")
+                names = {m.get("name") for m in tags.get("models", []) if isinstance(m,dict)}
+                if model not in names and model + ":latest" not in names:
+                    p.error(f"Missing local model {model}. Download it first with ollama pull {model}")
+        except (OSError, ValueError, AttributeError):
             p.error("Ollama unavailable; start its local service first")
     children=[]
     try:

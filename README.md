@@ -3,10 +3,24 @@ Local-first university academic intelligence assistant using retrieval-augmented
 
 **Zero paid API requirement.** The demo corpus is entirely fictional; never use it for real academic decisions. Real documents must be obtained and reviewed separately.
 
+## Portfolio demo
+
+[Three-minute walkthrough and reproducible evaluation](docs/portfolio.md) | [Research results and limitations](docs/research-preview.md)
+
+On Windows, double-click **CampusAI.cmd** for the fictional starter. First setup installs dependencies. For the hybrid research demo, prepare Ollama and the research catalog as described in the walkthrough, then run `.\CampusAI.cmd research` from PowerShell.
+
+| First run on twelve new questions | Result |
+| --- | --- |
+| Strict evidence matches | 5/6 |
+| Correct abstentions | 3/6 |
+| Overall | 8/12 |
+
+The two historical regulation copies are separate from the 200-file review queue. The first run used provisional labels. Current policy and independent answer review remain open.
+
 ## Quick launch (Windows)
 With Git and Python 3.11/3.12 installed:
 ```powershell
-git clone https://github.com/nikhilreddy2005/CampusAI.git
+git clone --branch review/campusai-dec19 https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
 python scripts/setup_local.py --engine extractive
 .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
@@ -16,7 +30,7 @@ This lightweight option installs the UI and core dependencies, runs tests, prepa
 ## Windows manual quick start
 Install Python 3.11 or 3.12, Git and Ollama from their official sites. From PowerShell:
 ```powershell
-git clone https://github.com/nikhilreddy2005/CampusAI.git
+git clone --branch review/campusai-dec19 https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt

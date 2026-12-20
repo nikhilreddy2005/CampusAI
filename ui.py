@@ -101,7 +101,8 @@ documents=(catalog or {}).get("documents",[])
 collections = {"verified":"Verified sources", "research":"Research snapshots",
                "reference":"Reference notes", "demo":"Demo"}
 st.sidebar.subheader("Search settings")
-initial = "research" if documents and all(d["status"]=="research" for d in documents) else "verified"
+indexed = {d["status"] for d in documents}
+initial = next((name for name in ("verified", "research", "demo", "reference") if name in indexed), "demo")
 mode=st.sidebar.selectbox("Document collection",list(LABELS),index=list(LABELS).index(initial),
                           format_func=collections.get)
 scheme=st.sidebar.selectbox("Academic scheme",["2024","2019"])
@@ -129,10 +130,27 @@ if health is None:
     st.error("Cannot reach the local API. Start it using the project launcher or uvicorn.")
 elif not available:
     st.info("No matching indexed documents for the selected collection, scheme and date. Choose another collection or ingest the required sources.")
-tabs=st.tabs(["Ask CampusAI","Source library","About & limitations"])
+tabs=st.tabs(["Ask CampusAI","Source library","Evaluation","About & limitations"])
 with tabs[0]:
-    def use_example():
-        st.session_state.question=EXAMPLES[mode]
+    def use_example(prompt=None, when=None):
+        st.session_state.question=prompt or EXAMPLES[mode]
+        if when:
+            st.session_state["date-"+mode]=when
+
+    if mode == "demo" and scheme == "2024":
+        st.caption("Try the same question on two dates, then ask for a detail missing from the source.")
+        current, old, missing = st.columns(3)
+        current.button("Latest demo deadline", on_click=use_example, args=(EXAMPLES[mode], SNAPSHOT))
+        old.button("Earlier demo deadline", on_click=use_example, args=(EXAMPLES[mode], date(2025,12,17)))
+        missing.button("Missing fee", on_click=use_example, args=("How much is the course registration fee?", SNAPSHOT))
+    elif mode == "research":
+        st.caption("Choose an example, then search and expand its source to check the wording.")
+        topics = {
+            "2024": [("Activity points", EXAMPLES[mode]), ("Elective enrolment", "How many students are needed to offer a Programme Elective course?")],
+            "2019": [("Minor registration", "When should I register for a Minor in Engineering?"), ("Honours", "What CGPA is required for the award of B.Tech Honours?")],
+        }
+        for col, (label, prompt) in zip(st.columns(2), topics[scheme]):
+            col.button(label, on_click=use_example, args=(prompt, SNAPSHOT))
     question=st.text_area("Academic question",max_chars=1000,key="question",placeholder=EXAMPLES[mode])
     search, example = st.columns([1, 2])
     example.button("Use example", on_click=use_example)
@@ -181,14 +199,34 @@ with tabs[1]:
                 st.info("Curriculum preview unavailable. Rebuild it from the original PDFs.")
     st.subheader("Applicable source catalog")
     if available:
-        st.dataframe(available,hide_index=True,use_container_width=True)
+        for doc in available:
+            with st.container(border=True):
+                st.text(doc["title"])
+                st.caption(f"Scheme {doc['scheme']} | Version {doc['version']} | {doc['chunks']} indexed passages")
+                if mode == "research":
+                    st.caption(f"Snapshot observed {doc['effective_from']}")
+                else:
+                    st.caption(f"From {doc['effective_from']} until {doc['effective_to'] or 'open end'}")
     else:
         st.info("No eligible sources for the current settings.")
     with st.expander("All indexed non-private source metadata"):
         if documents:
-            st.dataframe(documents,hide_index=True,use_container_width=True)
+            st.json(documents, expanded=False)
 with tabs[2]:
+    st.subheader("How well did CampusAI answer new questions?")
+    st.caption("Saved first run on 12 new questions across two regulation snapshots. Qwen 2.5 3B with hybrid retrieval and reranking.")
+    total, support, reject = st.columns(3)
+    total.metric("Overall", "8 / 12")
+    support.metric("Supported answers", "5 / 6")
+    reject.metric("Correct abstentions", "3 / 6")
+    st.write("Three unsupported questions received answers about related topics. One answer included matching evidence but failed the full citation check.")
+    st.write("These provisional labels have no independent human review. The sample is too small to estimate general accuracy.")
+    st.link_button("Inspect the first evaluation run", "https://github.com/nikhilreddy2005/CampusAI/actions/runs/50594454487")
+    st.divider()
+    st.subheader("What the search covers")
+    st.write("The 200-file review queue is separate from search. Only documents in the Source library can supply answers. Research mode covers two historical regulation copies with incomplete amendment checks.")
+with tabs[3]:
     st.markdown("**Pipeline:** PDF extraction → metadata scope → chunking → BM25 / dense retrieval → fusion → optional reranking → local evidence selection.")
     st.write("The assistant displays exact excerpts, not unconstrained generated advice. Evidence matching does not guarantee relevance, complete reasoning or current policy. A reference note is a paraphrase, and its page number is a local note locator.")
     st.write("No paid inference API is required. First-time downloads need internet access. The API and UI are designed for local use only; there is no public multi-user security or official university affiliation.")
-    st.link_button("Measured evaluations and limitations","https://github.com/nikhilreddy2005/CampusAI/blob/main/docs/results.md")
+    st.caption("See Evaluation for the first run on new questions and its limitations.")

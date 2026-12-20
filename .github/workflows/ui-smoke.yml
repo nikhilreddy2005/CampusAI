@@ -43,9 +43,23 @@ jobs:
           from streamlit.testing.v1 import AppTest
           app=AppTest.from_file("ui.py",default_timeout=30).run()
           assert not app.exception
-          app.sidebar.selectbox[0].select("demo").run()
+          assert app.sidebar.selectbox[0].value == "demo"
+          assert any(t.label == "Evaluation" for t in app.tabs)
           next(b for b in app.button if b.label=="Use example").click().run()
           next(b for b in app.button if b.label=="Search evidence").click().run()
           assert not app.exception
           assert any("15 January 2027" in x.value for x in app.text)
+          for label, expected in [("Earlier demo deadline", "10 January 2026"),
+                                  ("Latest demo deadline", "15 January 2027"),
+                                  ("Missing fee", None)]:
+              next(b for b in app.button if b.label == label).click().run()
+              next(b for b in app.button if b.label == "Search evidence").click().run()
+              assert not app.exception
+              answer = app.session_state["history"][-1]["answer"]
+              if expected:
+                  assert expected in answer["claims"][0]["citation"]["quote"]
+              else:
+                  assert answer["status"] == "abstained" and not answer["claims"]
+          next(b for b in app.button if b.label == "Clear session history").click().run()
+          assert not app.session_state["history"]
           PY
