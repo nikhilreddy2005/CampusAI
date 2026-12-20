@@ -91,3 +91,11 @@ The [first prospective run](https://github.com/nikhilreddy2005/CampusAI/actions/
 The auditing question returned a matching passage but failed the whole-response check. Unsupported questions about a named insurance provider, SMS tracking and exam hall opening time received answers. Preserve the first result when making future changes. These failures show why a green regression run cannot establish general accuracy.
 
 Run `python -m scripts.benchmark_research_rag --suite prospective` to reproduce the evaluation. Its first run reported failures as a warning in GitHub. The standalone command exits with a failure status on any miss.
+
+## Expanded review queue
+
+Run `python -m scripts.academic_inventory` to build the local inventory and the 200-file queue at `data/private/academic-review-queue.json`. Each entry lists the source URL, a SHA-256 digest, a screening level and an unverified status. This command uses pinned metadata and does not download or index the PDF files.
+
+The [first](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50597552219) and [second](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50598222457) sampling runs leave 276 distinct hashes. Twelve belong to the full-text review database, 250 others have text samples, and 14 remain at header level. The queue preserves the twelve, excludes header-only records and filters obvious programme mismatches. It prioritizes explicit scheme years and uses digest order for reproducibility. It spans multiple engineering branches and includes calendars. It is not a verified CSE policy collection.
+
+Review the actual file, issuing authority, programme, branch, scheme, effective dates, amendments and supersession before any promotion. A different hash alone cannot establish a different policy. No independent reviewer has attested to the 200-question bank.

@@ -43,10 +43,25 @@ def inventory():
     return list(rows.values())
 
 
+def review_set(records, size=200):
+    """Select the reproducible review queue, with no automatic promotion."""
+    eligible = [row for row in records if row["check"] in ("review corpus", "sampled text")
+                and not re.search(r"research[ _-]*regulation|affiliationorder|ph[. ]?d|m[. ]?tech",
+                                  row["title"] + " " + row["urls"][0], re.I)]
+    # Retain the original review corpus, then prioritize explicit scheme years.
+    eligible.sort(key=lambda row: (row["check"] != "review corpus",
+                                  not re.search(r"2019|2024", row["title"] + row["urls"][0]),
+                                  row["sha256"]))
+    return eligible[:size]
+
+
 if __name__ == "__main__":
     from collections import Counter
     records = inventory()
     output = DATA / "private/academic-inventory.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(records, indent=2), encoding="utf8")
+    selected = review_set(records)
+    (output.parent / "academic-review-queue.json").write_text(json.dumps(selected, indent=2), encoding="utf8")
+    print("Review queue", len(selected))
     print(len(records), Counter(r["check"] for r in records))

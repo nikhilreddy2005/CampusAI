@@ -43,3 +43,12 @@ def test_prospective_cases_are_separate():
     assert len(questions) == len(rows) == 12
     assert not questions.intersection(known)
     assert sum(bool(r["expected_documents"]) for r in rows) == 6
+
+def test_review_queue_has_200_sampled_distinct_candidates():
+    from scripts.academic_inventory import inventory, review_set
+    rows = inventory()
+    queue = review_set(rows)
+    assert len(queue) == len({r["sha256"] for r in queue}) == 200
+    assert queue == review_set(list(reversed(rows)))
+    assert all(r["check"] != "PDF header only" for r in queue)
+    assert sum(r["check"] == "review corpus" for r in queue) == 12
