@@ -2,6 +2,7 @@ import json
 import re
 import httpx
 from . import config
+from .attributes import attribute_supported
 from .models import Claim, Citation
 
 SYSTEM = """Answer academic questions only from supplied source excerpts.
@@ -59,7 +60,8 @@ def evidence_options(request,chunks):
     if requested:
         for rank,c in enumerate(chunks):
             for excerpt in clause_excerpts(c.text,requested):
-                options.append((len(query & set(terms(excerpt))),rank,excerpt,c))
+                if attribute_supported(request.question, excerpt) and not is_index_listing(excerpt):
+                    options.append((len(query & set(terms(excerpt))),rank,excerpt,c))
         # A direct clause lookup is independent of lexical overlap. Never
         # silently substitute a different numbered clause.
         # Drop truncated spans when a longer contiguous section contains them.
@@ -94,7 +96,6 @@ def evidence_options(request,chunks):
             result.append((s,c))
     return result[:12]
 
-from .attributes import attribute_supported
 
 
 def _research_focus(question, options):
@@ -107,7 +108,7 @@ def _research_focus(question, options):
     if re.search(r"\b(?:ink|pen)\s+colou?r\b|\bcolou?r of (?:the )?(?:ink|pen)\b", q):
         options = [o for o in options if re.search(r"\b(?:ink|pens?)\b", o[2], re.I)
                    and re.search(r"\b(?:black|blue|red|green|any colou?r)\b", o[2], re.I)]
-    focus = re.search(r"\b(?:several|multiple|various) ([a-z]{4,})s\b", q)
+    focus = re.search(r"\b(?:several|multiple|various|two|three|\d+)\s+(?:[a-z-]+\s+){0,2}?([a-z]{4,})s\b", q)
     if focus:
         noun = re.compile(r"\b" + focus.group(1) + r"s?\b", re.I)
         focused = [o for o in options if noun.search(o[2])]

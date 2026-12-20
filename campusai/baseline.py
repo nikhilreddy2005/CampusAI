@@ -31,14 +31,16 @@ class LexicalRetriever:
             return []
         lengths = [sum(t.values()) for t in tokens]
         avg = sum(lengths)/len(lengths) or 1
+        frequencies = Counter(w for t in tokens for w in t.keys() & q)
+        weights = {w: math.log(1 + (len(tokens)-df+.5)/(df+.5))
+                   for w, df in frequencies.items()}
         scored = []
         for c,t,length in zip(candidates,tokens,lengths):
             if not q.intersection(t):
                 continue
             score = 0.0
-            for word in q:
-                df = sum(word in other for other in tokens)
-                idf = math.log(1+(len(tokens)-df+.5)/(df+.5))
+            for word in sorted(q.intersection(t)):
+                idf = weights[word]
                 tf = t[word]
                 score += idf*tf*2.5/(tf+1.5*(.25+.75*length/avg))
             scored.append((score,c))

@@ -25,10 +25,10 @@ Run all relevant checks against the new dependency constraints. For a local rese
 
 ## Physical Windows laptop acceptance
 
-From the repository directory, with Python 3.12 and Git installed, run:
+From the repository directory, with Python 3.11 or 3.12 and Git installed, run:
 
     git pull --ff-only
-    py -3.12 scripts/setup_local.py --engine extractive
+    python scripts/setup_local.py --engine extractive
     .\.venv\Scripts\python.exe scripts/local_check.py --engine extractive
     .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
 

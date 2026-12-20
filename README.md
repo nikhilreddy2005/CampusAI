@@ -8,7 +8,7 @@ With Git and Python 3.11/3.12 installed:
 ```powershell
 git clone https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
-py -3.12 scripts/setup_local.py --engine extractive
+python scripts/setup_local.py --engine extractive
 .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
 ```
 This lightweight option installs the UI and core dependencies, runs tests, prepares a separate starter catalog, and starts both local services. It returns exact excerpts without an LLM. For the full hybrid RAG stack, install Ollama and use `--engine hybrid` for both commands. For the audited real regulation copies add `--corpus research` to both setup and launch. Ctrl+C stops only the services started by the launcher. No existing private catalog is overwritten. See [local setup](docs/local-launch.md).
@@ -18,7 +18,7 @@ Install Python 3.11 or 3.12, Git and Ollama from their official sites. From Powe
 ```powershell
 git clone https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
-py -3.12 -m venv .venv
+python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ollama pull qwen2.5:3b
 .\.venv\Scripts\python.exe -m campusai.cli ingest data/starter-manifest.json

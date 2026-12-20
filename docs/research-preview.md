@@ -7,7 +7,7 @@ python -m pytest -q
 python -m scripts.run_local --engine hybrid --corpus research
 ```
 
-The research catalog covers two institutional PDF snapshots, 625 chunks and the observation date 2026-12-17. The Qwen2.5 3B model selects numbered quotations. It can still select a genuine quotation that fails to answer a question.
+The research catalog covers two institutional PDF snapshots, 625 chunks in the original run and the observation date 2026-12-17. The Qwen2.5 3B model selects numbered quotations. It can still select a genuine quotation that fails to answer a question.
 
 ## Optional curriculum preview
 
@@ -18,7 +18,7 @@ python -m scripts.preview_curriculum
 
 The second command requires both pinned PDF copies from the first command. In Source library, select Research snapshots and the desired scheme. Only single-line rows that agree between two extraction modes are shown. The preview omits incomplete rows and does not establish programme eligibility. In the local run 19 rows from 2019 and 26 from 2024 passed the extraction checks. These are not independently verified. The elective circular, amendments and all remaining candidates are excluded from answer generation.
 
-## Observed evaluation
+## Historical evaluation under the previous scoring rules
 
 Run `python -m scripts.benchmark_research_rag --suite natural`, then repeat with `challenge` and `audit`. Reports stay under .local. Check extra quotations even when the expected answer appears. Never publish logs containing raw text or user questions.
 
@@ -45,7 +45,7 @@ python -m scripts.review_bank
 
 The offline full-text database at .local/review-pages.sqlite3 contains 12 distinct PDF hashes and 326 nonempty physical pages in the December 19 run. Two are the existing regulation snapshots. Ten are additional review sources including overlapping curricula, calendars, orders and MOOC lists. File count does not establish distinct policies. None of the ten feed answers. The [scheme](https://ktu.edu.in/academics/scheme), [notifications](https://ktu.edu.in/academics/notification) and [rules](https://ktu.edu.in/academics/norms-and-rules) pages yielded no usable records in this session. That does not establish the absence of amendments.
 
-The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 148 have preliminary notes, two more have candidate passages and 50 are unresolved. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
+The draft at data/private/bank-review-draft.json uses a manually selected topic-to-clause map and direct PDF text. It does not read predictions. Of 200 prompts, 149 have preliminary notes, two more have candidate passages and 49 are unresolved. Check page continuations, table layout, exceptions and amendments. An unresolved item is not a negative example.
 
 For an offline review, run `python -m scripts.review_form` after preparing the private snapshots and research catalog. Open `data/private/independent-review.html` locally. For the PDF links to work keep the research folder beside the HTML file. The page contains private source text, so keep the entire package out of version control. No suggested answers appear in it. Export recorded decisions before closing or refreshing the page. Resume in an empty form from a previous export. Check each original page in context. The form cannot confirm that someone actually read the evidence.
 
@@ -67,4 +67,12 @@ Use `python -m scripts.benchmark_research_rag --suite holdout` and `python -m sc
 | Same 14 after changes | 8/8 | 6/6 | 14/14 |
 | Eight new questions after changes | 4/4 | 3/4 | 7/8 |
 
-The 14-question set is now a regression suite. One response included a second, irrelevant citation on both runs. The eight-question set exposed a fee excerpt offered as evidence for UPI acceptance. No acceptance method was established. Do not infer overall accuracy from these samples. The benchmark counts a correct passage even if extra quotations require review. GitHub workflow success indicates execution and does not imply that every question passed.
+The 14-question set is now a regression suite. One response included a second, irrelevant citation on both runs. The eight-question set exposed a fee excerpt offered as evidence for UPI acceptance. No acceptance method was established. Do not infer overall accuracy from these samples. The previous benchmark credited a correct passage alongside unrelated quotations. Under stricter scoring the saved 14/14 result falls to 13/14.
+
+## Strict evaluation
+
+Every returned claim must match its quotation and the expected document. Where supplied, the clause, page, version and terms must agree within the same passage. A missed case fails the benchmark command. The hybrid CI job checks both holdout and blind. Treat both as regression suites.
+
+During review, local BM25 with Qwen 3B scored 12/14 on holdout, 8/8 on blind and 3/8 on the first run of the provisional eight-question check suite. These measurements precede further attribute checks. Run `python -m scripts.benchmark_research_rag --suite check --strategy bm25` for comparison. All three suites have now informed development. Measure generalization on new questions with independent labels.
+
+The hybrid launcher persists local vectors by corpus, API port and content fingerprint. Standalone benchmarks default to in-memory vectors. Refresh an older research catalog with `python -m scripts.setup_local --engine hybrid --corpus research --refresh-catalog` to apply new chunk boundaries.

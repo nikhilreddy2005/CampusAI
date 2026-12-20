@@ -5,7 +5,8 @@ from unittest.mock import patch
 
 from campusai import config, generation
 from campusai.catalog import applicable, load_chunks
-from campusai.clauses import requested_clauses
+from campusai.scoring import matches
+from campusai.models import Answer
 from campusai.models import Ask
 from campusai.service import grounded_claims
 
@@ -43,11 +44,7 @@ def main():
                 with patch.object(generation, "ollama", trace):
                     selected = generation.LocalGenerator().answer(req, candidates)
                 claims = grounded_claims(req, candidates, selected)
-                target = requested_clauses(case["annotation"]["clause"])
-                hit = any(c.citation.document_id in case["expected_documents"]
-                          and target & requested_clauses(c.text)
-                          and all(t.casefold() in c.text.casefold() for t in case["answer_contains"])
-                          for c in claims)
+                hit = matches(case, Answer(mode="research", status="answered" if claims else "abstained", claims=claims))
                 hits += int(hit)
                 if not responses:
                     state = "no options"

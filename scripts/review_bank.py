@@ -19,21 +19,31 @@ REFERENCES = """
 6.17 6.17 6.17 6.17 - - - 7.1 7.1 7.1
 7.30 7.30 7.30 7.30 - - 13.4 12.3 12.2 14.3
 8.1 8.1 6.4 8.1 8.2 8.2 6.7 - 8.1 -
-6.1 6.1 5.6 6.2 6.2 6.3 7.12 7.7 6.1 -
+6.1 6.1 7.5 6.2 6.2 6.3 7.12 7.7 6.1 -
 6.4 6.4 6.1 6.1 6.12 6.12 6.12 - - -
 7.5 7.4 7.4 7.4 7.17 7.17 7.17 7.4 7.4 -
-6.16 6.16 6.21 6.21 6.21 6.21 - - 6.18 6.19
+6.16 6.16 6.21 6.21 6.21 - - - 6.18 6.19
 7.21 7.21 9.1 9.1 9.1 9.5 - - 7.29 -
 12.1 12.4 12.1 12.6 11.1 11.4 11.8 11.7 12.6 11.5
 16.1 16.2 16.8 16.5 15.3 15.8 15.13 15.12 17.9 17.5
-- - - - - - - - - -
+- - - - - - - - - 6.23
 23.6 23.3 23.5 24.1 - - - - 10.1 10.1
-- 6.13 - 6.22 6.19 6.20 - 6.10 4.1 -
+- 6.13 - 6.22 6.18 6.20 - 6.10 4.1 -
 3.6 7.19 - 7.11 - 7.23 11.2 11.1 5.1 25.1
 """
 
 
+QUESTION_NOTES = {
+    "attendance-3-2024": "Full attendance marks require at least 85% attendance. Lower attendance uses the published bands. Check exact boundaries and approved leave against the original table.",
+    "attendance-3-2019": "The default internal assessment table assigns 20% to attendance for theory and drawing/practical courses unless the curriculum specifies otherwise.",
+    "grading-3-2019": "SGPA divides the sum of semester credit times grade point by the sum of semester credits, including failed and incomplete courses.",
+    "grading-4-2019": "CGPA is the credit-weighted mean through the specified semester. Failed courses count. For lateral entry, exclude semesters one and two.",
+    "grading-5-2019": "Failed and incomplete courses count in SGPA. Failed courses also count in CGPA.",
+    "administration-5-2019": "After results, students may inspect exam answer books for a prescribed fee and report evaluation discrepancies to the Controller of Examination. Revaluation is separate.",
+    "practice-10-2019": "In this historical copy lateral entrants earn the two mandatory activity credits at 75 points. These credits are excluded from CGPA.",
+}
 PAGE_NOTES = {
+    ("2019", 66): (10, "Equivalent percentage mark", "R6.22", "The original copy used ten times CGPA minus 2.5. This is historical only. Check superseding order 1584/2023/KTU and subsequent amendments before use."),
     ("2024", 70): (37, "R 7.33 All matters", None, "Revaluation is governed by the Examination Manual. The procedure continues on page 38."),
     ("2024", 95): (37, "R 7.33 All matters", None, "Scrutiny is governed by the Examination Manual. See the continuation on page 38."),
     ("2024", 4): (7, "B. Tech. with Minor", "R 3.3", "Major alone, major with minor, major with honours, or major with both. The latter three list 185, 185 and 200 credits respectively."),
@@ -57,6 +67,36 @@ for topic in range(31, 35):
         "Regular entry has no S3 threshold, 18 S1-S2 credits for S5 and 37 S1-S4 credits for S7. Lateral entry requires 15 S3-S4 credits for S7.")
 
 
+def cite_segments(passage, chunks):
+    """Cover a page quote with contiguous pieces that the review validator can accept."""
+    words = passage["quote"].split()
+    start = 0
+    while start < len(words):
+        candidates = []
+        for chunk in chunks:
+            if chunk["document"]["sha256"] != passage["sha256"]:
+                continue
+            text = chunk["text"]
+            lo, hi = start, len(words)
+            while lo < hi:
+                mid = (lo + hi + 1) // 2
+                if " ".join(words[start:mid]) in text:
+                    lo = mid
+                else:
+                    hi = mid - 1
+            if lo > start:
+                candidates.append((lo - start, chunk["id"]))
+        if not candidates:
+            raise ValueError(f"Cannot locate quote on page {passage['page']}")
+        count, chunk_id = max(candidates)
+        stop = start + count
+        quote = " ".join(words[start:stop])
+        if len(quote) < 12:
+            raise ValueError(f"Fragment too short for validation on page {passage['page']}")
+        yield dict(passage, chunk_id=chunk_id, quote=quote)
+        start = stop
+
+
 def annotate():
     source = (DATA / "sources/question-bank-200.json").read_text(encoding="utf8")
     if hashlib.sha256(source.encode()).hexdigest() != "aebbd0ffec75eacc62da422713083981ec068c1e43a6bcc8359d5a633bc01169":
@@ -69,6 +109,12 @@ def annotate():
             pages[scheme] = list(db.execute("SELECT * FROM pages WHERE doc LIKE ? ORDER BY page", ("regulations-" + scheme + "-%",)))
     if not all(pages.values()):
         raise ValueError("Missing source pages")
+    catalog = DATA.parent / ".local/research.sqlite3"
+    chunks = {}
+    with sqlite3.connect(catalog.as_uri() + "?mode=ro", uri=True) as con:
+        for (payload,) in con.execute("SELECT data FROM chunks ORDER BY id"):
+            chunk = json.loads(payload)
+            chunks.setdefault((chunk["document"]["id"], chunk["page"]), []).append(chunk)
     lines = [line.split() for line in REFERENCES.strip().splitlines()]
     if len(lines) != 20 or any(len(line) != 10 for line in lines):
         raise ValueError("Invalid topic mapping")
@@ -103,6 +149,13 @@ def annotate():
             doc, digest, page, body = next(v for v in pages[scheme] if v[2] == 38)
             quote = body[body.index("related procedures"):body.index("R 7.34")].strip()
             evidence.append(dict(doc=doc, sha256=digest, page=page, clause=None, quote=quote))
+        if row["id"] in {"grading-4-2019", "grading-5-2019"}:
+            doc, digest, page, body = next(v for v in pages[scheme] if v[2] == 10)
+            evidence.append(dict(doc=doc, sha256=digest, page=page, clause=None,
+                                 quote=body[body.index("curriculum up to"):body.index("Equivalent percentage")].strip()))
+        if evidence:
+            note = QUESTION_NOTES.get(row["id"], note)
+            evidence = [piece for e in evidence for piece in cite_segments(e, chunks[e["doc"], e["page"]])]
         yield dict(id=row["id"], scheme=scheme, question=row["question"],
                    status="draft-note" if note else "review-passage" if evidence else "unresolved",
                    snapshot_note=note, passages=evidence, gold_answer=None, reviewer=None)

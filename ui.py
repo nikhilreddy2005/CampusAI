@@ -45,7 +45,7 @@ WARNINGS={
 EXAMPLES={
     "verified":"What are the academic requirements for graduation?",
     "reference":"Where is my student profile on the portal?",
-    "research":"What does R10.1 say about activity points?",
+    "research":"How many activity points does a lateral-entry B.Tech student need?",
     "demo":"When does the simulated course registration window close?",
 }
 if "history" not in st.session_state:

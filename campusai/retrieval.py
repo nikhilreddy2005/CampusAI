@@ -2,6 +2,7 @@ import hashlib
 import json
 import re
 import os
+from pathlib import Path
 from contextlib import closing
 from .catalog import applicable, connect, load_chunks
 from . import config
@@ -31,6 +32,12 @@ def select_rankings(dense, lexical, strategy):
         return rrf([dense, lexical])
     raise ValueError(f"Unknown retrieval strategy: {strategy}")
 
+def index_key(model, chunks, digests):
+    pairs = sorted((c.id, digest) for c, digest in zip(chunks, digests, strict=True))
+    encoded = json.dumps(["cosine-v1", model, pairs], separators=(",", ":")).encode()
+    return hashlib.sha256(encoded).hexdigest()
+
+
 class Retriever:
     def __init__(self, db=config.DB, embed_model=config.EMBED_MODEL, rerank_model=config.RERANK_MODEL):
         self.db = db
@@ -51,19 +58,40 @@ class Retriever:
         chunks = list(self.chunks.values())
         texts = [retrieval_text(c.text) for c in chunks]
         digests = [hashlib.sha256(text.encode()).hexdigest() for text in texts]
-        cached = {}
-        with closing(connect(self.db)) as conn, conn:
-            for digest, vec in conn.execute("SELECT digest,vector FROM embeddings WHERE model=?", (self.embed_model,)):
-                cached[digest] = json.loads(vec)
-            missing = {d:text for d,text in zip(digests,texts) if d not in cached}
-            if missing:
-                vectors = self.encoder.encode(list(missing.values()), normalize_embeddings=True, show_progress_bar=False).tolist()
-                for digest, vector in zip(missing,vectors):
-                    cached[digest] = vector
-                conn.executemany("INSERT OR REPLACE INTO embeddings VALUES (?,?,?)", [(self.embed_model,d,json.dumps(cached[d])) for d in missing])
-        index = QdrantClient(":memory:")
-        index.create_collection("chunks", vectors_config=models.VectorParams(size=len(cached[digests[0]]), distance=models.Distance.COSINE))
-        index.upsert("chunks", [models.PointStruct(id=c.id, vector=cached[d]) for c,d in zip(chunks,digests)])
+        # Only the app opts into a persistent local store. Benchmarks can
+        # run concurrently without taking the single-writer lock.
+        root = os.getenv("CAMPUSAI_INDEX_DIR")
+        if root:
+            key = index_key(self.embed_model, chunks, digests)
+            index = QdrantClient(path=str(Path(root) / key), force_disable_check_same_thread=True)
+            try:
+                if index.collection_exists("chunks"):
+                    if index.count("chunks", exact=True).count == len(chunks):
+                        self.index = index
+                        return
+                    # Only a partial write for this exact fingerprint can remain.
+                    index.delete_collection("chunks")
+            except Exception:
+                index.close()
+                raise
+        else:
+            index = QdrantClient(":memory:")
+        try:
+            cached = {}
+            with closing(connect(self.db)) as conn, conn:
+                for digest, vec in conn.execute("SELECT digest,vector FROM embeddings WHERE model=?", (self.embed_model,)):
+                    cached[digest] = json.loads(vec)
+                missing = {d:text for d,text in zip(digests,texts) if d not in cached}
+                if missing:
+                    vectors = self.encoder.encode(list(missing.values()), normalize_embeddings=True, show_progress_bar=False).tolist()
+                    for digest, vector in zip(missing,vectors):
+                        cached[digest] = vector
+                    conn.executemany("INSERT OR REPLACE INTO embeddings VALUES (?,?,?)", [(self.embed_model,d,json.dumps(cached[d])) for d in missing])
+            index.create_collection("chunks", vectors_config=models.VectorParams(size=len(cached[digests[0]]), distance=models.Distance.COSINE))
+            index.upsert("chunks", [models.PointStruct(id=c.id, vector=cached[d]) for c,d in zip(chunks,digests)])
+        except Exception:
+            index.close()
+            raise
         self.index = index
 
     def search(self, request, query=None, limit=5):

@@ -50,6 +50,7 @@ def main():
     ui=f"http://127.0.0.1:{args.ui_port}"
     env={**os.environ,"CAMPUSAI_DB":str(db),"CAMPUSAI_ENGINE":args.engine,"CAMPUSAI_API":api}
     if args.engine=="hybrid":
+        env["CAMPUSAI_INDEX_DIR"] = str(ROOT / ".local" / "vectors" / args.corpus / str(args.api_port))
         try:
             with urllib.request.urlopen(env.get("CAMPUSAI_OLLAMA_URL","http://127.0.0.1:11434").rstrip("/")+"/api/tags",timeout=3):
                 pass

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "check-1",
+    "request": {
+      "question": "Which university has to issue the migration certificate at admission?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "parent University"
+    ],
+    "annotation": {
+      "clause": "R10.10",
+      "physical_page_candidate": 13,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-2",
+    "request": {
+      "question": "Where is the hard copy of the consolidated attendance statement kept for inspections?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "HoD"
+    ],
+    "annotation": {
+      "clause": "R4.6",
+      "physical_page_candidate": 5,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-3",
+    "request": {
+      "question": "Where are the courses eligible for challenge examinations specified?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "curriculum"
+    ],
+    "annotation": {
+      "clause": "R8.1",
+      "physical_page_candidate": 38,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-4",
+    "request": {
+      "question": "Can a student choose two minor specializations at once?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "only one minor"
+    ],
+    "annotation": {
+      "clause": "R15.3",
+      "physical_page_candidate": 51,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-5",
+    "request": {
+      "question": "Which watermark must appear on my migration certificate?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-6",
+    "request": {
+      "question": "Which email address should I send my minor registration request to?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-7",
+    "request": {
+      "question": "Must a barcode be printed on the attendance statement?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  },
+  {
+    "id": "check-8",
+    "request": {
+      "question": "Do challenge examination applicants have to submit a photograph?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Post-review diagnostic. Provisional labels, no independent approval."
+    }
+  }
+]

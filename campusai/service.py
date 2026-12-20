@@ -3,6 +3,7 @@ import re
 from time import perf_counter
 from .attributes import attribute_supported
 from .models import Answer
+from .clauses import requested_clauses, heading_keys
 from .retrieval import Retriever
 from .generation import LocalGenerator, normalize, source_claim, is_index_listing
 from .catalog import applicable
@@ -18,6 +19,10 @@ def grounded_claims(request, chunks, claims):
         quote=normalize(claim.citation.quote)
         if request.mode == "research" and (is_index_listing(quote) or not attribute_supported(request.question, quote)):
             continue
+        if request.mode == "research":
+            wanted = requested_clauses(request.question)
+            if wanted and not (wanted & heading_keys(quote) & heading_keys(c.text)):
+                continue
         max_quote=1600 if request.mode=="research" else 800
         if not 12<=len(quote)<=max_quote or quote not in normalize(c.text):
             continue
