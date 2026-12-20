@@ -12,7 +12,12 @@ log = logging.getLogger(__name__)
 async def lifespan(app):
     app.state.service = Service()
     app.state.lock = Lock()
-    yield
+    try:
+        yield
+    finally:
+        index = getattr(app.state.service.retriever, "index", None)
+        if index is not None:
+            index.close()
 
 app = FastAPI(title="CampusAI",version="0.3.0",lifespan=lifespan)
 app.add_middleware(TrustedHostMiddleware,allowed_hosts=["127.0.0.1","localhost","[::1]","testserver"])

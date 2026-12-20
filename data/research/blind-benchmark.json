@@ -1,0 +1,141 @@
+[
+  {
+    "id": "blind-1",
+    "request": {
+      "question": "How many contact hours in total are specified for the three Minor courses?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "126"
+    ],
+    "annotation": {
+      "clause": "R11.5",
+      "physical_page_candidate": 14,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-2",
+    "request": {
+      "question": "How much is the application processing fee for migration from another university?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "5000",
+      "processing fee"
+    ],
+    "annotation": {
+      "clause": "R10.8",
+      "physical_page_candidate": 13,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-3",
+    "request": {
+      "question": "Do end semester examinations require camera surveillance?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "CCTV",
+      "all end semester examinations"
+    ],
+    "annotation": {
+      "clause": "R7.34",
+      "physical_page_candidate": 38,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-4",
+    "request": {
+      "question": "Who publishes the examination schedule for challenge courses?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "University",
+      "publish"
+    ],
+    "annotation": {
+      "clause": "R8.3",
+      "physical_page_candidate": 38,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-5",
+    "request": {
+      "question": "Where can I download a sample Minor project report cover sheet?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-6",
+    "request": {
+      "question": "What camera resolution is required for examination surveillance?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-7",
+    "request": {
+      "question": "Does the university accept UPI for migration fee payments?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  },
+  {
+    "id": "blind-8",
+    "request": {
+      "question": "Can I use a smartwatch to receive alerts during a challenge examination?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional diagnostic after focus change. Do not tune."
+    }
+  }
+]

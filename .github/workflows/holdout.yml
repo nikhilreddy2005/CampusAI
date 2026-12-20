@@ -1,0 +1,57 @@
+name: Research holdout and PDF inventory
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'data/research/holdout-benchmark.json'
+      - 'data/research/blind-benchmark.json'
+      - 'campusai/**'
+      - 'scripts/benchmark_research_rag.py'
+      - 'data/sources/second-batch.json'
+      - '.github/workflows/holdout.yml'
+permissions:
+  contents: read
+jobs:
+  research:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [inventory, holdout]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CAMPUSAI_DB: .local/research.sqlite3
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: matrix.task == 'inventory'
+        run: |
+          python -m pip install -r requirements-core.txt
+          python -m scripts.inspect_batch
+          python -m scripts.academic_inventory
+          python -m scripts.sample_inventory
+      - if: matrix.task == 'holdout'
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+          python -m pytest -q tests/test_review_fixes.py
+          python -m scripts.prepare_research
+          python -m campusai.cli ingest data/private/research/manifest.json
+          docker run -d --name campusai -p 127.0.0.1:11434:11434 ollama/ollama:latest
+          trap 'docker rm -f campusai' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          docker exec campusai ollama pull qwen2.5:3b
+          failed=0
+          for suite in holdout blind; do
+            python -u -m scripts.benchmark_research_rag --suite "$suite" || failed=1
+          done
+          exit "$failed"

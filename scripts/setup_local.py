@@ -40,7 +40,7 @@ def main():
     else:
         print("Preserving existing named catalog. Use --refresh-catalog for a deliberate replacement.")
     if args.engine=="hybrid":
-        run(["ollama","pull",os.getenv("CAMPUSAI_LLM","qwen2.5:1.5b")])
+        run(["ollama","pull",os.getenv("CAMPUSAI_LLM","qwen2.5:3b")])
     print(f"Setup complete. Run {python} scripts/run_local.py --engine {args.engine} --corpus {args.corpus}")
 
 if __name__=="__main__":

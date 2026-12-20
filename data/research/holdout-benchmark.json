@@ -1,0 +1,257 @@
+[
+  {
+    "id": "holdout-1",
+    "request": {
+      "question": "Until which semester is migration from another university permitted?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "fifth semester"
+    ],
+    "annotation": {
+      "clause": "R10.3",
+      "physical_page_candidate": 13,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-2",
+    "request": {
+      "question": "Can grace marks rescue a failed viva voce?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "not be awarded",
+      "Viva Voce"
+    ],
+    "annotation": {
+      "clause": "R13.5",
+      "physical_page_candidate": 15,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-3",
+    "request": {
+      "question": "What is the overall cap on grace marks for all activities in a semester?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "5%"
+    ],
+    "annotation": {
+      "clause": "R13.3",
+      "physical_page_candidate": 15,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-4",
+    "request": {
+      "question": "Can I receive grace marks for a challenge course?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "not be awarded"
+    ],
+    "annotation": {
+      "clause": "R8.10",
+      "physical_page_candidate": 39,
+      "status": "Provisional. Primary unchanged. Corroboration added after review of the snapshot. No independent review.",
+      "corroboration": [
+        {
+          "physical_page": 60,
+          "clause": "R18.5",
+          "sentence": "Grace Marks shall not be awarded for supplementary examinations, Honours, Minor courses, Challenge Courses or MOOC Courses."
+        },
+        {
+          "physical_page": 61,
+          "clause": "R19.2",
+          "sentence": "Grace marks shall not be awarded for MOOCs and Challenge courses."
+        }
+      ]
+    }
+  },
+  {
+    "id": "holdout-5",
+    "request": {
+      "question": "Who receives a position certificate in each branch?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "top 2%"
+    ],
+    "annotation": {
+      "clause": "R7.28",
+      "physical_page_candidate": 36,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-6",
+    "request": {
+      "question": "What share of MOOC course content must match the intended area of study?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "70%"
+    ],
+    "annotation": {
+      "clause": "R17.4",
+      "physical_page_candidate": 58,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-7",
+    "request": {
+      "question": "Is continuous internal evaluation compulsory for a challenge exam?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "exempted"
+    ],
+    "annotation": {
+      "clause": "R8.4",
+      "physical_page_candidate": 39,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-8",
+    "request": {
+      "question": "What kind of end semester examination should a MOOC include?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "proctored/offline"
+    ],
+    "annotation": {
+      "clause": "R17.3",
+      "physical_page_candidate": 58,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-9",
+    "request": {
+      "question": "What envelope dimensions are mandatory for a university migration application?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-10",
+    "request": {
+      "question": "Which room number should I visit to submit a grace marks request?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-11",
+    "request": {
+      "question": "What is the tracking number for my position certificate?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-12",
+    "request": {
+      "question": "Which video conferencing platform is compulsory for MOOC courses?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-13",
+    "request": {
+      "question": "What is the file size limit for uploading an internship report?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  },
+  {
+    "id": "holdout-14",
+    "request": {
+      "question": "What brand of calculator must I bring for the end semester examination?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional, authored before first run. No independent review."
+    }
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "status": "unverified, potential overlap, private review only",
+  "sources": [
+    {
+      "id": "discovered-18beebffcbcd4e5ce623",
+      "url": "https://gecskp.ac.in/pdf/cse/KTU_B. Tech_ Curriculum_ 2024.pdf",
+      "sha256": "26619f997e5cfc7bfe6acf68627bc2578ed092e826ee75ba3f28361028f27372",
+      "category": "cse-curriculum",
+      "scheme_hint": "2024",
+      "pages": 17
+    },
+    {
+      "id": "discovered-c93eb2300d9a32c0ecc2",
+      "url": "https://gecskp.ac.in/pdf/cse/BTech2019Curriculum-CSE.pdf",
+      "sha256": "84d1c4480b3e147ac9f551bb2968aeb1ef0ba4bc3d0134c41a3975fb3b972b18",
+      "category": "cse-curriculum",
+      "scheme_hint": "2019",
+      "pages": 25
+    },
+    {
+      "id": "discovered-0ac42dcca2cf924b22fb",
+      "url": "https://www.marian.ac.in/public/images/uploads/BTech2019Curriculum.pdf",
+      "sha256": "eec3adc2ec0b8b1b808639090489a0dbb679a5a69be39b609c86d22b0c579114",
+      "category": "curriculum",
+      "scheme_hint": "2019",
+      "pages": 108
+    },
+    {
+      "id": "discovered-dc4ed4e56422c3dd9c4b",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/General%20Guidelines%20for%20Programme%20Elective%20Courses.pdf",
+      "sha256": "01a2123abdf1d06150b5eae620d80540f6f57f0473c28a4575dfbb6e949ba10d",
+      "category": "elective-guidelines",
+      "scheme_hint": null,
+      "pages": 2
+    },
+    {
+      "id": "discovered-ee74c25ed82cb18b3150",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/KTURelaxationofattendancetofemalestudent.pdf",
+      "sha256": "34aeed116d4aa9187b5e1dd4f1203b26127f688bd6a11f5bb21d3bd0a0e3c780",
+      "category": "attendance-amendment",
+      "scheme_hint": null,
+      "pages": 2
+    },
+    {
+      "id": "discovered-5f4479dc56de7d4a6a10",
+      "url": "https://www.ee.cet.ac.in/downloads/ktuDocs/Provision%20for%20internship.pdf",
+      "sha256": "75e2e8238a39ceaec0412467146732b0f396088392c53bc67e48a7fdaf6b2637",
+      "category": "internship-order",
+      "scheme_hint": null,
+      "pages": 4
+    },
+    {
+      "id": "discovered-95fb32f31eb7e857fdc7",
+      "url": "https://www.ee.cet.ac.in/program/calendar_BtechKTU.pdf",
+      "sha256": "0af745a124b5d500a64b307a730a61674ba8f7a5ab3cc5a445376eec9f18a2e1",
+      "category": "university-calendar",
+      "scheme_hint": null,
+      "pages": 46
+    },
+    {
+      "id": "discovered-7dbe82099cc5fe4dc437",
+      "url": "https://www.meaec.edu.in/uploads/CURRICULAM2024.pdf",
+      "sha256": "3b2873db3c34b60955857bf679e74e1e3a424d5fb50d2715e79674a9d43f8b25",
+      "category": "curriculum",
+      "scheme_hint": "2024",
+      "pages": 12
+    },
+    {
+      "id": "discovered-c285cac55f85286f9fd8",
+      "url": "https://www.meaec.edu.in/uploads/List of approved MOOC Course for B Tech Honours 2019 Regulations.pdf",
+      "sha256": "a037e08ebc1674c97a1e844a683cff6659139da36124cda61de31ccac88e36a4",
+      "category": "honours-mooc",
+      "scheme_hint": "2019",
+      "pages": 14
+    },
+    {
+      "id": "discovered-98a205907863c5edc303",
+      "url": "https://www.meaec.edu.in/uploads/List of approved MOOC Course for B Tech Minors 2019 Regulations.pdf",
+      "sha256": "ef3b470da6a961232d8272df4e3c2b067d3b9f38119d23c792a89cea979a7dc9",
+      "category": "minor-mooc",
+      "scheme_hint": "2019",
+      "pages": 9
+    }
+  ]
+}

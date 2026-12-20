@@ -174,7 +174,7 @@
     ],
     "annotation": {
       "clause": "R4.1",
-      "physical_page_candidate": 20,
+      "physical_page_candidate": 19,
       "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
       "parent_case": "2024-grace"
     }
@@ -274,7 +274,7 @@
     ],
     "annotation": {
       "clause": "R6.1",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 24,
       "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
       "parent_case": "2024-attendance"
     }
@@ -295,7 +295,7 @@
     ],
     "annotation": {
       "clause": "R5.1",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 20,
       "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
       "parent_case": "2024-advisors"
     }
@@ -315,7 +315,7 @@
     ],
     "annotation": {
       "clause": "R12.3",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 44,
       "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
       "parent_case": "2024-break"
     }
@@ -335,7 +335,7 @@
     ],
     "annotation": {
       "clause": "R23.2",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 70,
       "status": "paraphrase of development case; same underlying labels, not independent or current-policy verified",
       "parent_case": "2024-internship"
     }

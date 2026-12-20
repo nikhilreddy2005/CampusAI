@@ -13,7 +13,7 @@ Scope: local academic document research prototype for KTU B.Tech 2019/2024, with
 | Clean Windows setup | [50118408574](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50118408574), 40 tests during setup and local check | Passed on hosted Windows |
 | Core/UI security tests and audit | [50120503859](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50120503859), core/UI job | Passed |
 | Full hybrid Python dependency audit | [50121659123](https://github.com/nikhilreddy2005/CampusAI/actions/runs/50121659123), setuptools 84.2.1; strict audit | Passed for installed Python distributions |
-| Physical target laptop | No direct device access | Not run |
+| Windows laptop | Python 3.11.9, local Ollama, hybrid research and Streamlit exercised | See [research preview](research-preview.md) for limitations |
 | Verified current regulation and amendment coverage | Official register unavailable | Not complete |
 | Independent natural-language gold annotations | 200 draft evidence queues, 0 independent approvals | Not complete |
 
@@ -25,10 +25,10 @@ Run all relevant checks against the new dependency constraints. For a local rese
 
 ## Physical Windows laptop acceptance
 
-From the repository directory, with Python 3.12 and Git installed, run:
+From the repository directory, with Python 3.11 or 3.12 and Git installed, run:
 
     git pull --ff-only
-    py -3.12 scripts/setup_local.py --engine extractive
+    python scripts/setup_local.py --engine extractive
     .\.venv\Scripts\python.exe scripts/local_check.py --engine extractive
     .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
 

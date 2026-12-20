@@ -166,7 +166,7 @@
     ],
     "annotation": {
       "clause": "R4.1",
-      "physical_page_candidate": 20,
+      "physical_page_candidate": 19,
       "status": "source-text-checked; current applicability not verified"
     }
   },
@@ -261,7 +261,7 @@
     ],
     "annotation": {
       "clause": "R6.1",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 24,
       "status": "source-text-checked; current applicability not verified"
     }
   },
@@ -281,7 +281,7 @@
     ],
     "annotation": {
       "clause": "R5.1",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 20,
       "status": "source-text-checked; current applicability not verified"
     }
   },
@@ -300,7 +300,7 @@
     ],
     "annotation": {
       "clause": "R12.3",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 44,
       "status": "source-text-checked; current applicability not verified"
     }
   },
@@ -319,7 +319,7 @@
     ],
     "annotation": {
       "clause": "R23.2",
-      "physical_page_candidate": null,
+      "physical_page_candidate": 70,
       "status": "source-text-checked; current applicability not verified"
     }
   },

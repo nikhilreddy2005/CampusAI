@@ -9,7 +9,7 @@ From a cloned repository in PowerShell with Python 3.12 and Ollama installed:
     & $python scripts/prepare_research.py
     $env:CAMPUSAI_DB = ".local/research.sqlite3"
     & $python -m campusai.cli ingest data/private/research/manifest.json
-    ollama pull qwen2.5:1.5b
+    ollama pull qwen2.5:3b
     & $python -m campusai.cli evaluate data/research/benchmark.json --mode research --generate
     & $python -m uvicorn campusai.api:app --host 127.0.0.1 --port 8000
 

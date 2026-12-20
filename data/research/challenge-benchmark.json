@@ -1,0 +1,217 @@
+[
+  {
+    "id": "challenge-2019-minor-registration",
+    "request": {
+      "question": "In which semester do students register for a Minor in Engineering?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "3 rd semester"
+    ],
+    "annotation": {
+      "clause": "R11.2",
+      "physical_page_candidate": 14,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2019-minor-credits",
+    "request": {
+      "question": "How many additional credits do I need for a minor?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "20 credits"
+    ],
+    "annotation": {
+      "clause": "R11.4",
+      "physical_page_candidate": 14,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2019-honours",
+    "request": {
+      "question": "What CGPA must I hold at the end of semester eight to earn Honours?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "8.5 or higher"
+    ],
+    "annotation": {
+      "clause": "R12.1",
+      "physical_page_candidate": 14,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2019-grace",
+    "request": {
+      "question": "If I have several achievements in one semester, which count for grace marks?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "single highest achievement"
+    ],
+    "annotation": {
+      "clause": "R13.15",
+      "physical_page_candidate": 16,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2024-elective",
+    "request": {
+      "question": "What is the usual minimum enrolment for a Programme Elective and when is it waived?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "15 students",
+      "less than 15",
+      "Level 5"
+    ],
+    "annotation": {
+      "clause": "R3.25",
+      "physical_page_candidate": 15,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2024-challenge",
+    "request": {
+      "question": "What is the total credit limit for challenge examinations across the degree?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "20 credits"
+    ],
+    "annotation": {
+      "clause": "R8.2",
+      "physical_page_candidate": 38,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2024-percentage",
+    "request": {
+      "question": "How do I convert CGPA into its percentage equivalent?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "multiplying the CGPA by 10"
+    ],
+    "annotation": {
+      "clause": "R9.5",
+      "physical_page_candidate": 42,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2024-migration",
+    "request": {
+      "question": "After scheme migration, how many activity points are needed per group each semester?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "5 points per semester",
+      "each specified group"
+    ],
+    "annotation": {
+      "clause": "R10.2",
+      "physical_page_candidate": 42,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2019-ink",
+    "request": {
+      "question": "Which ink colour is required on the Minor in Engineering registration form?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2019-hostel",
+    "request": {
+      "question": "What is the monthly hostel rent for a first-year student?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2024-font",
+    "request": {
+      "question": "What font size is mandatory for the internship report?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  },
+  {
+    "id": "challenge-2024-bus",
+    "request": {
+      "question": "How much is the campus bus fare per trip?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Provisional snapshot diagnostic; not independently reviewed."
+    }
+  }
+]

@@ -3,12 +3,26 @@ Local-first university academic intelligence assistant using retrieval-augmented
 
 **Zero paid API requirement.** The demo corpus is entirely fictional; never use it for real academic decisions. Real documents must be obtained and reviewed separately.
 
+## Portfolio demo
+
+[Three-minute walkthrough and reproducible evaluation](docs/portfolio.md) | [Research results and limitations](docs/research-preview.md)
+
+On Windows, double-click **CampusAI.cmd** for the fictional starter. First setup installs dependencies. For the hybrid research demo, prepare Ollama and the research catalog as described in the walkthrough, then run `.\CampusAI.cmd research` from PowerShell.
+
+| First run on twelve new questions | Result |
+| --- | --- |
+| Strict evidence matches | 5/6 |
+| Correct abstentions | 3/6 |
+| Overall | 8/12 |
+
+The two historical regulation copies are separate from the 200-file review queue. The first run used provisional labels. Current policy and independent answer review remain open.
+
 ## Quick launch (Windows)
 With Git and Python 3.11/3.12 installed:
 ```powershell
-git clone https://github.com/nikhilreddy2005/CampusAI.git
+git clone --branch review/campusai-dec19 https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
-py -3.12 scripts/setup_local.py --engine extractive
+python scripts/setup_local.py --engine extractive
 .\.venv\Scripts\python.exe scripts/run_local.py --engine extractive
 ```
 This lightweight option installs the UI and core dependencies, runs tests, prepares a separate starter catalog, and starts both local services. It returns exact excerpts without an LLM. For the full hybrid RAG stack, install Ollama and use `--engine hybrid` for both commands. For the audited real regulation copies add `--corpus research` to both setup and launch. Ctrl+C stops only the services started by the launcher. No existing private catalog is overwritten. See [local setup](docs/local-launch.md).
@@ -16,11 +30,11 @@ This lightweight option installs the UI and core dependencies, runs tests, prepa
 ## Windows manual quick start
 Install Python 3.11 or 3.12, Git and Ollama from their official sites. From PowerShell:
 ```powershell
-git clone https://github.com/nikhilreddy2005/CampusAI.git
+git clone --branch review/campusai-dec19 https://github.com/nikhilreddy2005/CampusAI.git
 cd CampusAI
-py -3.12 -m venv .venv
+python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-ollama pull qwen2.5:1.5b
+ollama pull qwen2.5:3b
 .\.venv\Scripts\python.exe -m campusai.cli ingest data/starter-manifest.json
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m uvicorn campusai.api:app --host 127.0.0.1 --port 8000
@@ -62,3 +76,5 @@ CampusAI is an academic document research prototype, not an authoritative eligib
 
 ## Release readiness
 See [measured results](docs/results.md), [release checklist](docs/release-checklist.md), and [security policy](SECURITY.md). Current scope is a local research prototype. The official amendment register, larger verified corpus and independently reviewed 200-question benchmark are outstanding; do not use the prototype as an official academic eligibility checker.
+
+See [research preview](docs/research-preview.md) for the optional curriculum view, benchmark commands and amendment limitations.

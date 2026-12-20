@@ -1,0 +1,209 @@
+[
+  {
+    "id": "prospective-1",
+    "request": {
+      "question": "Who works alongside the external auditors during an academic audit at an affiliated college?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "Internal Quality Assurance Cell",
+      "external academic auditor"
+    ],
+    "annotation": {
+      "clause": "R5.1",
+      "physical_page_candidate": 5,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-2",
+    "request": {
+      "question": "If I fail the end semester exam with an F, when do I have to sit for it again?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "next opportunity"
+    ],
+    "annotation": {
+      "clause": "R6.13",
+      "physical_page_candidate": 8,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-3",
+    "request": {
+      "question": "What marks do I need in the final exam and overall to pass a course?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2019-gec"
+    ],
+    "answer_contains": [
+      "40%",
+      "50%"
+    ],
+    "annotation": {
+      "clause": "R6.12",
+      "physical_page_candidate": 8,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-4",
+    "request": {
+      "question": "After semester classes begin how quickly must an inter-college transfer be completed?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "30 working days"
+    ],
+    "annotation": {
+      "clause": "R20.15",
+      "physical_page_candidate": 64,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-5",
+    "request": {
+      "question": "Which institutions in India can take part in a student exchange programme?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "Institutes of National Importance",
+      "bilateral agreements"
+    ],
+    "annotation": {
+      "clause": "R22.1",
+      "physical_page_candidate": 68,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-6",
+    "request": {
+      "question": "What grade point corresponds to an A plus grade?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [
+      "regulations-2024-cet"
+    ],
+    "answer_contains": [
+      "A+ 9.0"
+    ],
+    "annotation": {
+      "clause": "R7.21",
+      "physical_page_candidate": 33,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-7",
+    "request": {
+      "question": "What is the telephone extension of the academic audit office?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-8",
+    "request": {
+      "question": "Does the university send the semester grade card through WhatsApp?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-9",
+    "request": {
+      "question": "Which travel insurance company must I use for a student exchange?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-10",
+    "request": {
+      "question": "Can I track my inter-college transfer with an SMS code?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-11",
+    "request": {
+      "question": "How much does a duplicate grade card cost in rupees?",
+      "scheme": "2024",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  },
+  {
+    "id": "prospective-12",
+    "request": {
+      "question": "How many minutes before a supplementary exam does the exam hall open?",
+      "scheme": "2019",
+      "as_of": "2026-12-17"
+    },
+    "expected_documents": [],
+    "answer_contains": [],
+    "annotation": {
+      "clause": null,
+      "physical_page_candidate": null,
+      "status": "Fixed before first inference. Provisional snapshot label."
+    }
+  }
+]
